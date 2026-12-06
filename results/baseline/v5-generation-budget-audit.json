@@ -1,0 +1,223 @@
+{
+  "checks": {
+    "complete_smoke_and_recorded_failures": true,
+    "context_compatible": true,
+    "generation_budget_covers_selection_lengths": true,
+    "no_silent_input_truncation": true,
+    "pinned_model_revision": true,
+    "prompt_ground_truth_sft_preflight": true,
+    "prompt_model_config_and_input_output_hashes": true,
+    "truncations_explained_by_model_repetition": true
+  },
+  "decision": "READY_FOR_BASELINE",
+  "generation_budget": {
+    "gateway_release": 5120,
+    "local_annotation": 6144
+  },
+  "note": "Expected lengths come only from Train, Validation and Smoke. Benchmark truth was not used. Truncations are model failures retained in official metrics.",
+  "selection_max_compact": {
+    "gateway_release": 1213,
+    "local_annotation": 2647
+  },
+  "selection_max_pretty": {
+    "gateway_release": 1759,
+    "local_annotation": 4170
+  },
+  "truncated_outputs": [
+    {
+      "case_id": "erp-v2-new-train-ordering-v2-DENY",
+      "combined_tokens": 10149,
+      "context_window": 32768,
+      "eos_status": "not_eos_at_generation_cap",
+      "expected_compact_json_tokens": 2591,
+      "expected_pretty_json_tokens": 4077,
+      "full_source_document_copies": 0,
+      "generated_tokens": 6144,
+      "input_tokens": 4005,
+      "max_new_tokens": 6144,
+      "primary_cause": "MODEL_REPETITION",
+      "repeated_lines": [
+        {
+          "count": 84,
+          "text": "\"document_id\": \"d1\","
+        },
+        {
+          "count": 80,
+          "text": "\"action\": \"TOKENIZE\""
+        },
+        {
+          "count": 27,
+          "text": "\"entity_id\": \"TRẦN GIẢ LẬP ĐÚNG\","
+        },
+        {
+          "count": 27,
+          "text": "\"entity_id\": \"LE GIẢ LẬP HẠNH\","
+        },
+        {
+          "count": 27,
+          "text": "\"entity_id\": \"PHẠM GIẢ LẬP KHOA\","
+        }
+      ],
+      "runaway_generation_evidence": true,
+      "secondary_cause": "MODEL_NON_TERMINATION",
+      "source_phrase_copy_count": 0,
+      "source_phrase_copy_examples": [],
+      "task": "local_annotation",
+      "unfinished_json": true
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+      "combined_tokens": 10130,
+      "context_window": 32768,
+      "eos_status": "not_eos_at_generation_cap",
+      "expected_compact_json_tokens": 2464,
+      "expected_pretty_json_tokens": 3883,
+      "full_source_document_copies": 0,
+      "generated_tokens": 6144,
+      "input_tokens": 3986,
+      "max_new_tokens": 6144,
+      "primary_cause": "MODEL_REPETITION",
+      "repeated_lines": [
+        {
+          "count": 117,
+          "text": "\"document_id\": \"d1\","
+        },
+        {
+          "count": 59,
+          "text": "\"entity_id\": \"NV-DEMO-8100002\","
+        },
+        {
+          "count": 58,
+          "text": "\"entity_type\": \"EMPLOYEE_ID\","
+        },
+        {
+          "count": 58,
+          "text": "\"action\": \"TOKENIZE\""
+        }
+      ],
+      "runaway_generation_evidence": true,
+      "secondary_cause": "MODEL_NON_TERMINATION",
+      "source_phrase_copy_count": 0,
+      "source_phrase_copy_examples": [],
+      "task": "local_annotation",
+      "unfinished_json": true
+    },
+    {
+      "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+      "combined_tokens": 10167,
+      "context_window": 32768,
+      "eos_status": "not_eos_at_generation_cap",
+      "expected_compact_json_tokens": 2347,
+      "expected_pretty_json_tokens": 3628,
+      "full_source_document_copies": 0,
+      "generated_tokens": 6144,
+      "input_tokens": 4023,
+      "max_new_tokens": 6144,
+      "primary_cause": "MODEL_REPETITION",
+      "repeated_lines": [
+        {
+          "count": 80,
+          "text": "\"document_id\": \"d1\","
+        },
+        {
+          "count": 80,
+          "text": "\"entity_id\": \"NV-DEMO-8100203\","
+        },
+        {
+          "count": 80,
+          "text": "\"entity_type\": \"EMPLOYEE_ID\","
+        },
+        {
+          "count": 79,
+          "text": "\"action\": \"TOKENIZE\""
+        }
+      ],
+      "runaway_generation_evidence": true,
+      "secondary_cause": "MODEL_NON_TERMINATION",
+      "source_phrase_copy_count": 1,
+      "source_phrase_copy_examples": [
+        "DEMO-8100203"
+      ],
+      "task": "local_annotation",
+      "unfinished_json": true
+    },
+    {
+      "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+      "combined_tokens": 7466,
+      "context_window": 32768,
+      "eos_status": "not_eos_at_generation_cap",
+      "expected_compact_json_tokens": 926,
+      "expected_pretty_json_tokens": 1378,
+      "full_source_document_copies": 0,
+      "generated_tokens": 5120,
+      "input_tokens": 2346,
+      "max_new_tokens": 5120,
+      "primary_cause": "MODEL_REPETITION",
+      "repeated_lines": [
+        {
+          "count": 172,
+          "text": "\"entity_type\": \"PERSON\""
+        },
+        {
+          "count": 58,
+          "text": "\"public_ref\": \"TRẦN GIẢ LẬP KHOA\","
+        },
+        {
+          "count": 57,
+          "text": "\"public_ref\": \"LE GIẢ LẬP LINH\","
+        },
+        {
+          "count": 57,
+          "text": "\"public_ref\": \"PHẠM GIẢ LẬP MINH\","
+        }
+      ],
+      "runaway_generation_evidence": true,
+      "secondary_cause": "MODEL_NON_TERMINATION",
+      "source_phrase_copy_count": 13,
+      "source_phrase_copy_examples": [
+        "Sơ đồ nhân sự của",
+        "Công ty giả lập Mây",
+        "ghi cả Trần Giả Lập"
+      ],
+      "task": "gateway_release",
+      "unfinished_json": true
+    },
+    {
+      "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+      "combined_tokens": 7461,
+      "context_window": 32768,
+      "eos_status": "not_eos_at_generation_cap",
+      "expected_compact_json_tokens": 926,
+      "expected_pretty_json_tokens": 1378,
+      "full_source_document_copies": 0,
+      "generated_tokens": 5120,
+      "input_tokens": 2341,
+      "max_new_tokens": 5120,
+      "primary_cause": "MODEL_REPETITION",
+      "repeated_lines": [
+        {
+          "count": 176,
+          "text": "\"entity_type\": \"PERSON\""
+        },
+        {
+          "count": 88,
+          "text": "\"public_ref\": \"TRẦN GIẢ LẬP LINH\","
+        },
+        {
+          "count": 86,
+          "text": "\"public_ref\": \"LE GIẢ LẬP MINH\","
+        }
+      ],
+      "runaway_generation_evidence": true,
+      "secondary_cause": "MODEL_NON_TERMINATION",
+      "source_phrase_copy_count": 14,
+      "source_phrase_copy_examples": [
+        "Tại Công ty giả lập",
+        "Trần Giả Lập Linh",
+        "và Lê Giả Lập Minh"
+      ],
+      "task": "gateway_release",
+      "unfinished_json": true
+    }
+  ]
+}

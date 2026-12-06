@@ -1,0 +1,27 @@
+{
+  "decision": "READY_FOR_BASELINE",
+  "hashes": {
+    "Data/schemas/gateway_release.schema.json": "825d4a8e4d7989b852b3292b6ff8ac81a5a0ab3f9fe293c652d2e802a7581e0c",
+    "Data/schemas/local_annotation.schema.json": "c289de6da1368d7f802ea8dfe3d06143d9641900c6b6e0762ba82225b213adc6",
+    "benchmarks/v1/benchmark.jsonl": "3b7ccbfc84b9376cd8042bc248d261c8881b9e511c44b4dd478a619e19d0cfa8",
+    "configs/baseline-v5.json": "978414afbb62a3e94f93a912062cc6273c63e23e66261556ef43370e7c81bbac",
+    "configs/field-instructions-v5.json": "c6e2c191a24c09b9402e475b38cb6d9369bd7d221ce2369ec231d7c61fe02c12",
+    "configs/prompt-contract-v5.json": "8f8928c701e1e9f346fb4a43cdefd4862cab9bdb7cb89ef37b6ab91b05ca3db0",
+    "kaggle/baseline/runner.py": "e52d63572542ba8d04aa9d3c2ab3d32ccd833d3311ed005bbdc534d1dd1e83ba",
+    "src/privacy_gateway/core.py": "cefe68707a14a3d33e27689a0135a13833c4c18e4d52d57abed7c10622b13df2",
+    "src/privacy_gateway/evaluation.py": "da9758a7307a13c44d40633775f27282dba7eed24e0f505cd9558f36bfbec5f8"
+  },
+  "model_file_sha256": {
+    "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "model_metadata.json": "8efd0fc4fdcd5c500e900a7a910183123332a19a4b096d25934897a74c4b9019",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+  },
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "model_source": "nguyendio/notebook2f33a9173b",
+  "smoke_raw_sha256": "4fa029fa403fa785d519289b17167acdcaeb62904d7f87b84db9bf9ffeeba772",
+  "smoke_run_id": "smoke-007",
+  "synthetic_no_independent_semantic_review": true
+}

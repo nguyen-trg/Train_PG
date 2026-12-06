@@ -1,0 +1,5 @@
+{
+  "base_config": "configs/local-qwen35-v6.json",
+  "prompt_version": "v7a",
+  "constrained_decoding": false
+}

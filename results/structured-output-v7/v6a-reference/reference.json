@@ -1,0 +1,6 @@
+{
+  "official_metrics_sha256": "34fdcb48865e39b877d635076cb675147cd0174742c9ecbff7b822312e579851",
+  "raw_sha256": "146bdc2e6cd230d33581dc43f5b0a25dd1c9faa1fe6e66f9bd5acd263566a13d",
+  "run_manifest_sha256": "3aed1426556909d50dfec053421878169eebe00781b5228a5b902d4de2fb6139",
+  "source": "/run/media/trinhnguyen/New Volume/CTIN/PG/Train/results/local-qwen35/v6a-smoke"
+}

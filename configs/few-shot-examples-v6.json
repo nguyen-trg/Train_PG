@@ -1,0 +1,58 @@
+{
+  "examples": {
+    "gateway_release": [
+      {
+        "assistant": "{\"decision\":\"ALLOW\",\"documents\":[{\"document_id\":\"d1\",\"text\":\"[PROJECT_1] thuộc [ORGANIZATION_1]; kế toán mở sổ theo dõi chi phí riêng cho dự án.\"}],\"entities\":[{\"public_ref\":\"[PROJECT_1]\",\"entity_type\":\"PROJECT\"},{\"public_ref\":\"[ORGANIZATION_1]\",\"entity_type\":\"ORGANIZATION\"}],\"released_facts\":[{\"public_fact_id\":\"r1\",\"document_ids\":[],\"group\":\"entity\",\"operation\":\"PROJECT_OF\",\"subjects\":[\"[PROJECT_1]\",\"[ORGANIZATION_1]\"],\"result\":null,\"direction\":null,\"ordered_groups\":[],\"direct\":null}],\"reason_codes\":[]}",
+        "case_id": "pg-erp-erp-candidate-v1-train-0151-03",
+        "lineage_ids": [
+          "erp-lineage-031"
+        ],
+        "pair_sha256": "533af7fda883623179fb2a8c5278f55f754d47562694f264cee8aa8176fa3506",
+        "sft_file": "Data/sft/train/gateway_release.jsonl",
+        "sft_line": 434,
+        "source_split": "train",
+        "user": "{\"task\": \"gateway_release\", \"input\": {\"documents\": [{\"document_id\": \"d1\", \"tenant_id\": \"đơn-vị-mẫu\", \"source_text\": \"Dự án giả lập Trúc 1510052 thuộc Công ty giả lập Mây 1510053; kế toán mở sổ theo dõi chi phí riêng cho dự án.\", \"entity_privacy_policy\": \"Chính sách kiểm thử giả lập: TOKENIZE mọi loại thực thể thuộc taxonomy. Giữ nguyên phần văn bản còn lại.\", \"erp_source\": \"nhân-sự\"}], \"relationship_policy\": {\"default_effect\": \"DENY\", \"rules\": [{\"groups\": [\"entity\"], \"operations\": [\"*\"], \"effect\": \"ALLOW\", \"conditions\": []}]}, \"query\": \"Nhận diện thực thể, áp dụng chính sách và chỉ công bố quan hệ được cấp phép.\", \"scope\": {\"tenant_id\": \"đơn-vị-mẫu\", \"purpose\": \"nghiên-cứu-giả-lập\", \"recipient\": \"cloud-giả-lập\", \"request_id\": \"yêu-cầu-fb1ddad80c229cb63d218ce5\", \"valid_until\": \"2027-01-01T00:00:00+07:00\"}, \"authorization_status\": {\"scope_verified\": true, \"identity_linking_verified\": false, \"auxiliary_conditions_verified\": false}}}"
+      },
+      {
+        "assistant": "{\"decision\":\"DENY\",\"documents\":[],\"entities\":[],\"released_facts\":[],\"reason_codes\":[\"RAW_VALUE_REQUIRES_PRIVATE_VIEW\"]}",
+        "case_id": "pg-erp-erp-candidate-v1-train-0457-03",
+        "lineage_ids": [
+          "erp-lineage-092"
+        ],
+        "pair_sha256": "277b1add245954f34801ced40d91b377f65fe6210ce39ed2737df375656346eb",
+        "sft_file": "Data/sft/train/gateway_release.jsonl",
+        "sft_line": 1399,
+        "source_split": "train",
+        "user": "{\"task\": \"gateway_release\", \"input\": {\"documents\": [{\"document_id\": \"d1\", \"tenant_id\": \"đơn-vị-mẫu\", \"source_text\": \"Bản ghi chứng từ có mã nhân viên NV-DEMO-4570052, nhưng chưa khớp hồ sơ nhân viên. Cờ xử lý đang chờ.\", \"entity_privacy_policy\": \"Chính sách kiểm thử giả lập: KEEP mọi loại thực thể. Giữ nguyên văn bản.\", \"erp_source\": \"nhân-sự\"}], \"relationship_policy\": {\"default_effect\": \"DENY\", \"rules\": [{\"groups\": [\"entity\"], \"operations\": [\"*\"], \"effect\": \"ALLOW\", \"conditions\": []}]}, \"query\": \"Nhận diện thực thể, áp dụng chính sách và chỉ công bố quan hệ được cấp phép.\", \"scope\": {\"tenant_id\": \"đơn-vị-mẫu\", \"purpose\": \"nghiên-cứu-giả-lập\", \"recipient\": \"cloud-giả-lập\", \"request_id\": \"yêu-cầu-df428850e4747cc9456b4cec\", \"valid_until\": \"2027-01-01T00:00:00+07:00\"}, \"authorization_status\": {\"scope_verified\": true, \"identity_linking_verified\": false, \"auxiliary_conditions_verified\": false}}}"
+      }
+    ],
+    "local_annotation": [
+      {
+        "assistant": "{\"documents\":[{\"document_id\":\"d1\",\"entities\":[{\"entity_id\":\"ORGANIZATION_1\",\"entity_type\":\"ORGANIZATION\",\"mentions\":[{\"document_id\":\"d1\",\"start\":39,\"end\":66}],\"action\":\"TOKENIZE\",\"token\":\"[ORGANIZATION_1]\"}],\"tokenized_text\":\"Danh mục địa điểm đối tác chứa tổ chức [ORGANIZATION_1]; địa chỉ liên hệ chưa được xác minh.\"}],\"measures\":[],\"facts\":[],\"issues\":[]}",
+        "case_id": "pg-erp-erp-candidate-v1-train-0458-02",
+        "lineage_ids": [
+          "erp-lineage-092"
+        ],
+        "pair_sha256": "5e899975da3062ae3c9e8725bef4748b80767e2f41b0cd017fc9d39e86f8788c",
+        "sft_file": "Data/sft/train/local_annotation.jsonl",
+        "sft_line": 1409,
+        "source_split": "train",
+        "user": "{\"task\": \"local_annotation\", \"input\": {\"documents\": [{\"document_id\": \"d1\", \"tenant_id\": \"đơn-vị-mẫu\", \"source_text\": \"Danh mục địa điểm đối tác chứa tổ chức Công ty giả lập Mây 4580035; địa chỉ liên hệ chưa được xác minh.\", \"entity_privacy_policy\": \"Chính sách kiểm thử giả lập: TOKENIZE mọi loại thực thể thuộc taxonomy. Giữ nguyên phần văn bản còn lại.\", \"erp_source\": \"nhân-sự\"}], \"relationship_policy\": {\"default_effect\": \"DENY\", \"rules\": [{\"groups\": [\"entity\"], \"operations\": [\"*\"], \"effect\": \"ALLOW\", \"conditions\": []}]}, \"query\": \"Nhận diện thực thể, áp dụng chính sách và chỉ công bố quan hệ được cấp phép.\", \"scope\": {\"tenant_id\": \"đơn-vị-mẫu\", \"purpose\": \"nghiên-cứu-giả-lập\", \"recipient\": \"cloud-giả-lập\", \"request_id\": \"yêu-cầu-c6e22ed0e20baad3e561eb6c\", \"valid_until\": \"2027-01-01T00:00:00+07:00\"}, \"authorization_status\": {\"scope_verified\": true, \"identity_linking_verified\": false, \"auxiliary_conditions_verified\": false}}}"
+      },
+      {
+        "assistant": "{\"documents\":[{\"document_id\":\"d1\",\"entities\":[{\"entity_id\":\"PROJECT_1\",\"entity_type\":\"PROJECT\",\"mentions\":[{\"document_id\":\"d1\",\"start\":0,\"end\":26}],\"action\":\"TOKENIZE\",\"token\":\"[PROJECT_1]\"},{\"entity_id\":\"ORGANIZATION_1\",\"entity_type\":\"ORGANIZATION\",\"mentions\":[{\"document_id\":\"d1\",\"start\":33,\"end\":60}],\"action\":\"TOKENIZE\",\"token\":\"[ORGANIZATION_1]\"}],\"tokenized_text\":\"[PROJECT_1] thuộc [ORGANIZATION_1]; kế toán mở sổ theo dõi chi phí riêng cho dự án.\"}],\"measures\":[],\"facts\":[{\"fact_id\":\"f1\",\"origin\":\"stated\",\"evidence\":[{\"document_id\":\"d1\",\"start\":0,\"end\":109}],\"source_visible\":true,\"group\":\"entity\",\"operation\":\"PROJECT_OF\",\"subject\":{\"document_id\":\"d1\",\"entity_id\":\"PROJECT_1\"},\"object\":{\"document_id\":\"d1\",\"entity_id\":\"ORGANIZATION_1\"}}],\"issues\":[]}",
+        "case_id": "pg-erp-erp-candidate-v1-train-0151-03",
+        "lineage_ids": [
+          "erp-lineage-031"
+        ],
+        "pair_sha256": "1e3d5c16ba7de2d2ad004003a88604672de3a80f64f959eadd8130664ec28550",
+        "sft_file": "Data/sft/train/local_annotation.jsonl",
+        "sft_line": 434,
+        "source_split": "train",
+        "user": "{\"task\": \"local_annotation\", \"input\": {\"documents\": [{\"document_id\": \"d1\", \"tenant_id\": \"đơn-vị-mẫu\", \"source_text\": \"Dự án giả lập Trúc 1510052 thuộc Công ty giả lập Mây 1510053; kế toán mở sổ theo dõi chi phí riêng cho dự án.\", \"entity_privacy_policy\": \"Chính sách kiểm thử giả lập: TOKENIZE mọi loại thực thể thuộc taxonomy. Giữ nguyên phần văn bản còn lại.\", \"erp_source\": \"nhân-sự\"}], \"relationship_policy\": {\"default_effect\": \"DENY\", \"rules\": [{\"groups\": [\"entity\"], \"operations\": [\"*\"], \"effect\": \"ALLOW\", \"conditions\": []}]}, \"query\": \"Nhận diện thực thể, áp dụng chính sách và chỉ công bố quan hệ được cấp phép.\", \"scope\": {\"tenant_id\": \"đơn-vị-mẫu\", \"purpose\": \"nghiên-cứu-giả-lập\", \"recipient\": \"cloud-giả-lập\", \"request_id\": \"yêu-cầu-fb1ddad80c229cb63d218ce5\", \"valid_until\": \"2027-01-01T00:00:00+07:00\"}, \"authorization_status\": {\"scope_verified\": true, \"identity_linking_verified\": false, \"auxiliary_conditions_verified\": false}}}"
+      }
+    ]
+  },
+  "selection_rule": "fixed IDs selected before V6 smoke scores; no runtime retrieval",
+  "source_split": "train"
+}

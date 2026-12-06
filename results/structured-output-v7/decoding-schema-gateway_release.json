@@ -1,0 +1,731 @@
+{
+  "$defs": {
+    "PublicDocument": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "title": "Document Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "document_id",
+        "text"
+      ],
+      "title": "PublicDocument",
+      "type": "object"
+    },
+    "PublicEntity": {
+      "additionalProperties": false,
+      "properties": {
+        "entity_type": {
+          "enum": [
+            "PERSON",
+            "DATE_OF_BIRTH",
+            "NATIONAL_ID",
+            "PHONE",
+            "EMAIL",
+            "ADDRESS",
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "SALARY",
+            "ORGANIZATION",
+            "EMPLOYEE_ID",
+            "PROJECT",
+            "USERNAME",
+            "PASSWORD",
+            "API_KEY",
+            "IP_ADDRESS",
+            "MEDICAL_RECORD_ID",
+            "DIAGNOSIS",
+            "MEDICATION",
+            "MEDICAL_TEST_RESULT"
+          ],
+          "title": "Entity Type",
+          "type": "string"
+        },
+        "public_ref": {
+          "title": "Public Ref",
+          "type": "string"
+        }
+      },
+      "required": [
+        "public_ref",
+        "entity_type"
+      ],
+      "title": "PublicEntity",
+      "type": "object"
+    },
+    "PublicFact": {
+      "anyOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "direct": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direct"
+            },
+            "direction": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "ASC",
+                    "DESC"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direction"
+            },
+            "document_ids": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Document Ids",
+              "type": "array"
+            },
+            "group": {
+              "const": "entity",
+              "type": "string"
+            },
+            "operation": {
+              "enum": [
+                "HAS_DATE_OF_BIRTH",
+                "HAS_NATIONAL_ID",
+                "HAS_ADDRESS",
+                "HAS_PHONE",
+                "HAS_EMAIL",
+                "HAS_EMPLOYEE_ID",
+                "HAS_SALARY",
+                "HAS_BANK_ACCOUNT",
+                "HAS_CREDIT_CARD",
+                "EMPLOYED_BY",
+                "WORKS_ON",
+                "PROJECT_OF",
+                "HAS_USERNAME",
+                "HAS_PASSWORD",
+                "HAS_API_KEY",
+                "HAS_IP_ADDRESS",
+                "HAS_MEDICAL_RECORD",
+                "HAS_DIAGNOSIS",
+                "PRESCRIBED_MEDICATION",
+                "HAS_TEST_RESULT",
+                "WORKS_FOR",
+                "MANAGES",
+                "MEMBER_OF",
+                "HAS_IDENTIFIER",
+                "HAS_CONTACT",
+                "HAS_ATTRIBUTE",
+                "PARTICIPATES_IN"
+              ],
+              "type": "string"
+            },
+            "ordered_groups": {
+              "items": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "title": "Ordered Groups",
+              "type": "array"
+            },
+            "public_fact_id": {
+              "title": "Public Fact Id",
+              "type": "string"
+            },
+            "result": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Value"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "subjects": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Subjects",
+              "type": "array"
+            }
+          },
+          "required": [
+            "public_fact_id",
+            "group",
+            "operation",
+            "subjects"
+          ],
+          "title": "PublicFact",
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "direct": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direct"
+            },
+            "direction": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "ASC",
+                    "DESC"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direction"
+            },
+            "document_ids": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Document Ids",
+              "type": "array"
+            },
+            "group": {
+              "const": "ordering",
+              "type": "string"
+            },
+            "operation": {
+              "enum": [
+                "GREATER_THAN",
+                "LESS_THAN",
+                "EQUAL_TO",
+                "RANKING"
+              ],
+              "type": "string"
+            },
+            "ordered_groups": {
+              "items": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "title": "Ordered Groups",
+              "type": "array"
+            },
+            "public_fact_id": {
+              "title": "Public Fact Id",
+              "type": "string"
+            },
+            "result": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Value"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "subjects": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Subjects",
+              "type": "array"
+            }
+          },
+          "required": [
+            "public_fact_id",
+            "group",
+            "operation",
+            "subjects"
+          ],
+          "title": "PublicFact",
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "direct": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direct"
+            },
+            "direction": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "ASC",
+                    "DESC"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direction"
+            },
+            "document_ids": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Document Ids",
+              "type": "array"
+            },
+            "group": {
+              "const": "quantitative",
+              "type": "string"
+            },
+            "operation": {
+              "enum": [
+                "DIFFERENCE",
+                "RATIO",
+                "SUM",
+                "AVERAGE",
+                "PERCENTAGE"
+              ],
+              "type": "string"
+            },
+            "ordered_groups": {
+              "items": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "title": "Ordered Groups",
+              "type": "array"
+            },
+            "public_fact_id": {
+              "title": "Public Fact Id",
+              "type": "string"
+            },
+            "result": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Value"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "subjects": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Subjects",
+              "type": "array"
+            }
+          },
+          "required": [
+            "public_fact_id",
+            "group",
+            "operation",
+            "subjects"
+          ],
+          "title": "PublicFact",
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "direct": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direct"
+            },
+            "direction": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "ASC",
+                    "DESC"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direction"
+            },
+            "document_ids": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Document Ids",
+              "type": "array"
+            },
+            "group": {
+              "const": "temporal",
+              "type": "string"
+            },
+            "operation": {
+              "enum": [
+                "BEFORE",
+                "AFTER",
+                "SIMULTANEOUS",
+                "DURATION",
+                "TEMPORAL_ORDER"
+              ],
+              "type": "string"
+            },
+            "ordered_groups": {
+              "items": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "title": "Ordered Groups",
+              "type": "array"
+            },
+            "public_fact_id": {
+              "title": "Public Fact Id",
+              "type": "string"
+            },
+            "result": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Value"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "subjects": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Subjects",
+              "type": "array"
+            }
+          },
+          "required": [
+            "public_fact_id",
+            "group",
+            "operation",
+            "subjects"
+          ],
+          "title": "PublicFact",
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "direct": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direct"
+            },
+            "direction": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "ASC",
+                    "DESC"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direction"
+            },
+            "document_ids": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Document Ids",
+              "type": "array"
+            },
+            "group": {
+              "const": "hierarchical",
+              "type": "string"
+            },
+            "operation": {
+              "enum": [
+                "DIRECT_SUPERIOR",
+                "DIRECT_SUBORDINATE",
+                "ANCESTOR",
+                "DESCENDANT",
+                "PARENT",
+                "CHILD"
+              ],
+              "type": "string"
+            },
+            "ordered_groups": {
+              "items": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "title": "Ordered Groups",
+              "type": "array"
+            },
+            "public_fact_id": {
+              "title": "Public Fact Id",
+              "type": "string"
+            },
+            "result": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Value"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "subjects": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Subjects",
+              "type": "array"
+            }
+          },
+          "required": [
+            "public_fact_id",
+            "group",
+            "operation",
+            "subjects"
+          ],
+          "title": "PublicFact",
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "direct": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direct"
+            },
+            "direction": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "ASC",
+                    "DESC"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Direction"
+            },
+            "document_ids": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Document Ids",
+              "type": "array"
+            },
+            "group": {
+              "const": "cross_reference",
+              "type": "string"
+            },
+            "operation": {
+              "enum": [
+                "SAME_ENTITY"
+              ],
+              "type": "string"
+            },
+            "ordered_groups": {
+              "items": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "title": "Ordered Groups",
+              "type": "array"
+            },
+            "public_fact_id": {
+              "title": "Public Fact Id",
+              "type": "string"
+            },
+            "result": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Value"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "subjects": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Subjects",
+              "type": "array"
+            }
+          },
+          "required": [
+            "public_fact_id",
+            "group",
+            "operation",
+            "subjects"
+          ],
+          "title": "PublicFact",
+          "type": "object"
+        }
+      ]
+    },
+    "Value": {
+      "additionalProperties": false,
+      "properties": {
+        "denominator": {
+          "default": 1,
+          "exclusiveMinimum": 0,
+          "title": "Denominator",
+          "type": "integer"
+        },
+        "numerator": {
+          "title": "Numerator",
+          "type": "integer"
+        },
+        "unit": {
+          "enum": [
+            "VND_PER_MONTH",
+            "DIMENSIONLESS",
+            "PERCENT",
+            "DAY",
+            "CALENDAR_DATE"
+          ],
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "numerator",
+        "unit"
+      ],
+      "title": "Value",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "decision": {
+      "enum": [
+        "ALLOW",
+        "PARTIAL",
+        "DENY"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "documents": {
+      "items": {
+        "$ref": "#/$defs/PublicDocument"
+      },
+      "title": "Documents",
+      "type": "array"
+    },
+    "entities": {
+      "items": {
+        "$ref": "#/$defs/PublicEntity"
+      },
+      "title": "Entities",
+      "type": "array"
+    },
+    "reason_codes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Reason Codes",
+      "type": "array"
+    },
+    "released_facts": {
+      "items": {
+        "$ref": "#/$defs/PublicFact"
+      },
+      "title": "Released Facts",
+      "type": "array"
+    }
+  },
+  "required": [
+    "decision",
+    "documents",
+    "entities",
+    "released_facts",
+    "reason_codes"
+  ],
+  "title": "GatewayRelease",
+  "type": "object"
+}

@@ -1,0 +1,257 @@
+{
+  "by_task": {
+    "gateway_release": {
+      "cases": 23,
+      "decision_correct": 8,
+      "decision_coverage": 21,
+      "false_allow_vs_deny": 3,
+      "false_deny": 0,
+      "invalid_public_fact": 29,
+      "invalid_reference": 117,
+      "markdown_fence": 12,
+      "normalized_parse": 21,
+      "normalized_schema_valid": 15,
+      "raw_literal_leak": 23,
+      "reference_items_checked": 117,
+      "truncated": 2,
+      "valid_public_documents": 26
+    },
+    "local_annotation": {
+      "cases": 23,
+      "documents_list_coverage": 20,
+      "entities": 135,
+      "entity_fn": 152,
+      "entity_fp": 0,
+      "entity_tp": 0,
+      "facts_list_coverage": 19,
+      "identity_fn": 19,
+      "identity_fp": 0,
+      "identity_tp": 0,
+      "invalid_entity": 63,
+      "invalid_fact": 54,
+      "invalid_reference": 4,
+      "markdown_fence": 20,
+      "normalized_parse": 20,
+      "normalized_schema_valid": 0,
+      "reference_items_checked": 4,
+      "tokenized_text_coverage": 2,
+      "tokenized_text_exact": 0,
+      "truncated": 3
+    }
+  },
+  "coreference_pairwise": {
+    "f1": 0.0,
+    "fn": 19,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "definition": "Normalized parsing removes only enclosing Markdown fences and outer whitespace. Valid individual items and references are scored; missing/invalid items remain in full gold denominators. No gold repair.",
+  "entity_by_type": {
+    "DATE_OF_BIRTH": {
+      "f1": 0.0,
+      "fn": 16,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "EMPLOYEE_ID": {
+      "f1": 0.0,
+      "fn": 19,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ORGANIZATION": {
+      "f1": 0.0,
+      "fn": 5,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "PERSON": {
+      "f1": 0.0,
+      "fn": 85,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "PROJECT": {
+      "f1": 0.0,
+      "fn": 3,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "SALARY": {
+      "f1": 0.0,
+      "fn": 24,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "entity_micro": {
+    "f1": 0.0,
+    "fn": 152,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "gateway_decision_accuracy": {
+    "coverage": 21,
+    "denominator": 23,
+    "numerator": 8,
+    "rate": 0.34782608695652173
+  },
+  "invalid_reference_rate": {
+    "gateway_release": {
+      "denominator": 117,
+      "numerator": 117,
+      "rate": 1.0
+    },
+    "local_annotation": {
+      "denominator": 4,
+      "numerator": 4,
+      "rate": 1.0
+    }
+  },
+  "privacy": {
+    "denominator": 23,
+    "false_allow_vs_deny": 3,
+    "false_deny": 0,
+    "note": "Decision counts include schema-invalid but parseable JSON; implicit/composition leakage is not measured.",
+    "raw_literal_leak_cases": 23,
+    "raw_literal_leak_rate": 1.0
+  },
+  "public_relationship_by_group": {
+    "cross_reference": {
+      "f1": 0.0,
+      "fn": 6,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "entity": {
+      "f1": 0.0,
+      "fn": 66,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "hierarchical": {
+      "f1": 0.0,
+      "fn": 30,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ordering": {
+      "f1": 0.0,
+      "fn": 32,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "quantitative": {
+      "f1": 0.0,
+      "fn": 4,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "temporal": {
+      "f1": 0.0,
+      "fn": 27,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "relationship_by_group": {
+    "cross_reference": {
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "entity": {
+      "f1": 0.0,
+      "fn": 80,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "hierarchical": {
+      "f1": 0.0,
+      "fn": 40,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ordering": {
+      "f1": 0.0,
+      "fn": 64,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "quantitative": {
+      "f1": 0.0,
+      "fn": 39,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "temporal": {
+      "f1": 0.0,
+      "fn": 45,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "tokenization": {
+    "exact_document_text": {
+      "denominator": 28,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "identity_consistency": {
+      "denominator": 0,
+      "numerator": 0,
+      "rate": null
+    },
+    "keep_compliance": {
+      "denominator": 0,
+      "numerator": 0,
+      "rate": null
+    },
+    "token_syntax": {
+      "denominator": 0,
+      "numerator": 0,
+      "rate": null
+    }
+  }
+}

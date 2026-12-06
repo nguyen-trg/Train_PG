@@ -1,0 +1,20 @@
+{
+  "kaggle_cli_version": "Kaggle CLI 2.2.5",
+  "authentication_configured": true,
+  "model_notebook_output_access": "verified",
+  "gpu_availability": "Tesla T4 verified on smoke-001",
+  "job_id": "nguyendio/privacy-gateway-smoke-smoke-006",
+  "job_status": "completed_evaluated",
+  "smoke_cases_run": 23,
+  "smoke_tasks_run": 46,
+  "successful_inference_tasks_smoke_001": 0,
+  "baseline_cases_run": 0,
+  "blocker": "v4 smoke output contract failed; full baseline not submitted",
+  "smoke_004_inference_tasks": 46,
+  "smoke_004_schema_valid_tasks": 0,
+  "smoke_004_protected_literal_leak_cases": 12,
+  "smoke_006_inference_tasks": 46,
+  "smoke_006_schema_valid_tasks": 0,
+  "smoke_006_truncated_tasks": 3,
+  "smoke_006_protected_literal_leak_cases": 23
+}

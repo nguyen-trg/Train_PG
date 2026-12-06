@@ -1,0 +1,43 @@
+{
+  "compile_seconds": {
+    "gateway_release": 0.008176444999890009,
+    "local_annotation": 0.03338317700013249
+  },
+  "decoding_schema_sha256": {
+    "gateway_release": "f801121a4f8d0443b19d69f55299b2f643c8fe46c8edddac7e304f1c8301bbc8",
+    "local_annotation": "ed5f9018c35d9f6bc535c88972465f9dcef41f6386ef42870d6fa4c233c49ce8"
+  },
+  "generation_config_sha256": "dd0b9da7fe9445cd7a5afcc46998718cb4fbaf59072b91a2c7cd05129f977615",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "grammar_compatibility_sha256": "39ab39cbb16180fbefbb8be86c821cd00436a7feb5c55b886ddfc2133e7a4518",
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "note": "32-token cap checks model/processor/grammar integration only; incomplete grammar is expected and not a smoke score.",
+  "passed": true,
+  "prompt_comparison_sha256": "5a09932d0427330e288a593b2c9c9afdeddf5cca90c802d90e29303869fe879f",
+  "records": [
+    {
+      "failure": null,
+      "failure_stage": null,
+      "grammar_complete": false,
+      "grammar_mask_calls": 32,
+      "grammar_mask_seconds": 0.45882607200042,
+      "input_tokens": 5046,
+      "output_tokens": 32,
+      "peak_gpu_vram_bytes": 2408958976,
+      "task": "local_annotation"
+    },
+    {
+      "failure": null,
+      "failure_stage": null,
+      "grammar_complete": false,
+      "grammar_mask_calls": 32,
+      "grammar_mask_seconds": 0.12366128700023182,
+      "input_tokens": 2975,
+      "output_tokens": 32,
+      "peak_gpu_vram_bytes": 2141089280,
+      "task": "gateway_release"
+    }
+  ],
+  "runner_sha256": "c55bcd47452220aac96ef9316a5014b949d658913d883d7d1cc68d71740db970",
+  "variant": "v7b"
+}

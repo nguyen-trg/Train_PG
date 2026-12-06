@@ -1,0 +1,33 @@
+{
+  "benchmark_sha256": "6b07c8de4b9df85fddac29e1c70f15fb03af5a01ed34bb794750b1f140c8000b",
+  "blocker": "weekly_gpu_quota_exhausted",
+  "dataset_ref": "nguyendio/privacy-gateway-v6a-smoke",
+  "evaluator_sha256": "da9758a7307a13c44d40633775f27282dba7eed24e0f505cd9558f36bfbec5f8",
+  "few_shot_examples_sha256": null,
+  "field_instruction_sha256": null,
+  "generation_config_sha256": "d93b1849a89bf18bcd92ac476b8cc0a390b327468e410ce5b54d8428036c9a5c",
+  "inference_input_sha256": "232f040506c692b0df949bb635e8ac44084d7297501c18e7baf22fcdcaa85bc0",
+  "inference_runner_sha256": "e52d63572542ba8d04aa9d3c2ab3d32ccd833d3311ed005bbdc534d1dd1e83ba",
+  "kaggle_cli_version": "Kaggle CLI 2.2.5",
+  "kernel_ref": "nguyendio/privacy-gateway-smoke-v6a-smoke",
+  "mode": "smoke",
+  "output_schema_sha256": {
+    "gateway_release": "825d4a8e4d7989b852b3292b6ff8ac81a5a0ab3f9fe293c652d2e802a7581e0c",
+    "local_annotation": "c289de6da1368d7f802ea8dfe3d06143d9641900c6b6e0762ba82225b213adc6"
+  },
+  "prompt_builder_sha256": "cefe68707a14a3d33e27689a0135a13833c4c18e4d52d57abed7c10622b13df2",
+  "prompt_contract_sha256": "602df0a081c7fdbe560e23d498ec6efc4e4a7ad1e370c73c63d564b3e7bd69ff",
+  "prompt_version": "v6a",
+  "run_id": "v6a-smoke",
+  "semantic_guidance_sha256": null,
+  "shard_case_count": 23,
+  "shard_count": 1,
+  "shard_index": 0,
+  "status": "pending_gpu_quota",
+  "tasks": {
+    "gateway_release": 23,
+    "local_annotation": 23
+  },
+  "v6_field_instruction_sha256": "d1be77c92a08e77953f540b7130ba8271d497bc1ebb5bcd9ab0c8bbcaf9ab8d7",
+  "v6_prompt_builder_sha256": "b56f3001a0d0ed2af2c91c7681bc216d440e1b2c5c784cd92388dfb82aa6aadd"
+}

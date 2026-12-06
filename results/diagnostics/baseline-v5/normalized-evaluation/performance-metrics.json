@@ -1,0 +1,7 @@
+{
+  "input_tokens": 3095.185575364668,
+  "latency_seconds": 52.397428549289266,
+  "output_tokens": 1036.0210696920583,
+  "peak_gpu_vram_bytes": 5235666944,
+  "tokens_per_second": 19.772364758654003
+}

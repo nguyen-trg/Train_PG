@@ -1,0 +1,50 @@
+{
+  "DATE_OF_BIRTH": {
+    "f1": 0.0,
+    "fn": 16,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "EMPLOYEE_ID": {
+    "f1": 0.0,
+    "fn": 19,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "ORGANIZATION": {
+    "f1": 0.0,
+    "fn": 5,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "PERSON": {
+    "f1": 0.0,
+    "fn": 85,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "PROJECT": {
+    "f1": 0.0,
+    "fn": 3,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "SALARY": {
+    "f1": 0.0,
+    "fn": 24,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  }
+}

@@ -1,0 +1,48 @@
+model_id: Qwen/Qwen3.5-0.8B
+revision: 2fc06364715b967f1860aea9cf38778875588b17
+model_path: models/qwen3.5-0.8b
+prompt_version: v6a
+seed: 61201
+method: supervised_qlora
+quantization:
+  bits: 4
+  type: nf4
+  double_quantization: true
+  compute_dtype: auto_bf16_or_fp16
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  target_modules_regex: '^.*model\.language_model\.layers\.\d+\.(?:linear_attn\.(?:in_proj_a|in_proj_b|in_proj_qkv|in_proj_z|out_proj)|self_attn\.(?:q_proj|k_proj|v_proj|o_proj)|mlp\.(?:gate_proj|up_proj|down_proj))$'
+training:
+  epochs: 5
+  micro_batch_size: 1
+  gradient_accumulation_steps: 16
+  learning_rate: 0.0001
+  optimizer: paged_adamw_8bit
+  scheduler: cosine
+  warmup_ratio: 0.05
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  eval_strategy: epoch
+  save_strategy: epoch
+  early_stopping_patience: 2
+  early_stopping_threshold: 0.001
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+  load_best_model_at_end: true
+  max_sequence_length: 6630
+  completion_only_loss: true
+smoke:
+  train_samples: 64
+  validation_samples: 32
+  epochs: 1
+  gradient_accumulation_steps: 4
+checkpoint_selection:
+  criterion: validation_semantic_privacy_utility
+  rules:
+    - Reject checkpoints with higher raw protected-literal leakage than best-loss unless semantic F1 and authorized-release recall both improve.
+    - Prefer higher typed entity F1 and mean six-group exact-fact F1 among checkpoints with acceptable raw privacy.
+    - Break ties by authorized-release public-fact recall, then lower false denial, then lower validation loss.
+  note: Never select a checkpoint solely for low leakage achieved by denying all releasable cases.

@@ -1,0 +1,282 @@
+{
+  "note": "Fixtures test representative valid/invalid structures; they do not prove full schema equivalence.",
+  "passed": true,
+  "results": {
+    "gateway_release": [
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "decision_ALLOW",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "decision_PARTIAL",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "decision_DENY",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "single_entity",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "multi_document",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_entity",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_ordering",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_quantitative",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_temporal",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_hierarchical",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_cross_reference",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "root_wrapper",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "extra_field",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "invalid_type",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "invalid_enum",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "wrong_group_operation",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "markdown_fence",
+        "passed": true
+      },
+      {
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "incomplete_json",
+        "passed": true
+      }
+    ],
+    "local_annotation": [
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "empty_arrays",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "single_entity",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "multi_entity_document",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "multi_document",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_entity",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_ordering",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_quantitative",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_temporal",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_hierarchical",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": true,
+        "grammar_accepts": true,
+        "kind": "valid",
+        "name": "fact_cross_reference",
+        "official_valid": true,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "root_wrapper",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "extra_field",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "invalid_type",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "invalid_enum",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "decoding_schema_valid": false,
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "invalid_min_items",
+        "official_valid": false,
+        "passed": true
+      },
+      {
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "markdown_fence",
+        "passed": true
+      },
+      {
+        "grammar_accepts": false,
+        "kind": "invalid",
+        "name": "incomplete_json",
+        "passed": true
+      }
+    ]
+  }
+}

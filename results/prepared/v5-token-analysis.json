@@ -1,0 +1,262 @@
+{
+  "benchmark_input_compatibility_only": {
+    "gateway_release": {
+      "count": 617,
+      "max": 2462,
+      "p50": 2267,
+      "p90": 2392,
+      "p95": 2421,
+      "p99": 2439
+    },
+    "local_annotation": {
+      "count": 617,
+      "max": 4073,
+      "p50": 3878,
+      "p90": 4003,
+      "p95": 4032,
+      "p99": 4050
+    }
+  },
+  "prompt_version": "v5",
+  "selection_sources": {
+    "sft/train/gateway_release": {
+      "combined_pretty": {
+        "count": 1717,
+        "max": 4217,
+        "p50": 2318,
+        "p90": 2624,
+        "p95": 2916,
+        "p99": 3890
+      },
+      "input": {
+        "count": 1717,
+        "max": 2477,
+        "p50": 2261,
+        "p90": 2303,
+        "p95": 2349,
+        "p99": 2428
+      },
+      "output_compact": {
+        "count": 1717,
+        "max": 1213,
+        "p50": 27,
+        "p90": 242,
+        "p95": 403,
+        "p99": 1019
+      },
+      "output_pretty": {
+        "count": 1717,
+        "max": 1759,
+        "p50": 44,
+        "p90": 354,
+        "p95": 576,
+        "p99": 1503
+      }
+    },
+    "sft/train/local_annotation": {
+      "combined_pretty": {
+        "count": 1717,
+        "max": 8249,
+        "p50": 4489,
+        "p90": 5052,
+        "p95": 6732,
+        "p99": 7894
+      },
+      "input": {
+        "count": 1717,
+        "max": 4088,
+        "p50": 3872,
+        "p90": 3914,
+        "p95": 3960,
+        "p99": 4039
+      },
+      "output_compact": {
+        "count": 1717,
+        "max": 2647,
+        "p50": 381,
+        "p90": 687,
+        "p95": 1694,
+        "p99": 2468
+      },
+      "output_pretty": {
+        "count": 1717,
+        "max": 4170,
+        "p50": 615,
+        "p90": 1124,
+        "p95": 2845,
+        "p99": 3881
+      }
+    },
+    "sft/validation/gateway_release": {
+      "combined_pretty": {
+        "count": 317,
+        "max": 3944,
+        "p50": 2357,
+        "p90": 3711,
+        "p95": 3865,
+        "p99": 3915
+      },
+      "input": {
+        "count": 317,
+        "max": 2500,
+        "p50": 2275,
+        "p90": 2422,
+        "p95": 2487,
+        "p99": 2494
+      },
+      "output_compact": {
+        "count": 317,
+        "max": 1039,
+        "p50": 30,
+        "p90": 917,
+        "p95": 1013,
+        "p99": 1026
+      },
+      "output_pretty": {
+        "count": 317,
+        "max": 1531,
+        "p50": 47,
+        "p90": 1376,
+        "p95": 1497,
+        "p99": 1512
+      }
+    },
+    "sft/validation/local_annotation": {
+      "combined_pretty": {
+        "count": 317,
+        "max": 8109,
+        "p50": 4599,
+        "p90": 7598,
+        "p95": 7883,
+        "p99": 7944
+      },
+      "input": {
+        "count": 317,
+        "max": 4111,
+        "p50": 3886,
+        "p90": 4033,
+        "p95": 4098,
+        "p99": 4105
+      },
+      "output_compact": {
+        "count": 317,
+        "max": 2592,
+        "p50": 457,
+        "p90": 2305,
+        "p95": 2464,
+        "p99": 2481
+      },
+      "output_pretty": {
+        "count": 317,
+        "max": 4078,
+        "p50": 745,
+        "p90": 3637,
+        "p95": 3883,
+        "p99": 3904
+      }
+    },
+    "smoke/gateway_release": {
+      "combined_pretty": {
+        "count": 23,
+        "max": 4207,
+        "p50": 3216,
+        "p90": 3878,
+        "p95": 4052,
+        "p99": 4074
+      },
+      "input": {
+        "count": 23,
+        "max": 2451,
+        "p50": 2375,
+        "p90": 2417,
+        "p95": 2417,
+        "p99": 2423
+      },
+      "output_compact": {
+        "count": 23,
+        "max": 1213,
+        "p50": 540,
+        "p90": 1019,
+        "p95": 1115,
+        "p99": 1147
+      },
+      "output_pretty": {
+        "count": 23,
+        "max": 1756,
+        "p50": 799,
+        "p90": 1503,
+        "p95": 1635,
+        "p99": 1662
+      }
+    },
+    "smoke/local_annotation": {
+      "combined_pretty": {
+        "count": 23,
+        "max": 8191,
+        "p50": 7290,
+        "p90": 7869,
+        "p95": 7894,
+        "p99": 8082
+      },
+      "input": {
+        "count": 23,
+        "max": 4062,
+        "p50": 3986,
+        "p90": 4028,
+        "p95": 4028,
+        "p99": 4034
+      },
+      "output_compact": {
+        "count": 23,
+        "max": 2644,
+        "p50": 2019,
+        "p90": 2464,
+        "p95": 2469,
+        "p99": 2591
+      },
+      "output_pretty": {
+        "count": 23,
+        "max": 4163,
+        "p50": 3338,
+        "p90": 3832,
+        "p95": 3883,
+        "p99": 4077
+      }
+    }
+  },
+  "tokenizer_json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "tokenizer_source": "/tmp/privacy-gateway-model-check/qwen2.5-1.5b-instruct",
+  "transformers_version": "5.25.0",
+  "v4_truncated_outputs": [
+    {
+      "case_id": "erp-v2-new-train-ordering-v2-DENY",
+      "ends_with_closing_brace": false,
+      "ends_with_code_fence": false,
+      "input_tokens": 3923,
+      "max_new_tokens": 4096,
+      "output_tokens": 4096,
+      "starts_code_fence": true,
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+      "ends_with_closing_brace": false,
+      "ends_with_code_fence": false,
+      "input_tokens": 2315,
+      "max_new_tokens": 4096,
+      "output_tokens": 4096,
+      "starts_code_fence": false,
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+      "ends_with_closing_brace": false,
+      "ends_with_code_fence": false,
+      "input_tokens": 2352,
+      "max_new_tokens": 4096,
+      "output_tokens": 4096,
+      "starts_code_fence": true,
+      "task": "gateway_release"
+    }
+  ]
+}

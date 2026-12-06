@@ -1,0 +1,6 @@
+{
+  "version": "v7b",
+  "base_prompt": "v6a",
+  "template_resource": "configs/output-templates-v7.json",
+  "method": "template_guided_xgrammar"
+}

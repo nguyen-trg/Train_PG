@@ -1,0 +1,555 @@
+{
+  "benchmark_status": "synthetic_candidate_no_independent_semantic_review",
+  "cases": 617,
+  "duplicate_predictions": [],
+  "entity_macro_f1": 0.0,
+  "entity_micro": {
+    "f1": 0.0,
+    "fn": 2574,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "expected_tasks": 1234,
+  "model_quality_interpretable": true,
+  "received_unique_tasks": 1234,
+  "relationship_by_group": {
+    "cross_reference": {
+      "SAME_ENTITY": {
+        "applicable_cases": 24,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 48,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "local": {
+        "f1": 0.0,
+        "fn": 48,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "public": {
+        "f1": 0.0,
+        "fn": 22,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      }
+    },
+    "entity": {
+      "EMPLOYED_BY": {
+        "applicable_cases": 71,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 94,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_ADDRESS": {
+        "applicable_cases": 94,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 104,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_API_KEY": {
+        "applicable_cases": 10,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 20,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_BANK_ACCOUNT": {
+        "applicable_cases": 138,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 158,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_CREDIT_CARD": {
+        "applicable_cases": 10,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 10,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_DATE_OF_BIRTH": {
+        "applicable_cases": 50,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 104,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_DIAGNOSIS": {
+        "applicable_cases": 10,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 10,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_EMAIL": {
+        "applicable_cases": 158,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 188,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_EMPLOYEE_ID": {
+        "applicable_cases": 96,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 173,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_IP_ADDRESS": {
+        "applicable_cases": 10,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 20,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_MEDICAL_RECORD": {
+        "applicable_cases": 10,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 10,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_NATIONAL_ID": {
+        "applicable_cases": 48,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 48,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_PASSWORD": {
+        "applicable_cases": 10,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 10,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_PHONE": {
+        "applicable_cases": 96,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 98,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_SALARY": {
+        "applicable_cases": 68,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 162,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_TEST_RESULT": {
+        "applicable_cases": 2,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "HAS_USERNAME": {
+        "applicable_cases": 30,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 40,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "MANAGES": {
+        "applicable_cases": 29,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 59,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "PRESCRIBED_MEDICATION": {
+        "applicable_cases": 10,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 10,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "PROJECT_OF": {
+        "applicable_cases": 59,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 69,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "WORKS_ON": {
+        "applicable_cases": 59,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 82,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "local": {
+        "f1": 0.0,
+        "fn": 1471,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "public": {
+        "f1": 0.0,
+        "fn": 196,
+        "fp": 304,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      }
+    },
+    "hierarchical": {
+      "ANCESTOR": {
+        "applicable_cases": 24,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 24,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "CHILD": {
+        "applicable_cases": 26,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 50,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "DESCENDANT": {
+        "applicable_cases": 24,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 24,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "DIRECT_SUBORDINATE": {
+        "applicable_cases": 26,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 50,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "DIRECT_SUPERIOR": {
+        "applicable_cases": 26,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 50,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "PARENT": {
+        "applicable_cases": 26,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 50,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "local": {
+        "f1": 0.0,
+        "fn": 248,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "public": {
+        "f1": 0.0,
+        "fn": 0,
+        "fp": 21,
+        "precision": 0.0,
+        "recall": null,
+        "tp": 0
+      }
+    },
+    "ordering": {
+      "EQUAL_TO": {
+        "applicable_cases": 24,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 48,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "GREATER_THAN": {
+        "applicable_cases": 58,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 106,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "LESS_THAN": {
+        "applicable_cases": 58,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 106,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "RANKING": {
+        "applicable_cases": 58,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 116,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "local": {
+        "f1": 0.0,
+        "fn": 376,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "public": {
+        "f1": 0.0,
+        "fn": 88,
+        "fp": 73,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      }
+    },
+    "quantitative": {
+      "AVERAGE": {
+        "applicable_cases": 58,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 58,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "DIFFERENCE": {
+        "applicable_cases": 58,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 58,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "PERCENTAGE": {
+        "applicable_cases": 58,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 58,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "RATIO": {
+        "applicable_cases": 55,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 55,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "SUM": {
+        "applicable_cases": 58,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 58,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "local": {
+        "f1": 0.0,
+        "fn": 287,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "public": {
+        "f1": 0.0,
+        "fn": 6,
+        "fp": 40,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      }
+    },
+    "temporal": {
+      "AFTER": {
+        "applicable_cases": 27,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 63,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "BEFORE": {
+        "applicable_cases": 27,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 63,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "DURATION": {
+        "applicable_cases": 27,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 27,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "SIMULTANEOUS": {
+        "applicable_cases": 18,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 36,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "TEMPORAL_ORDER": {
+        "applicable_cases": 27,
+        "exact_case_accuracy": 0.0,
+        "f1": 0.0,
+        "fn": 54,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "local": {
+        "f1": 0.0,
+        "fn": 243,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "public": {
+        "f1": 0.0,
+        "fn": 54,
+        "fp": 57,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      }
+    }
+  },
+  "successful_inference_tasks": 1234,
+  "unknown_predictions": [],
+  "unmeasured": [
+    "Cloud downstream utility",
+    "implicit semantic leakage",
+    "composition attack success",
+    "human semantic accuracy"
+  ]
+}

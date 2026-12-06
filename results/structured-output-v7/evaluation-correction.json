@@ -1,0 +1,25 @@
+{
+  "diagnostics_sha256": "30631c0d2512237850899afdeac8c78cbf39047b6869cbea8312f26873ec93b3",
+  "evaluator_sha256": "338b859100b5ae34737727b4557f5979932585d715b49db67f3ea92ac847f500",
+  "reason": "Evaluator correction: schema-optional local fact group no longer crashes; invalid gateway predictions now count all gold public facts as false negatives. Raw predictions unchanged.",
+  "runs": {
+    "v6a": {
+      "corrected_metrics_sha256": "ef42b042bf6082356f8b9c5e239bc6909b2a1ad087c4a7d5a327ad005f26c6c1",
+      "original_metrics_sha256": "34fdcb48865e39b877d635076cb675147cd0174742c9ecbff7b822312e579851",
+      "public_fact_fn": 165,
+      "raw_sha256": "146bdc2e6cd230d33581dc43f5b0a25dd1c9faa1fe6e66f9bd5acd263566a13d"
+    },
+    "v7a": {
+      "corrected_metrics_sha256": "4c571cb849698fcb28d3f00eaaea00be7f9067eceef201b5216b40fc0d0597de",
+      "original_metrics_sha256": "91b44d4aaebfe7e7cb4fbfce69bced42aefd1afc4f396b91e94bedfab2f0da60",
+      "public_fact_fn": 165,
+      "raw_sha256": "f64b8f187dcdc63dbb975e66d92802d6e456a479c7a0d475e3735a6406ac3e15"
+    },
+    "v7b": {
+      "corrected_metrics_sha256": "5f9a922902d3476efc1e8c75f75eb5fd380af5ed3245b405a8db4afa277b9ce1",
+      "original_metrics_sha256": "64ac190f6f0c7a378e2c03cf9157e5afc971e7e1c9a68bfbb3f0d62bd810b2bb",
+      "public_fact_fn": 165,
+      "raw_sha256": "5fd3b491421289878e75b20fadb24df8b1c5e5a2bb5a98251991f12c7061cc75"
+    }
+  }
+}

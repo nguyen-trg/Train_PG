@@ -1,0 +1,36 @@
+{
+  "model_source": "nguyendio/notebook2f33a9173b",
+  "prompt_and_gold_output_lengths": {
+    "benchmark": {
+      "gateway_release": {
+        "gold_output_max": 1311,
+        "gold_output_p95": 1114,
+        "input_max": 598,
+        "input_p95": 557
+      },
+      "local_annotation": {
+        "gold_output_max": 3254,
+        "gold_output_p95": 2887,
+        "input_max": 598,
+        "input_p95": 557
+      }
+    },
+    "smoke": {
+      "gateway_release": {
+        "gold_output_max": 1423,
+        "gold_output_p95": 1313,
+        "input_max": 587,
+        "input_p95": 553
+      },
+      "local_annotation": {
+        "gold_output_max": 3296,
+        "gold_output_p95": 3072,
+        "input_max": 587,
+        "input_p95": 553
+      }
+    }
+  },
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer_json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "transformers_version": "5.25.0"
+}

@@ -1,0 +1,380 @@
+{
+  "cross_reference": {
+    "SAME_ENTITY": {
+      "applicable_cases": 4,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "local": {
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "public": {
+      "f1": 0.0,
+      "fn": 4,
+      "fp": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "entity": {
+    "EMPLOYED_BY": {
+      "applicable_cases": 5,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 7,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "HAS_DATE_OF_BIRTH": {
+      "applicable_cases": 6,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 16,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "HAS_EMPLOYEE_ID": {
+      "applicable_cases": 9,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 19,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "HAS_SALARY": {
+      "applicable_cases": 8,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 24,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "MANAGES": {
+      "applicable_cases": 5,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 11,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "WORKS_ON": {
+      "applicable_cases": 2,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 3,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "local": {
+      "f1": 0.0,
+      "fn": 80,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "public": {
+      "f1": 0.0,
+      "fn": 43,
+      "fp": 18,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "hierarchical": {
+    "ANCESTOR": {
+      "applicable_cases": 4,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 4,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "CHILD": {
+      "applicable_cases": 4,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "DESCENDANT": {
+      "applicable_cases": 4,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 4,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "DIRECT_SUBORDINATE": {
+      "applicable_cases": 4,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "DIRECT_SUPERIOR": {
+      "applicable_cases": 4,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "PARENT": {
+      "applicable_cases": 4,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "local": {
+      "f1": 0.0,
+      "fn": 40,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "public": {
+      "f1": 0.0,
+      "fn": 10,
+      "fp": 19,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "ordering": {
+    "EQUAL_TO": {
+      "applicable_cases": 6,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 12,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "GREATER_THAN": {
+      "applicable_cases": 8,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 18,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "LESS_THAN": {
+      "applicable_cases": 8,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 18,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "RANKING": {
+      "applicable_cases": 8,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 16,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "local": {
+      "f1": 0.0,
+      "fn": 64,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "public": {
+      "f1": 0.0,
+      "fn": 32,
+      "fp": 15,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "quantitative": {
+    "AVERAGE": {
+      "applicable_cases": 8,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "DIFFERENCE": {
+      "applicable_cases": 8,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "PERCENTAGE": {
+      "applicable_cases": 8,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "RATIO": {
+      "applicable_cases": 7,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 7,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "SUM": {
+      "applicable_cases": 8,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "local": {
+      "f1": 0.0,
+      "fn": 39,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "public": {
+      "f1": 0.0,
+      "fn": 4,
+      "fp": 19,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "temporal": {
+    "AFTER": {
+      "applicable_cases": 5,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 11,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "BEFORE": {
+      "applicable_cases": 5,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 11,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "DURATION": {
+      "applicable_cases": 5,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 5,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "SIMULTANEOUS": {
+      "applicable_cases": 4,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 8,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "TEMPORAL_ORDER": {
+      "applicable_cases": 5,
+      "exact_case_accuracy": 0.0,
+      "f1": 0.0,
+      "fn": 10,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "local": {
+      "f1": 0.0,
+      "fn": 45,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "public": {
+      "f1": 0.0,
+      "fn": 18,
+      "fp": 15,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "active_slots_used": 0,
+  "by_status": {
+    "shard_downloaded": 8
+  },
+  "case_tasks_downloaded": 1234,
+  "kernel_refs": {
+    "baseline-v5-001-s00": "nguyendio/privacy-gateway-baseline-baseline-v5-001-s00",
+    "baseline-v5-001-s01": "nguyendio/privacy-gateway-baseline-baseline-v5-001-s01",
+    "baseline-v5-001-s02": "nguyendio/privacy-gateway-baseline-baseline-v5-001-s02",
+    "baseline-v5-001-s03": "nguyendio/privacy-gateway-baseline-baseline-v5-001-s03",
+    "baseline-v5-001-s04": "nguyendio/privacy-gateway-baseline-baseline-v5-001-s04",
+    "baseline-v5-001-s05": "nguyendio/privacy-gateway-baseline-baseline-v5-001-s05",
+    "baseline-v5-001-s06": "nguyendio/privacy-gateway-baseline-baseline-v5-001-s06",
+    "baseline-v5-001-s07": "nguyendio/privacy-gateway-baseline-baseline-v5-001-s07"
+  },
+  "run_id": "baseline-v5-001",
+  "shards": 8
+}

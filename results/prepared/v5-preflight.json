@@ -1,0 +1,68 @@
+{
+  "benchmark_forbidden_key_occurrences": 0,
+  "benchmark_prompt_count": 1234,
+  "budget": {
+    "benchmark_max_input_only": {
+      "gateway_release": 2462,
+      "local_annotation": 4073
+    },
+    "max_input_tokens": 6144,
+    "max_new_tokens_by_task": {
+      "gateway_release": 5120,
+      "local_annotation": 6144
+    },
+    "model_context_tokens": 32768,
+    "selection_max_input": 4111,
+    "selection_max_pretty_output_by_task": {
+      "gateway_release": 1759,
+      "local_annotation": 4170
+    }
+  },
+  "hashes": {
+    "Data/schemas/gateway_release.schema.json": "825d4a8e4d7989b852b3292b6ff8ac81a5a0ab3f9fe293c652d2e802a7581e0c",
+    "Data/schemas/local_annotation.schema.json": "c289de6da1368d7f802ea8dfe3d06143d9641900c6b6e0762ba82225b213adc6",
+    "benchmarks/v1/benchmark.jsonl": "3b7ccbfc84b9376cd8042bc248d261c8881b9e511c44b4dd478a619e19d0cfa8",
+    "configs/baseline-v5.json": "978414afbb62a3e94f93a912062cc6273c63e23e66261556ef43370e7c81bbac",
+    "configs/field-instructions-v5.json": "c6e2c191a24c09b9402e475b38cb6d9369bd7d221ce2369ec231d7c61fe02c12",
+    "configs/prompt-contract-v5.json": "8f8928c701e1e9f346fb4a43cdefd4862cab9bdb7cb89ef37b6ab91b05ca3db0",
+    "kaggle/baseline/runner.py": "e52d63572542ba8d04aa9d3c2ab3d32ccd833d3311ed005bbdc534d1dd1e83ba",
+    "src/privacy_gateway/core.py": "cefe68707a14a3d33e27689a0135a13833c4c18e4d52d57abed7c10622b13df2",
+    "src/privacy_gateway/evaluation.py": "da9758a7307a13c44d40633775f27282dba7eed24e0f505cd9558f36bfbec5f8"
+  },
+  "passed": true,
+  "prompt_version": "v5",
+  "sft": {
+    "train/gateway_release": {
+      "assistant_schema_valid": 1717,
+      "role_shape_valid": 1717,
+      "samples": 1717,
+      "system_differs_from_sft": 1717,
+      "user_payload_preserved": 1717,
+      "user_payload_shape_valid": 1717
+    },
+    "train/local_annotation": {
+      "assistant_schema_valid": 1717,
+      "role_shape_valid": 1717,
+      "samples": 1717,
+      "system_differs_from_sft": 1717,
+      "user_payload_preserved": 1717,
+      "user_payload_shape_valid": 1717
+    },
+    "validation/gateway_release": {
+      "assistant_schema_valid": 317,
+      "role_shape_valid": 317,
+      "samples": 317,
+      "system_differs_from_sft": 317,
+      "user_payload_preserved": 317,
+      "user_payload_shape_valid": 317
+    },
+    "validation/local_annotation": {
+      "assistant_schema_valid": 317,
+      "role_shape_valid": 317,
+      "samples": 317,
+      "system_differs_from_sft": 317,
+      "user_payload_preserved": 317,
+      "user_payload_shape_valid": 317
+    }
+  }
+}

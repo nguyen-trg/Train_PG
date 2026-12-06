@@ -1,0 +1,54 @@
+{
+  "limit": 6144,
+  "prompt_version": {
+    "v5": {
+      "gateway_release": {
+        "count": 23,
+        "max": 2451,
+        "min": 2268,
+        "p50": 2375,
+        "p90": 2417
+      },
+      "local_annotation": {
+        "count": 23,
+        "max": 4062,
+        "min": 3879,
+        "p50": 3986,
+        "p90": 4028
+      }
+    },
+    "v6a": {
+      "gateway_release": {
+        "count": 23,
+        "max": 2442,
+        "min": 2259,
+        "p50": 2366,
+        "p90": 2408
+      },
+      "local_annotation": {
+        "count": 23,
+        "max": 4021,
+        "min": 3838,
+        "p50": 3945,
+        "p90": 3987
+      }
+    },
+    "v6b": {
+      "gateway_release": {
+        "count": 23,
+        "max": 3257,
+        "min": 3074,
+        "p50": 3181,
+        "p90": 3223
+      },
+      "local_annotation": {
+        "count": 23,
+        "max": 5001,
+        "min": 4818,
+        "p50": 4925,
+        "p90": 4967
+      }
+    }
+  },
+  "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+}

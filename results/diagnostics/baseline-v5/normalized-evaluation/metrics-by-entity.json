@@ -1,0 +1,162 @@
+{
+  "ADDRESS": {
+    "f1": 0.0,
+    "fn": 108,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "API_KEY": {
+    "f1": 0.0,
+    "fn": 22,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "BANK_ACCOUNT": {
+    "f1": 0.0,
+    "fn": 168,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "CREDIT_CARD": {
+    "f1": 0.0,
+    "fn": 16,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "DATE_OF_BIRTH": {
+    "f1": 0.0,
+    "fn": 104,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "DIAGNOSIS": {
+    "f1": 0.0,
+    "fn": 10,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "EMAIL": {
+    "f1": 0.0,
+    "fn": 194,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "EMPLOYEE_ID": {
+    "f1": 0.0,
+    "fn": 175,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "IP_ADDRESS": {
+    "f1": 0.0,
+    "fn": 20,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "MEDICAL_RECORD_ID": {
+    "f1": 0.0,
+    "fn": 12,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "MEDICAL_TEST_RESULT": {
+    "f1": 0.0,
+    "fn": 2,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "MEDICATION": {
+    "f1": 0.0,
+    "fn": 10,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "NATIONAL_ID": {
+    "f1": 0.0,
+    "fn": 48,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "ORGANIZATION": {
+    "f1": 0.0,
+    "fn": 316,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "PASSWORD": {
+    "f1": 0.0,
+    "fn": 10,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "PERSON": {
+    "f1": 0.0,
+    "fn": 897,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "PHONE": {
+    "f1": 0.0,
+    "fn": 102,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "PROJECT": {
+    "f1": 0.0,
+    "fn": 150,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "SALARY": {
+    "f1": 0.0,
+    "fn": 166,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "USERNAME": {
+    "f1": 0.0,
+    "fn": 44,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+  }
+}

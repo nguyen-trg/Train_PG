@@ -1,0 +1,35 @@
+{
+  "case_document_ids": 644,
+  "cases": 617,
+  "documents": 644,
+  "fact_groups": {
+    "cross_reference": 48,
+    "entity": 1471,
+    "hierarchical": 248,
+    "ordering": 376,
+    "quantitative": 287,
+    "temporal": 243
+  },
+  "files_sha256": {
+    "Data/schemas/envelope.schema.json": "0a13b5162fbf499bbdfa1724ba9deaa5fc3566eb47eb3c420e5df69775b01295",
+    "Data/schemas/gateway_release.schema.json": "825d4a8e4d7989b852b3292b6ff8ac81a5a0ab3f9fe293c652d2e802a7581e0c",
+    "Data/schemas/local_annotation.schema.json": "c289de6da1368d7f802ea8dfe3d06143d9641900c6b6e0762ba82225b213adc6",
+    "benchmark.jsonl": "3b7ccbfc84b9376cd8042bc248d261c8881b9e511c44b4dd478a619e19d0cfa8",
+    "configs/prompt-contract.json": "c87a7328dc5aba021778ce072e56dad7bcb17c5beef1b2e8031a5ce07e747455"
+  },
+  "policy_modes": {
+    "ALLOW": 39,
+    "CONDITIONAL": 39,
+    "DENY": 39,
+    "legacy": 500
+  },
+  "public_decisions": {
+    "ALLOW": 177,
+    "DENY": 383,
+    "PARTIAL": 57
+  },
+  "source": "Data/benchmark-candidate.jsonl",
+  "split_isolation": "case IDs, lineage IDs, exact source text checked against train/validation/test",
+  "status": "synthetic_candidate_no_independent_semantic_review",
+  "version": "v1"
+}

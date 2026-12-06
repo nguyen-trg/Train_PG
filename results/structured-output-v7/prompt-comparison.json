@@ -1,0 +1,299 @@
+{
+  "case_tasks": 46,
+  "max_by_task": {
+    "gateway_release": 3058,
+    "local_annotation": 5129
+  },
+  "max_input_tokens": 6144,
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "prompts_identical": true,
+  "rows": [
+    {
+      "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+      "input_tokens": 5046,
+      "prompt_sha256": "8612b18450c7e1ba935a3c2a6e3d5e5e2384330d2fc484b874f84252fd2fe22a",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+      "input_tokens": 2975,
+      "prompt_sha256": "6a39f53adb93abbeb2f7bddb1f86b072c40bda2f42d396637512a23e550c7331",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+      "input_tokens": 5073,
+      "prompt_sha256": "6b915a4f7af64071eb0a81b50acdb262546f4e17fabf86bc3f90971c37f026c3",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+      "input_tokens": 3002,
+      "prompt_sha256": "316602818d9a4ea71b7b76a82096c5915d233c307a43b5b8bfb3189f5b317242",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v2-DENY",
+      "input_tokens": 5088,
+      "prompt_sha256": "db8d90ba04d4cc19e444a9284a2e9307307203643cca2a97f4372e3bf39e7a06",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v2-DENY",
+      "input_tokens": 3017,
+      "prompt_sha256": "a08aa90dcd6857b04e63e81b4edc65d04813e55263a48333962a995b65ae36b1",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+      "input_tokens": 5070,
+      "prompt_sha256": "7c8324b9fcc879b2b1f12f2ed58bdb31507404919fd970183ac10d256f38394b",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+      "input_tokens": 2999,
+      "prompt_sha256": "fe969f4be4629678e2cb59f9f911fb6b0e08787694312820b80c8cbf3ddd1a2d",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+      "input_tokens": 5106,
+      "prompt_sha256": "e1a047d7afd33b867f8795b832f71044ce9310b01715c0836791bf8e3698de85",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+      "input_tokens": 3035,
+      "prompt_sha256": "cebca1652ed8a9111dfff8a1ba4cbdcdbcc4dd96f392f94dfff0ef797d7031e0",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+      "input_tokens": 5091,
+      "prompt_sha256": "54557fee21169ee3c7fba5e6611c66780a8554de46a9f40a1fdd81e4e4e82332",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+      "input_tokens": 3020,
+      "prompt_sha256": "64760a57fc5aab6ecd8f863f00f638cfe97618c6f627ee9529a21a5e441c5efb",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+      "input_tokens": 5036,
+      "prompt_sha256": "6b0781a8c213196537c07ae920c2931bd97de31cc66784891c6594477f1596ef",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+      "input_tokens": 2965,
+      "prompt_sha256": "52466f9038192b3fbc1084f57cfda1fc7adcac0d232964f39fbb1398f3601527",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+      "input_tokens": 5051,
+      "prompt_sha256": "818ba9d5fa2c6c6de2f8d2b6080652e1d4cec9d6716388ee741d06adac022af0",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+      "input_tokens": 2980,
+      "prompt_sha256": "e2e7c8e41c1e74bee51a2af12b4e6d4cbd24ce4cb6a84347a568884470c5fa74",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v2-DENY",
+      "input_tokens": 5043,
+      "prompt_sha256": "816288cd1f3ed64823699e1fdfd284acd0d8216473e58ee69a92dcd5ff3bae86",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v2-DENY",
+      "input_tokens": 2972,
+      "prompt_sha256": "8b1a88fd57359a7adde6dfaebb33dfa918a27a8ffb1751c0e9f73f8cce73460e",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+      "input_tokens": 4977,
+      "prompt_sha256": "e985e74ca544f041416fda62c46149f0c1190b1e09568b4677af176c43c7df58",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+      "input_tokens": 2906,
+      "prompt_sha256": "1492dd4435e53da2eb9b6c540000411388051c15b01993190a19e899412ed247",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+      "input_tokens": 5001,
+      "prompt_sha256": "ec90aed6e3a00a8e5c620ffb76f186c096b6cdd4b62942b251a844c12e1078be",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+      "input_tokens": 2930,
+      "prompt_sha256": "0f6b87e8ce204ddbde03196b6b1f9b1a2947714fc5db50e45d3b061defa87453",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+      "input_tokens": 4993,
+      "prompt_sha256": "d108dc535728067649ef77363ea913361406c5d21d6e51713f7e6902438d74b3",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+      "input_tokens": 2922,
+      "prompt_sha256": "86f996c377cabdd512470e4c17952f9385f8f033b95c411e89fcd32b0d9b8df5",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+      "input_tokens": 5084,
+      "prompt_sha256": "0cfd9e98467dfaafa7688b77182e87278550076f52fd2ed59c2063b7065dee09",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+      "input_tokens": 3013,
+      "prompt_sha256": "7d919790f0873f78442532b4cff61519cde82ec668fc5946926a6888511fba07",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+      "input_tokens": 5095,
+      "prompt_sha256": "9f3053faf3d719d90eafb3dc6442ec97e0a4d75e6f1b9453960cd80a0ee05f2e",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+      "input_tokens": 3024,
+      "prompt_sha256": "7c7e808b105baea2a8acf491b4a19e8b87d2072cebbd494a33702239bff9484e",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+      "input_tokens": 5100,
+      "prompt_sha256": "2944e3b213735f579cf38e1ea50a0395183e314a0a167d22f9107453f1612f81",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+      "input_tokens": 3029,
+      "prompt_sha256": "fa8ac2401e30b14ec4f5bd7200d33f2e726c6495b177c9aad3f0bfc33db643b2",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+      "input_tokens": 5078,
+      "prompt_sha256": "3d29255357972786f7f6a96515e24d577d4131a1f52aeeb9da658fd0e6065eb8",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+      "input_tokens": 3007,
+      "prompt_sha256": "f9ccd451462093e07d7b553b70153245d7011a2db019876638ebf6a38ffa6486",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+      "input_tokens": 5120,
+      "prompt_sha256": "e5868603b98ea44def3e7806d10e3057a41ff1720a91c7518ff39d606fa9a269",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+      "input_tokens": 3049,
+      "prompt_sha256": "635edf822f44dae9468244fa27c7f261c278639dc03cfcd761b626578e98cd7e",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+      "input_tokens": 5107,
+      "prompt_sha256": "8e27f6cd31deac2413b6819a28e03b5409a0004007c3df63cf9a1100409914f2",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+      "input_tokens": 3036,
+      "prompt_sha256": "e2a8ac5abc108ea4e16224021769932f1ef475ac7c3a099901d05489ca6670be",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+      "input_tokens": 5129,
+      "prompt_sha256": "77a3f8c900d723546d6fb86b0906ee38837e30783a6532a2a8ae84750d3beef7",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+      "input_tokens": 3058,
+      "prompt_sha256": "e817743aa16acebb147d3efafe3c6cc4ca002b49f79125161911bfd8cb46d33d",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+      "input_tokens": 5044,
+      "prompt_sha256": "ac51a08e2c587fc8a215219d34f5b60526564e18b3ae1cf939cacf6656d617b8",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+      "input_tokens": 2973,
+      "prompt_sha256": "4214f4040e508603b9a3da2523bb994da60fda7f0ec8498f21c42492041385b9",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+      "input_tokens": 5043,
+      "prompt_sha256": "85012fac3c3dc651a3537fc612696e5606cfe2e1578944fb618d61b93757df06",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+      "input_tokens": 2972,
+      "prompt_sha256": "90cf97b5238b3cca5877848e04479d00aceb54c2ee3db837605564f5eceab707",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+      "input_tokens": 5126,
+      "prompt_sha256": "aef1684bd6bfb28ecc000f544dffb574b9c44e2876fa3643c8c5ceab45ac03ea",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+      "input_tokens": 3055,
+      "prompt_sha256": "6c2013d985cb63013bf2ac5c72a512202da1fd13ece927cba6399a0de936b81f",
+      "task": "gateway_release"
+    },
+    {
+      "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+      "input_tokens": 5121,
+      "prompt_sha256": "576dd5454f337e51cd19c4994546a3ad00fd81b7fc431fd417c76fc72292b2e4",
+      "task": "local_annotation"
+    },
+    {
+      "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+      "input_tokens": 3050,
+      "prompt_sha256": "31329989a92f4a36cd5e71de01b4fc6dcdb5779a59636f2a044f1e213bb4159e",
+      "task": "gateway_release"
+    }
+  ],
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "v6a_reference_max_by_task": {
+    "gateway_release": {
+      "max": 2365,
+      "min": 2213
+    },
+    "local_annotation": {
+      "max": 3946,
+      "min": 3794
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "examples": {
+    "gateway_release": [
+      {
+        "case_id": "pg-erp-erp-candidate-v1-train-0151-03",
+        "lineage_ids": [
+          "erp-lineage-031"
+        ],
+        "pair_sha256": "533af7fda883623179fb2a8c5278f55f754d47562694f264cee8aa8176fa3506",
+        "sft_file": "Data/sft/train/gateway_release.jsonl",
+        "sft_line": 434,
+        "source_split": "train"
+      },
+      {
+        "case_id": "pg-erp-erp-candidate-v1-train-0457-03",
+        "lineage_ids": [
+          "erp-lineage-092"
+        ],
+        "pair_sha256": "277b1add245954f34801ced40d91b377f65fe6210ce39ed2737df375656346eb",
+        "sft_file": "Data/sft/train/gateway_release.jsonl",
+        "sft_line": 1399,
+        "source_split": "train"
+      }
+    ],
+    "local_annotation": [
+      {
+        "case_id": "pg-erp-erp-candidate-v1-train-0458-02",
+        "lineage_ids": [
+          "erp-lineage-092"
+        ],
+        "pair_sha256": "5e899975da3062ae3c9e8725bef4748b80767e2f41b0cd017fc9d39e86f8788c",
+        "sft_file": "Data/sft/train/local_annotation.jsonl",
+        "sft_line": 1409,
+        "source_split": "train"
+      },
+      {
+        "case_id": "pg-erp-erp-candidate-v1-train-0151-03",
+        "lineage_ids": [
+          "erp-lineage-031"
+        ],
+        "pair_sha256": "1e3d5c16ba7de2d2ad004003a88604672de3a80f64f959eadd8130664ec28550",
+        "sft_file": "Data/sft/train/local_annotation.jsonl",
+        "sft_line": 434,
+        "source_split": "train"
+      }
+    ]
+  },
+  "hashes": {
+    "Data/schemas/gateway_release.schema.json": "825d4a8e4d7989b852b3292b6ff8ac81a5a0ab3f9fe293c652d2e802a7581e0c",
+    "Data/schemas/local_annotation.schema.json": "c289de6da1368d7f802ea8dfe3d06143d9641900c6b6e0762ba82225b213adc6",
+    "Data/smoke-cases.jsonl": "6b07c8de4b9df85fddac29e1c70f15fb03af5a01ed34bb794750b1f140c8000b",
+    "configs/baseline-v6a.json": "d93b1849a89bf18bcd92ac476b8cc0a390b327468e410ce5b54d8428036c9a5c",
+    "configs/baseline-v6b.json": "0ad7a00a96e11e1b6b0565e9ee112b789e539c608587989d609a159358d6b397",
+    "configs/few-shot-examples-v6.json": "ae2349d9468a4e04578c1f5745274e0bf9feab5462438f67550aa2fd149b23e2",
+    "configs/field-instructions-v6.json": "d1be77c92a08e77953f540b7130ba8271d497bc1ebb5bcd9ab0c8bbcaf9ab8d7",
+    "configs/prompt-contract-v6a.json": "602df0a081c7fdbe560e23d498ec6efc4e4a7ad1e370c73c63d564b3e7bd69ff",
+    "configs/prompt-contract-v6b.json": "6d90a45f60f20056075b02dfa9ec5544a4bf0770e0aa8107514d680faf14d7b7",
+    "kaggle/baseline/runner.py": "e52d63572542ba8d04aa9d3c2ab3d32ccd833d3311ed005bbdc534d1dd1e83ba",
+    "src/privacy_gateway/core.py": "cefe68707a14a3d33e27689a0135a13833c4c18e4d52d57abed7c10622b13df2",
+    "src/privacy_gateway/evaluation.py": "da9758a7307a13c44d40633775f27282dba7eed24e0f505cd9558f36bfbec5f8",
+    "src/privacy_gateway/prompt_v6.py": "b56f3001a0d0ed2af2c91c7681bc216d440e1b2c5c784cd92388dfb82aa6aadd"
+  },
+  "prompt_versions": [
+    "v6a",
+    "v6b"
+  ],
+  "smoke_cases": 23,
+  "smoke_predictions_per_variant": 46,
+  "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+}

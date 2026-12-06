@@ -1,0 +1,6 @@
+{
+  "version": "v7",
+  "intro": "Đây là BẢN ĐỒ CẤU TRÚC, không phải câu trả lời cho case. Mỗi mảng có thể có 0 hoặc nhiều phần tử do bạn tự xác định từ input và policy. Thay tất cả placeholders bằng giá trị tự suy ra; không sao chép placeholders. Chỉ dùng tên trường và cấp lồng nhau được chỉ ra. Trả đúng một JSON object ở cấp root, không thêm wrapper task, Markdown hoặc lời giải thích.",
+  "local_annotation": "Tự xác định document, entity, mention offsets Unicode, identity, action/token, measure, fact và issue. facts[] nhận 0 hoặc nhiều object thuộc sáu nhóm bên dưới. Evidence và Ref phải trỏ đúng document/entity được dự đoán. Các trường tùy chọn chỉ thêm khi có căn cứ và đúng schema.",
+  "gateway_release": "Tự xác định decision, public text/ref và facts được policy cho phép. released_facts[] nhận 0 hoặc nhiều object của sáu nhóm; operation phải hợp group. Không đưa private IDs, raw evidence hoặc giá trị nhạy cảm gốc vào public view. DENY có các mảng công bố rỗng."
+}

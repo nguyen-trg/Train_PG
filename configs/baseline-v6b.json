@@ -1,0 +1,14 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "model_source": "nguyendio/notebook2f33a9173b",
+  "license_expected": "apache-2.0",
+  "seed": 61201,
+  "max_input_tokens": 6144,
+  "max_new_tokens": 4096,
+  "max_new_tokens_by_task": {"local_annotation": 6144, "gateway_release": 5120},
+  "batch_size": 1,
+  "do_sample": false,
+  "precision": "float16",
+  "prompt_version": "v6b"
+}

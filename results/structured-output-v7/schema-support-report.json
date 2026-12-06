@@ -1,0 +1,103 @@
+{
+  "engine": "xgrammar",
+  "framework_selection": {
+    "alternatives": {
+      "Jsonformer": "Official README documents only basic string/number/boolean/array/object schema types; its fixed-token generation is a poor fit for these oneOf and conditional fact contracts.",
+      "LM Format Enforcer": "Documented Transformers/JSON-schema integration; not installed after XGrammar passed the actual compatibility gate.",
+      "Outlines": "Documented Transformers/JSON-schema backend; not installed after XGrammar passed the actual compatibility gate."
+    },
+    "chosen": "XGrammar 0.2.9",
+    "reason": "Official Hugging Face logits processor API compiled both task schemas, passed grammar fixtures and generated with Qwen3.5-0.8B on the 4 GB CUDA GPU without changing model weights or generation settings.",
+    "sources": [
+      "https://github.com/mlc-ai/xgrammar/blob/main/docs/start/quick_start.md",
+      "https://github.com/dottxt-ai/outlines/blob/main/docs/guide/architecture.md",
+      "https://github.com/noamgat/lm-format-enforcer",
+      "https://github.com/1rgs/jsonformer"
+    ]
+  },
+  "license": "Apache 2.0",
+  "limits": [
+    "JSON grammar cannot verify referential integrity, offsets, identity, policy, evidence or sensitive-value leakage.",
+    "Local oneOf is compiled by XGrammar with an anyOf fallback warning; exact-one semantics remain official-validator-only.",
+    "Gateway conditional allOf/if/then is rewritten as six disjoint group branches in a derived decoding schema; the official schema remains final authority."
+  ],
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "official_validator_only": [
+    "Exact-one semantics of local oneOf (XGrammar warns about anyOf fallback)",
+    "Original gateway allOf/if/then form (replaced by six disjoint branches)",
+    "Referential consistency and policy/semantic constraints"
+  ],
+  "strict_mode": true,
+  "tasks": {
+    "gateway_release": {
+      "compile_seconds": 0.007818457999974271,
+      "compile_success": true,
+      "decoding_schema_sha256": "f801121a4f8d0443b19d69f55299b2f643c8fe46c8edddac7e304f1c8301bbc8",
+      "derivation": "PublicFact allOf/if/then replaced by anyOf of six disjoint group-operation branches",
+      "keywords": [
+        "$defs",
+        "$ref",
+        "additionalProperties",
+        "allOf",
+        "anyOf",
+        "const",
+        "enum",
+        "if",
+        "properties",
+        "required",
+        "then",
+        "type"
+      ],
+      "official_schema_sha256": "825d4a8e4d7989b852b3292b6ff8ac81a5a0ab3f9fe293c652d2e802a7581e0c"
+    },
+    "local_annotation": {
+      "compile_seconds": 0.030447377999962555,
+      "compile_success": true,
+      "decoding_schema_sha256": "ed5f9018c35d9f6bc535c88972465f9dcef41f6386ef42870d6fa4c233c49ce8",
+      "derivation": "identity; oneOf exactness not guaranteed by grammar",
+      "keywords": [
+        "$defs",
+        "$ref",
+        "additionalProperties",
+        "anyOf",
+        "const",
+        "enum",
+        "minItems",
+        "minimum",
+        "oneOf",
+        "properties",
+        "required",
+        "type"
+      ],
+      "official_schema_sha256": "c289de6da1368d7f802ea8dfe3d06143d9641900c6b6e0762ba82225b213adc6"
+    }
+  },
+  "v6a_comparability": {
+    "same_batch_size": 1,
+    "same_context_budget": 6144,
+    "same_generation_caps": {
+      "gateway_release": 5120,
+      "local_annotation": 6144
+    },
+    "same_generation_config": true,
+    "same_model_files": true,
+    "same_precision": "float16",
+    "same_seed": 61201,
+    "same_tokenizer_chat_template": true,
+    "v6a_cuda": "13.2",
+    "v6a_gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "v6a_torch": "2.15.0+cu132",
+    "v6a_transformers": "5.25.0"
+  },
+  "verified_by_fixtures": [
+    "JSON root object",
+    "required and additional properties",
+    "nested objects",
+    "arrays and minItems",
+    "enums and constants",
+    "nullable fields",
+    "six fact groups",
+    "gateway group-operation pairing after derivation"
+  ],
+  "version": "0.2.9"
+}

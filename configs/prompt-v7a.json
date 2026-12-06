@@ -1,0 +1,6 @@
+{
+  "version": "v7a",
+  "base_prompt": "v6a",
+  "template_resource": "configs/output-templates-v7.json",
+  "method": "template_guided_unconstrained"
+}

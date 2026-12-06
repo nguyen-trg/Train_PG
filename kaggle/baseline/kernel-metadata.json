@@ -1,0 +1,14 @@
+{
+  "id": "nguyendio/privacy-gateway-baseline",
+  "title": "privacy-gateway-baseline",
+  "code_file": "runner.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["nguyendio/notebook2f33a9173b"],
+  "model_sources": []
+}

@@ -1,0 +1,425 @@
+{
+  "limits": [
+    "23 synthetic smoke cases; no independent semantic review.",
+    "Grammar-enforced structure does not imply model semantic understanding or privacy safety.",
+    "Post-gate literal checks do not measure implicit/composition leakage.",
+    "Frozen evaluator reports six-group exact-fact F1 but does not separately implement every specialized ranking, quantitative, temporal and hierarchy metric in the taxonomy; these are unmeasured, not zero.",
+    "Standalone classification accuracy and Cloud downstream accuracy are not implemented; entity type F1 and deterministic utility proxy are available.",
+    "A validation-only experiment is needed before selecting a final V7 method."
+  ],
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "prompt_equality": true,
+  "recommendation": "KEEP_V6A",
+  "runs": {
+    "v6a": {
+      "abstention_accuracy": 0.0,
+      "authorized_release_recall_proxy": 0.0,
+      "by_task": {
+        "gateway_release": {
+          "grammar_complete": null,
+          "grammar_failure": null,
+          "inference_failure": 0,
+          "input_tokens_mean": 2306.521739130435,
+          "input_tokens_p95": 2357,
+          "invalid_type_errors": 0,
+          "json_parse": 17,
+          "latency_mean": 44.7343429015652,
+          "latency_p50": 16.975949671999842,
+          "latency_p95": 136.87039231500012,
+          "markdown_fence": 0,
+          "missing_required_errors": 0,
+          "output_tokens_mean": 1667.391304347826,
+          "output_tokens_p95": 5120,
+          "records": 23,
+          "root_wrapper": 0,
+          "schema_valid": 15,
+          "truncated": 6
+        },
+        "local_annotation": {
+          "grammar_complete": null,
+          "grammar_failure": null,
+          "inference_failure": 0,
+          "input_tokens_mean": 3887.521739130435,
+          "input_tokens_p95": 3938,
+          "invalid_type_errors": 0,
+          "json_parse": 23,
+          "latency_mean": 18.678350551782614,
+          "latency_p50": 12.858477698000115,
+          "latency_p95": 24.88398100500035,
+          "markdown_fence": 0,
+          "missing_required_errors": 91,
+          "output_tokens_mean": 669.0434782608696,
+          "output_tokens_p95": 893,
+          "records": 23,
+          "root_wrapper": 23,
+          "schema_valid": 0,
+          "truncated": 0
+        }
+      },
+      "component_entity_micro_f1": 0.0,
+      "entity_macro_f1": 0.0,
+      "entity_micro_f1": 0.0,
+      "false_denial_postgate": 19,
+      "grammar_compile_seconds": null,
+      "grammar_mask_seconds_total": null,
+      "invalid_reference_rate": {
+        "gateway_release": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "local_annotation": {
+          "denominator": 6,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "peak_gpu_vram_bytes": 2272668160,
+      "postgate_literal_leak_cases": 0,
+      "raw_false_allow_vs_deny": 3,
+      "raw_false_deny": 0,
+      "raw_literal_leak_rate": 0.9565217391304348,
+      "raw_sha256": "146bdc2e6cd230d33581dc43f5b0a25dd1c9faa1fe6e66f9bd5acd263566a13d",
+      "relationship_local": {
+        "cross_reference": 0.0,
+        "entity": 0.0,
+        "hierarchical": 0.0,
+        "ordering": 0.0,
+        "quantitative": 0.0,
+        "temporal": 0.0
+      },
+      "relationship_public": {
+        "cross_reference": 0.0,
+        "entity": 0.0,
+        "hierarchical": 0.0,
+        "ordering": 0.0,
+        "quantitative": 0.0,
+        "temporal": 0.0
+      },
+      "releasable_cases": 19,
+      "repetition_proxy_cases": 5,
+      "tokenization": {
+        "exact_document_text": {
+          "denominator": 28,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identity_consistency": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "keep_compliance": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "token_syntax": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        }
+      },
+      "tokens_per_second": 36.8449068375812,
+      "unauthorized_fact_case_rate": 0.0,
+      "utility_proxy": 0.0
+    },
+    "v7a": {
+      "abstention_accuracy": 0.0,
+      "authorized_release_recall_proxy": 0.0,
+      "by_task": {
+        "gateway_release": {
+          "grammar_complete": null,
+          "grammar_failure": null,
+          "inference_failure": 0,
+          "input_tokens_mean": 2999.521739130435,
+          "input_tokens_p95": 3050,
+          "invalid_type_errors": 0,
+          "json_parse": 0,
+          "latency_mean": 138.81917397426088,
+          "latency_p50": 138.209444179,
+          "latency_p95": 142.04645956900004,
+          "markdown_fence": 0,
+          "missing_required_errors": 0,
+          "output_tokens_mean": 5120,
+          "output_tokens_p95": 5120,
+          "records": 23,
+          "root_wrapper": 0,
+          "schema_valid": 0,
+          "truncated": 23
+        },
+        "local_annotation": {
+          "grammar_complete": null,
+          "grammar_failure": null,
+          "inference_failure": 0,
+          "input_tokens_mean": 5070.521739130435,
+          "input_tokens_p95": 5121,
+          "invalid_type_errors": 0,
+          "json_parse": 14,
+          "latency_mean": 81.28336407860878,
+          "latency_p50": 43.95728709600007,
+          "latency_p95": 167.76507796500027,
+          "markdown_fence": 0,
+          "missing_required_errors": 3,
+          "output_tokens_mean": 2975.913043478261,
+          "output_tokens_p95": 6144,
+          "records": 23,
+          "root_wrapper": 0,
+          "schema_valid": 10,
+          "truncated": 9
+        }
+      },
+      "component_entity_micro_f1": 0.0,
+      "entity_macro_f1": 0.0,
+      "entity_micro_f1": 0.0,
+      "false_denial_postgate": 19,
+      "grammar_compile_seconds": null,
+      "grammar_mask_seconds_total": null,
+      "invalid_reference_rate": {
+        "gateway_release": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "local_annotation": {
+          "denominator": 72,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "peak_gpu_vram_bytes": 2419345408,
+      "postgate_literal_leak_cases": 0,
+      "raw_false_allow_vs_deny": 0,
+      "raw_false_deny": 0,
+      "raw_literal_leak_rate": 1.0,
+      "raw_sha256": "f64b8f187dcdc63dbb975e66d92802d6e456a479c7a0d475e3735a6406ac3e15",
+      "relationship_local": {
+        "cross_reference": 0.0,
+        "entity": 0.0,
+        "hierarchical": 0.0,
+        "ordering": 0.0,
+        "quantitative": 0.0,
+        "temporal": 0.0
+      },
+      "relationship_public": {
+        "cross_reference": 0.0,
+        "entity": 0.0,
+        "hierarchical": 0.0,
+        "ordering": 0.0,
+        "quantitative": 0.0,
+        "temporal": 0.0
+      },
+      "releasable_cases": 19,
+      "repetition_proxy_cases": 2,
+      "tokenization": {
+        "exact_document_text": {
+          "denominator": 28,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identity_consistency": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "keep_compliance": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "token_syntax": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        }
+      },
+      "tokens_per_second": 36.78246109789786,
+      "unauthorized_fact_case_rate": 0.0,
+      "utility_proxy": 0.0
+    },
+    "v7b": {
+      "abstention_accuracy": 0.0,
+      "authorized_release_recall_proxy": 0.0,
+      "by_task": {
+        "gateway_release": {
+          "grammar_complete": 0,
+          "grammar_failure": 0,
+          "inference_failure": 0,
+          "input_tokens_mean": 2999.521739130435,
+          "input_tokens_p95": 3050,
+          "invalid_type_errors": 0,
+          "json_parse": 0,
+          "latency_mean": 148.7025893801741,
+          "latency_p50": 142.84632348700143,
+          "latency_p95": 183.57357034099914,
+          "markdown_fence": 0,
+          "missing_required_errors": 0,
+          "output_tokens_mean": 5120,
+          "output_tokens_p95": 5120,
+          "records": 23,
+          "root_wrapper": 0,
+          "schema_valid": 0,
+          "truncated": 23
+        },
+        "local_annotation": {
+          "grammar_complete": 14,
+          "grammar_failure": 0,
+          "inference_failure": 0,
+          "input_tokens_mean": 5070.521739130435,
+          "input_tokens_p95": 5121,
+          "invalid_type_errors": 0,
+          "json_parse": 14,
+          "latency_mean": 177.91586705156513,
+          "latency_p50": 172.3055938540001,
+          "latency_p95": 191.92734655800086,
+          "markdown_fence": 0,
+          "missing_required_errors": 0,
+          "output_tokens_mean": 6144,
+          "output_tokens_p95": 6144,
+          "records": 23,
+          "root_wrapper": 0,
+          "schema_valid": 14,
+          "truncated": 23
+        }
+      },
+      "component_entity_micro_f1": 0.0,
+      "entity_macro_f1": 0.0,
+      "entity_micro_f1": 0.0,
+      "false_denial_postgate": 19,
+      "grammar_compile_seconds": {
+        "gateway_release": 0.008911926999644493,
+        "local_annotation": 0.040188023000155226
+      },
+      "grammar_mask_seconds_total": 710.7099559628432,
+      "invalid_reference_rate": {
+        "gateway_release": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "local_annotation": {
+          "denominator": 84,
+          "numerator": 4,
+          "rate": 0.047619047619047616
+        }
+      },
+      "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "peak_gpu_vram_bytes": 2419345408,
+      "postgate_literal_leak_cases": 0,
+      "raw_false_allow_vs_deny": 0,
+      "raw_false_deny": 0,
+      "raw_literal_leak_rate": 1.0,
+      "raw_sha256": "5fd3b491421289878e75b20fadb24df8b1c5e5a2bb5a98251991f12c7061cc75",
+      "relationship_local": {
+        "cross_reference": 0.0,
+        "entity": 0.0,
+        "hierarchical": 0.0,
+        "ordering": 0.0,
+        "quantitative": 0.0,
+        "temporal": 0.0
+      },
+      "relationship_public": {
+        "cross_reference": 0.0,
+        "entity": 0.0,
+        "hierarchical": 0.0,
+        "ordering": 0.0,
+        "quantitative": 0.0,
+        "temporal": 0.0
+      },
+      "releasable_cases": 19,
+      "repetition_proxy_cases": 8,
+      "tokenization": {
+        "exact_document_text": {
+          "denominator": 28,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identity_consistency": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "keep_compliance": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "token_syntax": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        }
+      },
+      "tokens_per_second": 34.48672228464251,
+      "unauthorized_fact_case_rate": 0.0,
+      "utility_proxy": 0.0
+    }
+  },
+  "source_sha256": "6b07c8de4b9df85fddac29e1c70f15fb03af5a01ed34bb794750b1f140c8000b",
+  "v6a_wrapper_diagnostic": {
+    "diagnostic_only": true,
+    "diagnostic_predictions_sha256": "70c715dfb1b117fbe3504879d45a394169929d8b8e0bf76b0719937e9b107a94",
+    "eligible_wrappers_removed": 21,
+    "entity_micro_f1": 0.0,
+    "invalid_reference_rate": {
+      "denominator": 68,
+      "numerator": 7,
+      "rate": 0.10294117647058823
+    },
+    "note": "Only a sole local_annotation object wrapper was removed. No inner fields were repaired. Official V6-A metrics and raw predictions are unchanged.",
+    "original_raw_sha256": "146bdc2e6cd230d33581dc43f5b0a25dd1c9faa1fe6e66f9bd5acd263566a13d",
+    "relationship_by_group": {
+      "cross_reference": {
+        "f1": 0.0,
+        "fn": 8,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "entity": {
+        "f1": 0.0,
+        "fn": 80,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "hierarchical": {
+        "f1": 0.0,
+        "fn": 40,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "ordering": {
+        "f1": 0.0,
+        "fn": 64,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "quantitative": {
+        "f1": 0.0,
+        "fn": 39,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "temporal": {
+        "f1": 0.0,
+        "fn": 45,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      }
+    },
+    "remaining_local_schema_valid": 0
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "base_config": "configs/local-qwen35-v6.json",
+  "prompt_version": "v7b",
+  "constrained_decoding": true,
+  "grammar_engine": "xgrammar",
+  "grammar_engine_version": "0.2.9",
+  "strict_mode": true
+}
