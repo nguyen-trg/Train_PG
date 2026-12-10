@@ -1,0 +1,99 @@
+{
+  "definition": "Predicted-field projections and individual selectors only; never accepted or public outputs.",
+  "mention_entity_metrics": {
+    "individual_exact_span_diagnostic": {
+      "f1": 0.8949752883031301,
+      "fn": 401,
+      "fp": 109,
+      "precision": 0.9522348816827344,
+      "recall": 0.8442113442113443,
+      "tp": 2173
+    },
+    "mention_text_type_action_multiset": {
+      "f1": 0.8920922570016474,
+      "fn": 408,
+      "fp": 116,
+      "precision": 0.9491673970201577,
+      "recall": 0.8414918414918415,
+      "tp": 2166
+    },
+    "mention_text_type_multiset": {
+      "f1": 0.900329489291598,
+      "fn": 388,
+      "fp": 96,
+      "precision": 0.957931638913234,
+      "recall": 0.8492618492618492,
+      "tp": 2186
+    },
+    "type_only_multiset": {
+      "f1": 0.9139209225700164,
+      "fn": 355,
+      "fp": 63,
+      "precision": 0.9723926380368099,
+      "recall": 0.8620823620823621,
+      "tp": 2219
+    }
+  },
+  "predicted_token_syntax_rate": 1.0,
+  "references": {
+    "entity_reference_valid_rate": 0.9901990811638591,
+    "entity_refs": 3265,
+    "evidence_reference_valid_rate": 0.9965177016831108,
+    "evidence_refs": 1723,
+    "invalid_entity_refs": 32,
+    "invalid_evidence_refs": 6,
+    "invalid_measure_refs": 93,
+    "measure_reference_valid_rate": 0.6157024793388429,
+    "measure_refs": 242
+  },
+  "six_group_raw_parseable_fact_f1": {
+    "cross_reference": {
+      "f1": 0.0,
+      "fn": 48,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "entity": {
+      "f1": 0.7583988563259472,
+      "fn": 410,
+      "fp": 266,
+      "precision": 0.7995478522984175,
+      "recall": 0.7212780421481985,
+      "tp": 1061
+    },
+    "hierarchical": {
+      "f1": 0.0,
+      "fn": 248,
+      "fp": 97,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ordering": {
+      "f1": 0.0,
+      "fn": 376,
+      "fp": 45,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "quantitative": {
+      "f1": 0.0,
+      "fn": 287,
+      "fp": 54,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "temporal": {
+      "f1": 0.0,
+      "fn": 243,
+      "fp": 30,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  }
+}

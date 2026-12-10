@@ -1,0 +1,97 @@
+{
+  "definition": "Predicted-field projections and individual selectors only; never accepted or public outputs.",
+  "mention_entity_metrics": {
+    "individual_exact_span_diagnostic": {
+      "f1": 0.3469901579308766,
+      "fn": 1816,
+      "fp": 1037,
+      "precision": 0.4222841225626741,
+      "recall": 0.29448329448329447,
+      "tp": 758
+    },
+    "mention_text_type_action_multiset": {
+      "f1": 0.2110322728313115,
+      "fn": 2113,
+      "fp": 1334,
+      "precision": 0.2568245125348189,
+      "recall": 0.1790986790986791,
+      "tp": 461
+    },
+    "mention_text_type_multiset": {
+      "f1": 0.3479056992446784,
+      "fn": 1814,
+      "fp": 1035,
+      "precision": 0.4233983286908078,
+      "recall": 0.29526029526029524,
+      "tp": 760
+    },
+    "type_only_multiset": {
+      "f1": 0.39551384756237123,
+      "fn": 1710,
+      "fp": 931,
+      "precision": 0.4813370473537604,
+      "recall": 0.3356643356643357,
+      "tp": 864
+    }
+  },
+  "predicted_token_syntax_rate": 0.9944289693593314,
+  "references": {
+    "entity_reference_valid_rate": 0.9848066298342542,
+    "entity_refs": 724,
+    "evidence_reference_valid_rate": 0.518348623853211,
+    "evidence_refs": 218,
+    "invalid_entity_refs": 11,
+    "invalid_evidence_refs": 105,
+    "measure_reference_valid_rate": null
+  },
+  "six_group_raw_parseable_fact_f1": {
+    "cross_reference": {
+      "f1": 0.0,
+      "fn": 48,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "entity": {
+      "f1": 0.07855973813420622,
+      "fn": 1399,
+      "fp": 290,
+      "precision": 0.19889502762430938,
+      "recall": 0.04894629503738953,
+      "tp": 72
+    },
+    "hierarchical": {
+      "f1": 0.0,
+      "fn": 248,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ordering": {
+      "f1": 0.0,
+      "fn": 376,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "quantitative": {
+      "f1": 0.0,
+      "fn": 287,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "temporal": {
+      "f1": 0.0,
+      "fn": 243,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    }
+  }
+}

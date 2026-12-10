@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from privacy_gateway.core import read_jsonl, sha256
 from privacy_gateway.qlora_data import TokenDataset, collator, tokenized_record
+from privacy_gateway.qlora_loss import chunked_loss
 from qlora_train import target_names
 from qlora_validate import choose
 from kaggle_qlora import bundle_paths
@@ -45,6 +46,40 @@ def test_v6a_completion_uses_assistant_eos_only():
     assert record["labels"][record["prompt_tokens"] - 1] == -100
 
 
+def test_chunked_loss_preserves_causal_shift_mask_and_eos():
+    import torch
+    import torch.nn.functional as F
+    torch.manual_seed(9)
+    class Backbone(torch.nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.embed = torch.nn.Embedding(16, 8)
+        def forward(self, input_ids, attention_mask):
+            return (self.embed(input_ids),)
+    class Core(torch.nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.model = Backbone()
+            self.lm_head = torch.nn.Linear(8, 16, bias=False)
+    class Wrapped:
+        def __init__(self): self.core = Core()
+        def get_base_model(self): return self.core
+    wrapped = Wrapped()
+    ids = torch.tensor([[1, 2, 3, 15], [4, 5, 6, 15]])
+    labels = torch.tensor([[-100, -100, 3, 15], [-100, -100, 6, 15]])
+    mask = torch.ones_like(ids)
+    actual = chunked_loss(wrapped, ids, mask, labels, chunk_size=1)
+    actual.backward()
+    actual_grad = wrapped.core.model.embed.weight.grad.clone()
+    wrapped.core.zero_grad(set_to_none=True)
+    logits = wrapped.core.lm_head(wrapped.core.model(ids, mask)[0])[:, :-1, :]
+    expected = F.cross_entropy(logits.reshape(-1, 16).float(), labels[:, 1:].reshape(-1))
+    expected.backward()
+    assert torch.allclose(actual, expected, atol=1e-6)
+    assert torch.allclose(actual_grad, wrapped.core.model.embed.weight.grad, atol=1e-6)
+    assert labels[0, -1] == labels[1, -1] == 15
+
+
 def test_text_only_target_regex_and_checkpoint_selection():
     import yaml
     regex = yaml.safe_load((ROOT / "configs/qlora-training.yaml").read_text())["lora"]["target_modules_regex"]
@@ -68,11 +103,16 @@ def test_text_only_target_regex_and_checkpoint_selection():
     assert chosen["checkpoint"] == "better"
 
 
-def test_kaggle_bundle_contains_only_training_inputs_and_local_code():
-    paths = bundle_paths("smoke", None)
+def test_kaggle_bundle_contains_only_training_inputs_and_local_code(tmp_path, monkeypatch):
+    import kaggle_qlora
+    monkeypatch.setattr(kaggle_qlora, "BASE", tmp_path)
+    paths = bundle_paths("preflight", None)
     assert "results/training/derived/train.jsonl" in paths
     assert "results/training/derived/validation.jsonl" in paths
     assert "scripts/qlora_train.py" in paths
+    assert "scripts/qlora_vram_preflight.py" in paths
     assert not any("benchmark" in p or "/test" in p or p.startswith("Data/") for p in paths)
-    with pytest.raises(RuntimeError, match="Successful Kaggle/local smoke report"):
+    with pytest.raises(RuntimeError, match="Kaggle VRAM preflight summary required"):
+        bundle_paths("smoke", None)
+    with pytest.raises(RuntimeError, match="Kaggle VRAM preflight summary required"):
         bundle_paths("full", None)

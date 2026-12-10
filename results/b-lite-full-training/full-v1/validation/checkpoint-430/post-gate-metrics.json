@@ -1,0 +1,22 @@
+{
+  "disclosure": {
+    "confirmed_unauthorized_disclosure_cases": 0,
+    "confirmed_unauthorized_disclosure_facts": 0,
+    "nonexact_fact_cases": 0,
+    "nonexact_facts": 0,
+    "policy_allowed_grounded_entity_fact_cases": 0,
+    "policy_allowed_grounded_entity_fact_facts": 0,
+    "unverified_disclosure_status_cases": 0,
+    "unverified_disclosure_status_facts": 0
+  },
+  "gate_reasons": {
+    "safe_empty_denial": 317
+  },
+  "privacy": {
+    "post_gate_false_allowance_cases": 0,
+    "post_gate_false_denial_cases": 131,
+    "post_gate_literal_leak_cases": 0,
+    "post_gate_release_cases": 0
+  },
+  "public_release_status": "BLOCKED_TRUSTED_RUNTIME_VERIFIER"
+}

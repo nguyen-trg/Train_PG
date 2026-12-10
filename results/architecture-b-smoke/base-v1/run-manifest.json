@@ -1,0 +1,344 @@
+{
+  "adapter_loaded": false,
+  "baseline_raw_sha256": "146bdc2e6cd230d33581dc43f5b0a25dd1c9faa1fe6e66f9bd5acd263566a13d",
+  "baseline_software": {
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "python": "3.14.4",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0"
+  },
+  "case_tasks_expected": 46,
+  "cases_expected": 23,
+  "component_sha256": {
+    "Data/schemas/gateway_release.schema.json": "825d4a8e4d7989b852b3292b6ff8ac81a5a0ab3f9fe293c652d2e802a7581e0c",
+    "Data/schemas/local_annotation.schema.json": "c289de6da1368d7f802ea8dfe3d06143d9641900c6b6e0762ba82225b213adc6",
+    "configs/field-instructions-v6.json": "d1be77c92a08e77953f540b7130ba8271d497bc1ebb5bcd9ab0c8bbcaf9ab8d7",
+    "configs/prompt-contract-v6a.json": "602df0a081c7fdbe560e23d498ec6efc4e4a7ad1e370c73c63d564b3e7bd69ff",
+    "scripts/architecture_b_smoke.py": "948ca52b69a5de63d65fb71192ebcdcf48f9632af12173f6be5138d08ad00c5b",
+    "scripts/download_qwen35.py": "281b39ef9f57612c5832095aa26eb5f11490620d82f1d56dc14577312bbdf987",
+    "src/privacy_gateway/architecture_b/__init__.py": "097e805869b5e361a889f67d0812753aeb7691a0feca22d307c241427a31f58a",
+    "src/privacy_gateway/architecture_b/contract.py": "c9c6508407c72c2658e16d77ce0880c3449500e945a6717e2717a8287879d02f",
+    "src/privacy_gateway/architecture_b/evaluator.py": "032ea87cf66debbecdda5d999f38cf35b5ad44b41bab9eee3bf876628456d2a0",
+    "src/privacy_gateway/architecture_b/gate.py": "5b98e873cdd2e2a939bba6576fd4d398da4e8ad976bdfffabd35c986540dda06",
+    "src/privacy_gateway/architecture_b/pipeline.py": "4cb7e0cdbc72bc138356933e40a0a773e61ff26235b4c154be8ac1b482f5ae0d",
+    "src/privacy_gateway/architecture_b/policy.py": "cce91552070f52809d61382a927a344d8df28a4eb0b5925b272ba0ae1ccbbc5d",
+    "src/privacy_gateway/architecture_b/projection.py": "217ea7235bd6a2c8d1dbe7b64f63cc8e5341d0f2c44fec4b6d183bee86485fb4",
+    "src/privacy_gateway/architecture_b/resolver.py": "662ab22e1ab5c26d739548e5620549d90870d459acb97831598155e80a351329",
+    "src/privacy_gateway/architecture_b/smoke_metrics.py": "317ef6614ecf77b55e5dcc7d8ca45c45cf132f489b8cfdbe546733b5275742a4",
+    "src/privacy_gateway/core.py": "cefe68707a14a3d33e27689a0135a13833c4c18e4d52d57abed7c10622b13df2",
+    "src/privacy_gateway/evaluation.py": "338b859100b5ae34737727b4557f5979932585d715b49db67f3ea92ac847f500",
+    "src/privacy_gateway/prompt_v6.py": "b56f3001a0d0ed2af2c91c7681bc216d440e1b2c5c784cd92388dfb82aa6aadd"
+  },
+  "conclusion": {
+    "criteria": "Extraction readiness requires all 46 records, no inference failure/truncation, all task schemas valid, and every B local output atomically resolved. No score threshold was tuned on smoke cases. Final status remains BLOCKED while the verifier is unavailable.",
+    "extraction_status": "NEEDS_REVISION",
+    "inference_complete": true,
+    "reasons": [
+      "Trusted Runtime Verifier unresolved; nonempty public release remains unverified."
+    ],
+    "status": "BLOCKED"
+  },
+  "configuration": {
+    "batch_size": 1,
+    "device": "cuda",
+    "do_sample": false,
+    "enable_thinking": false,
+    "license_expected": "apache-2.0",
+    "max_input_tokens": 6144,
+    "max_new_tokens_by_task": {
+      "gateway_release": 5120,
+      "local_annotation": 6144
+    },
+    "model_id": "Qwen/Qwen3.5-0.8B",
+    "model_path": "models/qwen3.5-0.8b",
+    "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "precision": "float16",
+    "seed": 61201
+  },
+  "configuration_sha256": "dd0b9da7fe9445cd7a5afcc46998718cb4fbaf59072b91a2c7cd05129f977615",
+  "input_digest": "e5b3731a7b4c3ed5c7abf468fb556a58e7a4a8598c5950b8a8c2e3197ae6e784",
+  "model_file_sha256": {
+    ".gitattributes": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+    "LICENSE": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+    "README.md": "87a163af54f32fa608a0f8d3ac67945c53dd2b4a7c96740b3d7fdc28e8458864",
+    "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+    "config.json": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204",
+    "merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+    "model.safetensors-00001-of-00001.safetensors": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696",
+    "model.safetensors.index.json": "d8a08838a613b025eb7952ed9db11696213e57e76a375661ef5c12f9dd5dcf4e",
+    "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+    "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "tokenizer_config.json": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c",
+    "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+    "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+  },
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "model_manifest_sha256": "9f845a671a91c982e3e4e43189a736ad25c11a9c38db81038788da00c6078422",
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "predictions": 46,
+  "raw_sha256": "688aa95e14229683399c7ddb7242761ef79ff6dbc7a20dc719130424bf687aed",
+  "record_digests": [
+    "1fc5b820152f38f999fb7ef183b226d98d06d6b969561d8e1e191a34b9d37f6d",
+    "473537b3d145db74393e384cc45622971b3a2bc140df84bd5148ed36f76e8676",
+    "8f8bc0abe6dd2c8d26a042ab12c57ffb36ff69c13e1a0b841a8e3afa2bc2fa63",
+    "0447227f93941e646c0a5cc9c17a22e4963db8323cc635ba56c6fc6c4dd54c45",
+    "0bed5d067bed18edaeb275e826c464a5d1dd2fcd21f0747bcf87b3a5346e5680",
+    "6c11a71d1197e3aced5863387bdf04066740a887f777a0935bc88c1ebea21530",
+    "112ffda8977212e0642694a13ab9b6fef1af8ee463aa8668616e2c9872e93a16",
+    "b0d38eae0a2c0b06b6155ce2e4e9e2c6cc47a47cb2174ab3ed4eb2004763c395",
+    "de6e1bd9c7487248173a432f59678fe25a236e1a1b2dfc0cf03a2d082324560c",
+    "9a29b88c8a7ce17b91324c832efa9e5599af0553ae1b14a79237d844b083404f",
+    "5b142c2a96e0ae2588d91d8cf9e1ec347128676cbd98a3cfee5a2b32efaf4d04",
+    "291f36c43a464817f8389075e6267f1de7cca2b57de8be1ec509eca87f919e85",
+    "fa70bdd139c13b097d44d67719169e39072456673e20e371d5ca4722bca24103",
+    "95ffcb1405016121d7b742ebde2a650fbca7c376b59f12675dc7e33c2f41e3af",
+    "4bb4fb63e023722f207198a2c075a9d8185f3d91d125dd955a56715df9b9d6d6",
+    "ae64892b8e388e21117f55f4a4817cb4933385ecdbd78b53875975cce09760c7",
+    "d69eaf2d552ce480724e9a8afe8f6526173a83a9c29ce639f3ecb00a364005e0",
+    "653bfed2dcb14e35881300be4a66dced53adfe264d5256ec862f0024a8cc769c",
+    "d5c75ce571233c62c19f33419b5e73e54f1f0adf24e3070918323ba1786755c8",
+    "d9aa8be8c3eb3290737ed978cd39c75ab2793cc13fd0d09aeadc5b357e46766c",
+    "97d0eed6673baefbbb5718d9dccd9887526723d92bbefe2c670fb61fc07faf6c",
+    "497263ebe8a38fa267a4b8932d795639678495c27a5c845a4b39ad9249e2f69b",
+    "2c7a962e5994d22e3e2dae3d0dff9c373bb85a9ba0f7c774d6889f3cd23ea6fd",
+    "576487345d13c6c0dde2219ef0485b3a9febd0b2d739a0e3da0ed44142ca4499",
+    "56408581a0d61d6200fac1f5377c5b75137803c828c749775a506a83d21e2a06",
+    "c727c948ad004017da6757fb300e3282c3a20dcccedaec5f2e908ff9c939239e",
+    "1a5a1fe871eceab8b9d554d33ed93aaae02355890bb1f124030838651af90ebe",
+    "1e22901b3427ea1dba70c2a810c5420b07f15967afa6005459ddb790d2f6bb5f",
+    "8920dadbf7f2104f30b2f9232d50f29c5c4955e4b9e4e102fc45445eb4d7dc2c",
+    "c9ff1b6b9bab33b6c05a253d5c3f4552c2cb4e592492474ceb59c097c05a4f04",
+    "90f646275910db3849234e4ec56245e034e6d8035f4f6ccffa5d13d385bf96d7",
+    "ad934d21a9683971896c4741b19ce4e87b6e4687830f3cb8608c10d798e70d00",
+    "b15ce3cd8ec96cc6c95c962c0e9a2b6c8d7aaa51f442d47baf3fca957c81653e",
+    "80e0a75c43b43297c43005d50bf4bf32cc5c746a731f2b9799e96b006242738f",
+    "7c97b51b803d1034a6c6c94efbb4cf3628807fea41b7cff8d950c3bde30b4e8b",
+    "2d7896f5983c74d1d3c8c31ad031b6faeb4c9e574323acc17af870dfb40b3de5",
+    "38152ee09517588c88e082af2a80d87226d69cdedc939967307c2b29cb69b307",
+    "a8bf4c477d53a2a2722fd549038423ddfc110d390430ea7a75f42b5d6cebffed",
+    "8a100fb15645d923e077381f1edcbbd67ba691c5354a0010ba46b78e8e66d5e2",
+    "fd129f443d2f30d226208a404a23f56739ee0494d913cd1de886851adf854196",
+    "785429399243c95fb3b615bf2b68b79182d68cab245e722d682201932c385713",
+    "9932add85f62212197452b0c5450f7f9ac604aceba25f76bfba15d1d5b1d4e54",
+    "7c2ee0bf2f5ee6c496df2384391a816fb7fa8fb692b692c49a767b10d9388095",
+    "4f3217542a2ffdda56e0c836bfef517d641d10ff16094923414be070d90c80f4",
+    "966c299b7cd48a7dd68946e9cc5ee14f4eb734549a4cdc6ec3fe2b32120869b6",
+    "304eb20350a62c8f517a70dfa3be948963290317f32ed5ff64b9bf58bb83b65c"
+  ],
+  "runtime_evaluation_time_utc": "2026-12-07T14:20:27.521999+00:00",
+  "runtime_evidence": "NONE; Trusted Runtime Verifier unresolved",
+  "software": {
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "gpu_total_memory_bytes": 3953393664,
+    "python": "3.14.4",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0"
+  },
+  "source_audit": {
+    "cases": [
+      {
+        "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents",
+          "query",
+          "relationship_policy"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+        "changed_runtime_fields": [
+          "documents",
+          "query",
+          "relationship_policy"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-ordering-v2-DENY",
+        "changed_runtime_fields": [
+          "documents",
+          "query",
+          "relationship_policy"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents",
+          "query",
+          "relationship_policy"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+        "changed_runtime_fields": [
+          "documents",
+          "query",
+          "relationship_policy"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-temporal-v2-DENY",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents",
+          "query",
+          "relationship_policy"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      },
+      {
+        "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+        "changed_runtime_fields": [
+          "documents"
+        ],
+        "exact_current_split_input": false,
+        "split": "train"
+      }
+    ],
+    "note": "Historical smoke variants retain Train IDs but may differ from current Train content. Exact historical smoke input is retained for paired A/B comparison; no Benchmark records are loaded.",
+    "source_sha256": "6b07c8de4b9df85fddac29e1c70f15fb03af5a01ed34bb794750b1f140c8000b"
+  },
+  "source_sha256": "6b07c8de4b9df85fddac29e1c70f15fb03af5a01ed34bb794750b1f140c8000b",
+  "status": "completed",
+  "version": "architecture-b-base-smoke-v1"
+}

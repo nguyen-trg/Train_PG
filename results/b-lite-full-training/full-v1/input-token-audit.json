@@ -1,0 +1,3186 @@
+{
+  "by_task": {
+    "gateway_release": {
+      "max": 2427,
+      "min": 2181
+    },
+    "local_annotation": {
+      "max": 2151,
+      "min": 1905
+    }
+  },
+  "cap": 6144,
+  "passed": true,
+  "records": [
+    {
+      "input_tokens": 1927,
+      "record_index": 0,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2203,
+      "record_index": 1,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1911,
+      "record_index": 2,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2187,
+      "record_index": 3,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1926,
+      "record_index": 4,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2202,
+      "record_index": 5,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1916,
+      "record_index": 6,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2192,
+      "record_index": 7,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1918,
+      "record_index": 8,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2194,
+      "record_index": 9,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1925,
+      "record_index": 10,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2201,
+      "record_index": 11,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1923,
+      "record_index": 12,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2199,
+      "record_index": 13,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1911,
+      "record_index": 14,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2187,
+      "record_index": 15,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1910,
+      "record_index": 16,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2186,
+      "record_index": 17,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1925,
+      "record_index": 18,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2201,
+      "record_index": 19,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1914,
+      "record_index": 20,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2190,
+      "record_index": 21,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1925,
+      "record_index": 22,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2201,
+      "record_index": 23,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1925,
+      "record_index": 24,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2201,
+      "record_index": 25,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1927,
+      "record_index": 26,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2203,
+      "record_index": 27,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1908,
+      "record_index": 28,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2184,
+      "record_index": 29,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1926,
+      "record_index": 30,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2202,
+      "record_index": 31,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1959,
+      "record_index": 32,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2235,
+      "record_index": 33,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1953,
+      "record_index": 34,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2229,
+      "record_index": 35,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1964,
+      "record_index": 36,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2240,
+      "record_index": 37,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1965,
+      "record_index": 38,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2241,
+      "record_index": 39,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1928,
+      "record_index": 40,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2204,
+      "record_index": 41,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1914,
+      "record_index": 42,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2190,
+      "record_index": 43,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1927,
+      "record_index": 44,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2203,
+      "record_index": 45,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1915,
+      "record_index": 46,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2191,
+      "record_index": 47,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1915,
+      "record_index": 48,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2191,
+      "record_index": 49,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1923,
+      "record_index": 50,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2199,
+      "record_index": 51,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1922,
+      "record_index": 52,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2198,
+      "record_index": 53,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1905,
+      "record_index": 54,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2181,
+      "record_index": 55,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1907,
+      "record_index": 56,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2183,
+      "record_index": 57,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1918,
+      "record_index": 58,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2194,
+      "record_index": 59,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1911,
+      "record_index": 60,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2187,
+      "record_index": 61,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1918,
+      "record_index": 62,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2194,
+      "record_index": 63,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1938,
+      "record_index": 64,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2214,
+      "record_index": 65,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1938,
+      "record_index": 66,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2214,
+      "record_index": 67,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1918,
+      "record_index": 68,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2194,
+      "record_index": 69,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1934,
+      "record_index": 70,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2210,
+      "record_index": 71,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1968,
+      "record_index": 72,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2244,
+      "record_index": 73,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1962,
+      "record_index": 74,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2238,
+      "record_index": 75,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1971,
+      "record_index": 76,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2247,
+      "record_index": 77,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1967,
+      "record_index": 78,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2243,
+      "record_index": 79,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1923,
+      "record_index": 80,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2199,
+      "record_index": 81,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1909,
+      "record_index": 82,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2185,
+      "record_index": 83,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 84,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 85,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1918,
+      "record_index": 86,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2194,
+      "record_index": 87,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1918,
+      "record_index": 88,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2194,
+      "record_index": 89,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 90,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 91,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1926,
+      "record_index": 92,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2202,
+      "record_index": 93,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1913,
+      "record_index": 94,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2189,
+      "record_index": 95,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1912,
+      "record_index": 96,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2188,
+      "record_index": 97,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 98,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 99,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1918,
+      "record_index": 100,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2194,
+      "record_index": 101,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1925,
+      "record_index": 102,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2201,
+      "record_index": 103,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1930,
+      "record_index": 104,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2206,
+      "record_index": 105,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 106,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 107,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1917,
+      "record_index": 108,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2193,
+      "record_index": 109,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 110,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 111,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1956,
+      "record_index": 112,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2232,
+      "record_index": 113,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1946,
+      "record_index": 114,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2222,
+      "record_index": 115,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1960,
+      "record_index": 116,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2236,
+      "record_index": 117,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1958,
+      "record_index": 118,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2234,
+      "record_index": 119,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1940,
+      "record_index": 120,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2216,
+      "record_index": 121,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1922,
+      "record_index": 122,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2198,
+      "record_index": 123,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1936,
+      "record_index": 124,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2212,
+      "record_index": 125,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1927,
+      "record_index": 126,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2203,
+      "record_index": 127,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1927,
+      "record_index": 128,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2203,
+      "record_index": 129,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1936,
+      "record_index": 130,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2212,
+      "record_index": 131,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1939,
+      "record_index": 132,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2215,
+      "record_index": 133,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1923,
+      "record_index": 134,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2199,
+      "record_index": 135,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1923,
+      "record_index": 136,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2199,
+      "record_index": 137,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1936,
+      "record_index": 138,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2212,
+      "record_index": 139,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1930,
+      "record_index": 140,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2206,
+      "record_index": 141,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1938,
+      "record_index": 142,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2214,
+      "record_index": 143,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1940,
+      "record_index": 144,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2216,
+      "record_index": 145,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1940,
+      "record_index": 146,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2216,
+      "record_index": 147,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1922,
+      "record_index": 148,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2198,
+      "record_index": 149,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1934,
+      "record_index": 150,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2210,
+      "record_index": 151,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1968,
+      "record_index": 152,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2244,
+      "record_index": 153,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1957,
+      "record_index": 154,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2233,
+      "record_index": 155,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1970,
+      "record_index": 156,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2246,
+      "record_index": 157,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1971,
+      "record_index": 158,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2247,
+      "record_index": 159,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1928,
+      "record_index": 160,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2204,
+      "record_index": 161,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1916,
+      "record_index": 162,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2192,
+      "record_index": 163,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1926,
+      "record_index": 164,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2202,
+      "record_index": 165,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1919,
+      "record_index": 166,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2195,
+      "record_index": 167,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1922,
+      "record_index": 168,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2198,
+      "record_index": 169,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1931,
+      "record_index": 170,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2207,
+      "record_index": 171,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 172,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 173,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1913,
+      "record_index": 174,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2189,
+      "record_index": 175,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1917,
+      "record_index": 176,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2193,
+      "record_index": 177,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1930,
+      "record_index": 178,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2206,
+      "record_index": 179,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1922,
+      "record_index": 180,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2198,
+      "record_index": 181,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1931,
+      "record_index": 182,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2207,
+      "record_index": 183,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 184,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 185,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1922,
+      "record_index": 186,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2198,
+      "record_index": 187,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1913,
+      "record_index": 188,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2189,
+      "record_index": 189,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 190,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 191,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1957,
+      "record_index": 192,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2233,
+      "record_index": 193,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1952,
+      "record_index": 194,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2228,
+      "record_index": 195,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1960,
+      "record_index": 196,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2236,
+      "record_index": 197,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1958,
+      "record_index": 198,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2234,
+      "record_index": 199,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 200,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 201,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1909,
+      "record_index": 202,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2185,
+      "record_index": 203,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1918,
+      "record_index": 204,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2194,
+      "record_index": 205,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1913,
+      "record_index": 206,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2189,
+      "record_index": 207,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1921,
+      "record_index": 208,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2197,
+      "record_index": 209,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1928,
+      "record_index": 210,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2204,
+      "record_index": 211,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1928,
+      "record_index": 212,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2204,
+      "record_index": 213,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1912,
+      "record_index": 214,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2188,
+      "record_index": 215,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1911,
+      "record_index": 216,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2187,
+      "record_index": 217,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 218,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 219,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1916,
+      "record_index": 220,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2192,
+      "record_index": 221,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1928,
+      "record_index": 222,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2204,
+      "record_index": 223,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1926,
+      "record_index": 224,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2202,
+      "record_index": 225,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 226,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 227,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1917,
+      "record_index": 228,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2193,
+      "record_index": 229,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1927,
+      "record_index": 230,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2203,
+      "record_index": 231,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1954,
+      "record_index": 232,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2230,
+      "record_index": 233,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1947,
+      "record_index": 234,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2223,
+      "record_index": 235,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1954,
+      "record_index": 236,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2230,
+      "record_index": 237,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1957,
+      "record_index": 238,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2233,
+      "record_index": 239,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1943,
+      "record_index": 240,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2219,
+      "record_index": 241,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1926,
+      "record_index": 242,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2202,
+      "record_index": 243,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1937,
+      "record_index": 244,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2213,
+      "record_index": 245,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1934,
+      "record_index": 246,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2210,
+      "record_index": 247,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1937,
+      "record_index": 248,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2213,
+      "record_index": 249,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1946,
+      "record_index": 250,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2222,
+      "record_index": 251,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1947,
+      "record_index": 252,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2223,
+      "record_index": 253,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1934,
+      "record_index": 254,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2210,
+      "record_index": 255,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1934,
+      "record_index": 256,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2210,
+      "record_index": 257,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1946,
+      "record_index": 258,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2222,
+      "record_index": 259,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1942,
+      "record_index": 260,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2218,
+      "record_index": 261,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1947,
+      "record_index": 262,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2223,
+      "record_index": 263,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1943,
+      "record_index": 264,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2219,
+      "record_index": 265,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1943,
+      "record_index": 266,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2219,
+      "record_index": 267,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1926,
+      "record_index": 268,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2202,
+      "record_index": 269,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1940,
+      "record_index": 270,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2216,
+      "record_index": 271,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1973,
+      "record_index": 272,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2249,
+      "record_index": 273,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1965,
+      "record_index": 274,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2241,
+      "record_index": 275,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1974,
+      "record_index": 276,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2250,
+      "record_index": 277,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1972,
+      "record_index": 278,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2248,
+      "record_index": 279,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 280,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 281,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1916,
+      "record_index": 282,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2192,
+      "record_index": 283,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1926,
+      "record_index": 284,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2202,
+      "record_index": 285,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 286,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 287,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1920,
+      "record_index": 288,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2196,
+      "record_index": 289,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1927,
+      "record_index": 290,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2203,
+      "record_index": 291,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 292,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 293,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1915,
+      "record_index": 294,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2191,
+      "record_index": 295,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1920,
+      "record_index": 296,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2196,
+      "record_index": 297,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 298,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 299,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 300,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 301,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1930,
+      "record_index": 302,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2206,
+      "record_index": 303,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1923,
+      "record_index": 304,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2199,
+      "record_index": 305,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1924,
+      "record_index": 306,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2200,
+      "record_index": 307,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1908,
+      "record_index": 308,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2184,
+      "record_index": 309,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1919,
+      "record_index": 310,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2195,
+      "record_index": 311,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1970,
+      "record_index": 312,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2246,
+      "record_index": 313,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1960,
+      "record_index": 314,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2236,
+      "record_index": 315,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1969,
+      "record_index": 316,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2245,
+      "record_index": 317,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1969,
+      "record_index": 318,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2245,
+      "record_index": 319,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1938,
+      "record_index": 320,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2214,
+      "record_index": 321,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1920,
+      "record_index": 322,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2196,
+      "record_index": 323,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1935,
+      "record_index": 324,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2211,
+      "record_index": 325,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1926,
+      "record_index": 326,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2202,
+      "record_index": 327,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1934,
+      "record_index": 328,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2210,
+      "record_index": 329,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1946,
+      "record_index": 330,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2222,
+      "record_index": 331,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1947,
+      "record_index": 332,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2223,
+      "record_index": 333,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 334,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 335,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1923,
+      "record_index": 336,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2199,
+      "record_index": 337,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1937,
+      "record_index": 338,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2213,
+      "record_index": 339,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 340,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 341,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1940,
+      "record_index": 342,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2216,
+      "record_index": 343,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1939,
+      "record_index": 344,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2215,
+      "record_index": 345,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1940,
+      "record_index": 346,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2216,
+      "record_index": 347,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1925,
+      "record_index": 348,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2201,
+      "record_index": 349,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1938,
+      "record_index": 350,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2214,
+      "record_index": 351,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1983,
+      "record_index": 352,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2259,
+      "record_index": 353,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1976,
+      "record_index": 354,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2252,
+      "record_index": 355,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1984,
+      "record_index": 356,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2260,
+      "record_index": 357,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1984,
+      "record_index": 358,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2260,
+      "record_index": 359,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1936,
+      "record_index": 360,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2212,
+      "record_index": 361,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1913,
+      "record_index": 362,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2189,
+      "record_index": 363,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1930,
+      "record_index": 364,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2206,
+      "record_index": 365,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1921,
+      "record_index": 366,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2197,
+      "record_index": 367,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1918,
+      "record_index": 368,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2194,
+      "record_index": 369,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1928,
+      "record_index": 370,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2204,
+      "record_index": 371,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1933,
+      "record_index": 372,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2209,
+      "record_index": 373,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1913,
+      "record_index": 374,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2189,
+      "record_index": 375,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1913,
+      "record_index": 376,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2189,
+      "record_index": 377,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1929,
+      "record_index": 378,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2205,
+      "record_index": 379,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1920,
+      "record_index": 380,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2196,
+      "record_index": 381,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1930,
+      "record_index": 382,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2206,
+      "record_index": 383,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1931,
+      "record_index": 384,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2207,
+      "record_index": 385,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1931,
+      "record_index": 386,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2207,
+      "record_index": 387,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1915,
+      "record_index": 388,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2191,
+      "record_index": 389,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1927,
+      "record_index": 390,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2203,
+      "record_index": 391,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1975,
+      "record_index": 392,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2251,
+      "record_index": 393,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1968,
+      "record_index": 394,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2244,
+      "record_index": 395,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1983,
+      "record_index": 396,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2259,
+      "record_index": 397,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1980,
+      "record_index": 398,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2256,
+      "record_index": 399,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2039,
+      "record_index": 400,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2315,
+      "record_index": 401,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2064,
+      "record_index": 402,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2340,
+      "record_index": 403,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2037,
+      "record_index": 404,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2313,
+      "record_index": 405,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2038,
+      "record_index": 406,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2314,
+      "record_index": 407,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2066,
+      "record_index": 408,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2342,
+      "record_index": 409,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2040,
+      "record_index": 410,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2316,
+      "record_index": 411,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2047,
+      "record_index": 412,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2323,
+      "record_index": 413,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2072,
+      "record_index": 414,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2348,
+      "record_index": 415,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2045,
+      "record_index": 416,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2321,
+      "record_index": 417,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2051,
+      "record_index": 418,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2327,
+      "record_index": 419,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2077,
+      "record_index": 420,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2353,
+      "record_index": 421,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2055,
+      "record_index": 422,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2331,
+      "record_index": 423,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2056,
+      "record_index": 424,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2332,
+      "record_index": 425,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2084,
+      "record_index": 426,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2360,
+      "record_index": 427,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2055,
+      "record_index": 428,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2331,
+      "record_index": 429,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2081,
+      "record_index": 430,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2357,
+      "record_index": 431,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2110,
+      "record_index": 432,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2386,
+      "record_index": 433,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2081,
+      "record_index": 434,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2357,
+      "record_index": 435,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2024,
+      "record_index": 436,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2300,
+      "record_index": 437,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2040,
+      "record_index": 438,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2316,
+      "record_index": 439,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2025,
+      "record_index": 440,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2301,
+      "record_index": 441,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2023,
+      "record_index": 442,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2299,
+      "record_index": 443,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2037,
+      "record_index": 444,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2313,
+      "record_index": 445,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2024,
+      "record_index": 446,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2300,
+      "record_index": 447,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2022,
+      "record_index": 448,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2298,
+      "record_index": 449,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2038,
+      "record_index": 450,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2314,
+      "record_index": 451,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2026,
+      "record_index": 452,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2302,
+      "record_index": 453,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2023,
+      "record_index": 454,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2299,
+      "record_index": 455,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2039,
+      "record_index": 456,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2315,
+      "record_index": 457,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2024,
+      "record_index": 458,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2300,
+      "record_index": 459,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2024,
+      "record_index": 460,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2300,
+      "record_index": 461,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2035,
+      "record_index": 462,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2311,
+      "record_index": 463,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2025,
+      "record_index": 464,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2301,
+      "record_index": 465,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2024,
+      "record_index": 466,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2300,
+      "record_index": 467,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2035,
+      "record_index": 468,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2311,
+      "record_index": 469,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2022,
+      "record_index": 470,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2298,
+      "record_index": 471,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1993,
+      "record_index": 472,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2269,
+      "record_index": 473,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1998,
+      "record_index": 474,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2274,
+      "record_index": 475,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1996,
+      "record_index": 476,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2272,
+      "record_index": 477,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1993,
+      "record_index": 478,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2269,
+      "record_index": 479,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1996,
+      "record_index": 480,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2272,
+      "record_index": 481,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1994,
+      "record_index": 482,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2270,
+      "record_index": 483,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1992,
+      "record_index": 484,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2268,
+      "record_index": 485,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2000,
+      "record_index": 486,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2276,
+      "record_index": 487,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1995,
+      "record_index": 488,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2271,
+      "record_index": 489,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1987,
+      "record_index": 490,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2263,
+      "record_index": 491,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1989,
+      "record_index": 492,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2265,
+      "record_index": 493,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1986,
+      "record_index": 494,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2262,
+      "record_index": 495,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1988,
+      "record_index": 496,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2264,
+      "record_index": 497,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1991,
+      "record_index": 498,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2267,
+      "record_index": 499,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1986,
+      "record_index": 500,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2262,
+      "record_index": 501,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1987,
+      "record_index": 502,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2263,
+      "record_index": 503,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1992,
+      "record_index": 504,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2268,
+      "record_index": 505,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1989,
+      "record_index": 506,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2265,
+      "record_index": 507,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2143,
+      "record_index": 508,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2419,
+      "record_index": 509,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2150,
+      "record_index": 510,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2426,
+      "record_index": 511,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2143,
+      "record_index": 512,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2419,
+      "record_index": 513,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2140,
+      "record_index": 514,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2416,
+      "record_index": 515,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2150,
+      "record_index": 516,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2426,
+      "record_index": 517,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2141,
+      "record_index": 518,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2417,
+      "record_index": 519,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2139,
+      "record_index": 520,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2415,
+      "record_index": 521,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2148,
+      "record_index": 522,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2424,
+      "record_index": 523,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2145,
+      "record_index": 524,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2421,
+      "record_index": 525,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2140,
+      "record_index": 526,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2416,
+      "record_index": 527,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2149,
+      "record_index": 528,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2425,
+      "record_index": 529,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2144,
+      "record_index": 530,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2420,
+      "record_index": 531,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2138,
+      "record_index": 532,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2414,
+      "record_index": 533,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2148,
+      "record_index": 534,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2424,
+      "record_index": 535,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2141,
+      "record_index": 536,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2417,
+      "record_index": 537,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2140,
+      "record_index": 538,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2416,
+      "record_index": 539,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2151,
+      "record_index": 540,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2427,
+      "record_index": 541,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2143,
+      "record_index": 542,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2419,
+      "record_index": 543,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2010,
+      "record_index": 544,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2286,
+      "record_index": 545,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2037,
+      "record_index": 546,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2313,
+      "record_index": 547,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2013,
+      "record_index": 548,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2289,
+      "record_index": 549,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2006,
+      "record_index": 550,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2282,
+      "record_index": 551,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2037,
+      "record_index": 552,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2313,
+      "record_index": 553,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2011,
+      "record_index": 554,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2287,
+      "record_index": 555,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2048,
+      "record_index": 556,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2324,
+      "record_index": 557,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2075,
+      "record_index": 558,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2351,
+      "record_index": 559,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2046,
+      "record_index": 560,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2322,
+      "record_index": 561,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2040,
+      "record_index": 562,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2316,
+      "record_index": 563,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2068,
+      "record_index": 564,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2344,
+      "record_index": 565,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2040,
+      "record_index": 566,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2316,
+      "record_index": 567,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2049,
+      "record_index": 568,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2325,
+      "record_index": 569,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2077,
+      "record_index": 570,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2353,
+      "record_index": 571,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2048,
+      "record_index": 572,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2324,
+      "record_index": 573,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2059,
+      "record_index": 574,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2335,
+      "record_index": 575,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2085,
+      "record_index": 576,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2361,
+      "record_index": 577,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2058,
+      "record_index": 578,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2334,
+      "record_index": 579,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1998,
+      "record_index": 580,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2274,
+      "record_index": 581,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2014,
+      "record_index": 582,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2290,
+      "record_index": 583,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2001,
+      "record_index": 584,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2277,
+      "record_index": 585,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1998,
+      "record_index": 586,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2274,
+      "record_index": 587,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2010,
+      "record_index": 588,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2286,
+      "record_index": 589,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2000,
+      "record_index": 590,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2276,
+      "record_index": 591,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2010,
+      "record_index": 592,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2286,
+      "record_index": 593,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2024,
+      "record_index": 594,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2300,
+      "record_index": 595,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2013,
+      "record_index": 596,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2289,
+      "record_index": 597,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1936,
+      "record_index": 598,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2212,
+      "record_index": 599,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1943,
+      "record_index": 600,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2219,
+      "record_index": 601,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1937,
+      "record_index": 602,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2213,
+      "record_index": 603,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1962,
+      "record_index": 604,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2238,
+      "record_index": 605,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1964,
+      "record_index": 606,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2240,
+      "record_index": 607,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1963,
+      "record_index": 608,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2239,
+      "record_index": 609,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1952,
+      "record_index": 610,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2228,
+      "record_index": 611,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1958,
+      "record_index": 612,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2234,
+      "record_index": 613,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 1952,
+      "record_index": 614,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2228,
+      "record_index": 615,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2086,
+      "record_index": 616,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2362,
+      "record_index": 617,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2097,
+      "record_index": 618,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2373,
+      "record_index": 619,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2091,
+      "record_index": 620,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2367,
+      "record_index": 621,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2087,
+      "record_index": 622,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2363,
+      "record_index": 623,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2096,
+      "record_index": 624,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2372,
+      "record_index": 625,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2089,
+      "record_index": 626,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2365,
+      "record_index": 627,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2104,
+      "record_index": 628,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2380,
+      "record_index": 629,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2110,
+      "record_index": 630,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2386,
+      "record_index": 631,
+      "task": "gateway_release"
+    },
+    {
+      "input_tokens": 2106,
+      "record_index": 632,
+      "task": "local_annotation"
+    },
+    {
+      "input_tokens": 2382,
+      "record_index": 633,
+      "task": "gateway_release"
+    }
+  ]
+}

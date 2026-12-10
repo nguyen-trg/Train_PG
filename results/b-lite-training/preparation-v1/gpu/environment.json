@@ -1,0 +1,17 @@
+{
+  "bf16_supported": true,
+  "config_sha256": "2ba7cc92873984bd91467f1ecbaba91d6198c5d640e0d09ae0bdb599de29b3ac",
+  "cuda": "13.2",
+  "dataset_manifest_sha256": "1be7d395c724d8638727bf592aa7f72eeeececbef31d4d45574d7ce1023a6e49",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "packages": {
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "einops": "0.8.2",
+    "fla-core": "0.6.1",
+    "peft": "0.22.0",
+    "torch": "2.15.0",
+    "transformers": "5.25.0"
+  },
+  "vram_bytes": 3953393664
+}

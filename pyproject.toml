@@ -9,7 +9,7 @@ dev = ["pytest>=8"]
 kaggle = ["kaggle>=2.2.5", "six>=1.17", "transformers>=4.45", "torch>=2.2", "safetensors>=0.4"]
 local-qwen35 = ["huggingface_hub>=1.0", "transformers>=5.25", "torch>=2.11", "torchvision>=0.25", "accelerate>=1.0", "pillow>=11", "safetensors>=0.4"]
 v7 = ["xgrammar==0.2.9"]
-qlora = ["transformers==5.25.0", "accelerate==1.16.0", "peft==0.22.0", "bitsandbytes==0.50.2", "PyYAML==6.0.4", "safetensors==0.8.0"]
+qlora = ["transformers==5.25.0", "accelerate==1.16.0", "peft==0.22.0", "bitsandbytes==0.50.2", "PyYAML==6.0.4", "safetensors==0.8.0", "fla-core==0.6.1", "einops==0.8.2"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]

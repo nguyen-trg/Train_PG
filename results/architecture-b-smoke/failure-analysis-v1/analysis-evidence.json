@@ -1,0 +1,1996 @@
+{
+  "cases": [
+    {
+      "a_input_tokens": 3863,
+      "a_output_tokens": 442,
+      "a_reference_compact_tokens": 2295,
+      "a_reference_spaced_tokens": 2865,
+      "a_reference_tokenized_text_tokens": 91,
+      "b_context_field_count": 204,
+      "b_context_value_chars": 15972,
+      "b_eos_reached": false,
+      "b_input_tokens": 3962,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 22333,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 22332
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 303,
+        "duplicate_key_excess_by_name": {
+          "context_after": 101,
+          "context_before": 101,
+          "occurrence": 101
+        },
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{[{[{"
+      },
+      "b_occurrence_max": 102,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 3371,
+      "b_reference_evidence_tokens": 1448,
+      "b_reference_quote_count": 16,
+      "b_reference_spaced_tokens": 3934,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {},
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+      "lite_draft_input_tokens": 1301,
+      "lite_reference_compact_tokens": 2140,
+      "lite_reference_quote_and_evidence_tokens": 240,
+      "lite_reference_spaced_tokens": 2637,
+      "lite_unique_quotes": 4
+    },
+    {
+      "a_input_tokens": 3890,
+      "a_output_tokens": 443,
+      "a_reference_compact_tokens": 2298,
+      "a_reference_spaced_tokens": 2866,
+      "a_reference_tokenized_text_tokens": 91,
+      "b_context_field_count": 198,
+      "b_context_value_chars": 16477,
+      "b_eos_reached": false,
+      "b_input_tokens": 3989,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 22651,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 22650
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 294,
+        "duplicate_key_excess_by_name": {
+          "context_after": 98,
+          "context_before": 98,
+          "occurrence": 98
+        },
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{[{[{"
+      },
+      "b_occurrence_max": 99,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 3374,
+      "b_reference_evidence_tokens": 1448,
+      "b_reference_quote_count": 16,
+      "b_reference_spaced_tokens": 3935,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {},
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+      "lite_draft_input_tokens": 1328,
+      "lite_reference_compact_tokens": 2143,
+      "lite_reference_quote_and_evidence_tokens": 240,
+      "lite_reference_spaced_tokens": 2638,
+      "lite_unique_quotes": 4
+    },
+    {
+      "a_input_tokens": 3905,
+      "a_output_tokens": 559,
+      "a_reference_compact_tokens": 2580,
+      "a_reference_spaced_tokens": 3218,
+      "a_reference_tokenized_text_tokens": 113,
+      "b_context_field_count": 20,
+      "b_context_value_chars": 1424,
+      "b_eos_reached": true,
+      "b_input_tokens": 4004,
+      "b_json_error": {
+        "at_eof": true,
+        "column": 1,
+        "line": 2,
+        "message": "Expecting ',' delimiter",
+        "position": 5193
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 2,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 6,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 6,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 4,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{"
+      },
+      "b_occurrence_max": 4,
+      "b_output_tokens": 1769,
+      "b_reference_compact_tokens": 3973,
+      "b_reference_evidence_tokens": 1799,
+      "b_reference_quote_count": 17,
+      "b_reference_spaced_tokens": 4603,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 4,
+        "invalid_occurrence": 3,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-v2-new-train-ordering-v2-DENY",
+      "lite_draft_input_tokens": 1343,
+      "lite_reference_compact_tokens": 2435,
+      "lite_reference_quote_and_evidence_tokens": 299,
+      "lite_reference_spaced_tokens": 2991,
+      "lite_unique_quotes": 5
+    },
+    {
+      "a_input_tokens": 3887,
+      "a_output_tokens": 457,
+      "a_reference_compact_tokens": 2226,
+      "a_reference_spaced_tokens": 2774,
+      "a_reference_tokenized_text_tokens": 106,
+      "b_context_field_count": 6,
+      "b_context_value_chars": 299,
+      "b_eos_reached": false,
+      "b_input_tokens": 3986,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 21712,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 21711
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 643,
+        "duplicate_key_excess_by_name": {
+          "operation": 643
+        },
+        "max_adjacent_same_key_value_run_in_one_object": 644,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{[{"
+      },
+      "b_occurrence_max": 3,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 3368,
+      "b_reference_evidence_tokens": 1514,
+      "b_reference_quote_count": 15,
+      "b_reference_spaced_tokens": 3909,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 3,
+        "invalid_occurrence": 2,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+      "lite_draft_input_tokens": 1325,
+      "lite_reference_compact_tokens": 2093,
+      "lite_reference_quote_and_evidence_tokens": 263,
+      "lite_reference_spaced_tokens": 2572,
+      "lite_unique_quotes": 4
+    },
+    {
+      "a_input_tokens": 3923,
+      "a_output_tokens": 478,
+      "a_reference_compact_tokens": 2347,
+      "a_reference_spaced_tokens": 2920,
+      "a_reference_tokenized_text_tokens": 106,
+      "b_context_field_count": 2,
+      "b_context_value_chars": 100,
+      "b_eos_reached": false,
+      "b_input_tokens": 4022,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 21702,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 21701
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 653,
+        "duplicate_key_excess_by_name": {
+          "operation": 653
+        },
+        "max_adjacent_same_key_value_run_in_one_object": 653,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 3617,
+      "b_reference_evidence_tokens": 1658,
+      "b_reference_quote_count": 16,
+      "b_reference_spaced_tokens": 4183,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "complete_mention_objects": 1,
+        "mention_not_found": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 1,
+      "b_wrong_level_action_token_identity_mentions": 1,
+      "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+      "lite_draft_input_tokens": 1361,
+      "lite_reference_compact_tokens": 2206,
+      "lite_reference_quote_and_evidence_tokens": 270,
+      "lite_reference_spaced_tokens": 2706,
+      "lite_unique_quotes": 4
+    },
+    {
+      "a_input_tokens": 3908,
+      "a_output_tokens": 480,
+      "a_reference_compact_tokens": 2309,
+      "a_reference_spaced_tokens": 2879,
+      "a_reference_tokenized_text_tokens": 106,
+      "b_context_field_count": 18,
+      "b_context_value_chars": 1368,
+      "b_eos_reached": true,
+      "b_input_tokens": 4007,
+      "b_json_error": {
+        "at_eof": true,
+        "column": 1,
+        "line": 2,
+        "message": "Expecting ',' delimiter",
+        "position": 4573
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 2,
+            "exact_repeated_objects_excess": 1
+          },
+          "facts": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 6,
+            "exact_repeated_objects_excess": 3
+          }
+        },
+        "unclosed_delimiters": "{"
+      },
+      "b_occurrence_max": 3,
+      "b_output_tokens": 1441,
+      "b_reference_compact_tokens": 3579,
+      "b_reference_evidence_tokens": 1658,
+      "b_reference_quote_count": 16,
+      "b_reference_spaced_tokens": 4142,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 2,
+        "complete_mention_objects": 6,
+        "invalid_occurrence": 4,
+        "valid_occurrence_but_conflicting_context": 2,
+        "valid_occurrence_without_context": 2
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+      "lite_draft_input_tokens": 1346,
+      "lite_reference_compact_tokens": 2168,
+      "lite_reference_quote_and_evidence_tokens": 270,
+      "lite_reference_spaced_tokens": 2665,
+      "lite_unique_quotes": 4
+    },
+    {
+      "a_input_tokens": 3853,
+      "a_output_tokens": 455,
+      "a_reference_compact_tokens": 1979,
+      "a_reference_spaced_tokens": 2450,
+      "a_reference_tokenized_text_tokens": 94,
+      "b_context_field_count": 6,
+      "b_context_value_chars": 132,
+      "b_eos_reached": true,
+      "b_input_tokens": 3952,
+      "b_json_error": {
+        "at_eof": true,
+        "column": 1,
+        "line": 2,
+        "message": "Expecting ',' delimiter",
+        "position": 1111
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{["
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 362,
+      "b_reference_compact_tokens": 2845,
+      "b_reference_evidence_tokens": 1156,
+      "b_reference_quote_count": 12,
+      "b_reference_spaced_tokens": 3309,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 3,
+        "complete_mention_objects": 3,
+        "valid_occurrence_but_conflicting_context": 3,
+        "valid_occurrence_without_context": 3
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 3,
+      "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+      "lite_draft_input_tokens": 1291,
+      "lite_reference_compact_tokens": 1914,
+      "lite_reference_quote_and_evidence_tokens": 252,
+      "lite_reference_spaced_tokens": 2328,
+      "lite_unique_quotes": 4
+    },
+    {
+      "a_input_tokens": 3868,
+      "a_output_tokens": 454,
+      "a_reference_compact_tokens": 1978,
+      "a_reference_spaced_tokens": 2447,
+      "a_reference_tokenized_text_tokens": 94,
+      "b_context_field_count": 6,
+      "b_context_value_chars": 132,
+      "b_eos_reached": true,
+      "b_input_tokens": 3967,
+      "b_json_error": {
+        "at_eof": true,
+        "column": 1,
+        "line": 2,
+        "message": "Expecting ',' delimiter",
+        "position": 1071
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{["
+      },
+      "b_occurrence_max": 3,
+      "b_output_tokens": 344,
+      "b_reference_compact_tokens": 2844,
+      "b_reference_evidence_tokens": 1156,
+      "b_reference_quote_count": 12,
+      "b_reference_spaced_tokens": 3306,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 3,
+        "invalid_occurrence": 2,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 3,
+      "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+      "lite_draft_input_tokens": 1306,
+      "lite_reference_compact_tokens": 1913,
+      "lite_reference_quote_and_evidence_tokens": 252,
+      "lite_reference_spaced_tokens": 2325,
+      "lite_unique_quotes": 4
+    },
+    {
+      "a_input_tokens": 3860,
+      "a_output_tokens": 453,
+      "a_reference_compact_tokens": 2016,
+      "a_reference_spaced_tokens": 2492,
+      "a_reference_tokenized_text_tokens": 94,
+      "b_context_field_count": 12,
+      "b_context_value_chars": 264,
+      "b_eos_reached": true,
+      "b_input_tokens": 3959,
+      "b_json_error": {
+        "at_eof": true,
+        "column": 1,
+        "line": 2,
+        "message": "Expecting ',' delimiter",
+        "position": 2863
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 3,
+        "duplicate_key_excess_by_name": {
+          "operation": 3
+        },
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{["
+      },
+      "b_occurrence_max": 3,
+      "b_output_tokens": 970,
+      "b_reference_compact_tokens": 2882,
+      "b_reference_evidence_tokens": 1156,
+      "b_reference_quote_count": 12,
+      "b_reference_spaced_tokens": 3351,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 3,
+        "invalid_occurrence": 2,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 3,
+      "case_id": "erp-v2-new-train-temporal-v2-DENY",
+      "lite_draft_input_tokens": 1298,
+      "lite_reference_compact_tokens": 1951,
+      "lite_reference_quote_and_evidence_tokens": 252,
+      "lite_reference_spaced_tokens": 2370,
+      "lite_unique_quotes": 4
+    },
+    {
+      "a_input_tokens": 3794,
+      "a_output_tokens": 706,
+      "a_reference_compact_tokens": 1694,
+      "a_reference_spaced_tokens": 2187,
+      "a_reference_tokenized_text_tokens": 46,
+      "b_context_field_count": 2,
+      "b_context_value_chars": 71,
+      "b_eos_reached": true,
+      "b_input_tokens": 3893,
+      "b_json_error": null,
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": ""
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 156,
+      "b_reference_compact_tokens": 1907,
+      "b_reference_evidence_tokens": 501,
+      "b_reference_quote_count": 14,
+      "b_reference_spaced_tokens": 2395,
+      "b_schema_errors": [
+        {
+          "keyword": "additionalProperties",
+          "message": "Additional properties are not allowed ('action', 'identity', 'token' were unexpected)",
+          "path": "/documents/0"
+        },
+        {
+          "keyword": "additionalProperties",
+          "message": "Additional properties are not allowed ('action', 'identity', 'token' were unexpected)",
+          "path": "/documents/0/entities/0/mentions/0"
+        },
+        {
+          "keyword": "required",
+          "message": "'measures' is a required property",
+          "path": "/"
+        },
+        {
+          "keyword": "required",
+          "message": "'facts' is a required property",
+          "path": "/"
+        },
+        {
+          "keyword": "required",
+          "message": "'issues' is a required property",
+          "path": "/"
+        }
+      ],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 1,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 1,
+      "b_wrong_level_action_token_identity_mentions": 1,
+      "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+      "lite_draft_input_tokens": 1232,
+      "lite_reference_compact_tokens": 1492,
+      "lite_reference_quote_and_evidence_tokens": 109,
+      "lite_reference_spaced_tokens": 1915,
+      "lite_unique_quotes": 2
+    },
+    {
+      "a_input_tokens": 3818,
+      "a_output_tokens": 351,
+      "a_reference_compact_tokens": 542,
+      "a_reference_spaced_tokens": 688,
+      "a_reference_tokenized_text_tokens": 69,
+      "b_context_field_count": 6,
+      "b_context_value_chars": 442,
+      "b_eos_reached": true,
+      "b_input_tokens": 3917,
+      "b_json_error": {
+        "at_eof": true,
+        "column": 1,
+        "line": 2,
+        "message": "Expecting ',' delimiter",
+        "position": 3617
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 9,
+            "exact_repeated_objects_excess": 1
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 1151,
+      "b_reference_compact_tokens": 536,
+      "b_reference_evidence_tokens": 109,
+      "b_reference_quote_count": 3,
+      "b_reference_spaced_tokens": 677,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 3,
+        "complete_mention_objects": 3,
+        "valid_occurrence_but_conflicting_context": 3,
+        "valid_occurrence_without_context": 3
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 3,
+      "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+      "lite_draft_input_tokens": 1256,
+      "lite_reference_compact_tokens": 478,
+      "lite_reference_quote_and_evidence_tokens": 105,
+      "lite_reference_spaced_tokens": 593,
+      "lite_unique_quotes": 3
+    },
+    {
+      "a_input_tokens": 3810,
+      "a_output_tokens": 339,
+      "a_reference_compact_tokens": 1722,
+      "a_reference_spaced_tokens": 2220,
+      "a_reference_tokenized_text_tokens": 46,
+      "b_context_field_count": 92,
+      "b_context_value_chars": 6854,
+      "b_eos_reached": false,
+      "b_input_tokens": 3909,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 20307,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 20306
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 2,
+            "exact_repeated_objects_excess": 1
+          },
+          "facts": {
+            "complete_objects": 13,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 6,
+            "exact_repeated_objects_excess": 3
+          }
+        },
+        "unclosed_delimiters": "{[{[{[{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 1935,
+      "b_reference_evidence_tokens": 501,
+      "b_reference_quote_count": 14,
+      "b_reference_spaced_tokens": 2428,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 6,
+        "complete_mention_objects": 6,
+        "valid_occurrence_but_conflicting_context": 6,
+        "valid_occurrence_without_context": 6
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 6,
+      "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+      "lite_draft_input_tokens": 1248,
+      "lite_reference_compact_tokens": 1520,
+      "lite_reference_quote_and_evidence_tokens": 109,
+      "lite_reference_spaced_tokens": 1948,
+      "lite_unique_quotes": 2
+    },
+    {
+      "a_input_tokens": 3901,
+      "a_output_tokens": 430,
+      "a_reference_compact_tokens": 882,
+      "a_reference_spaced_tokens": 1113,
+      "a_reference_tokenized_text_tokens": 72,
+      "b_context_field_count": 6,
+      "b_context_value_chars": 177,
+      "b_eos_reached": true,
+      "b_input_tokens": 4000,
+      "b_json_error": {
+        "at_eof": true,
+        "column": 1,
+        "line": 2,
+        "message": "Expecting ',' delimiter",
+        "position": 1202
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 2,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{["
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 400,
+      "b_reference_compact_tokens": 1146,
+      "b_reference_evidence_tokens": 425,
+      "b_reference_quote_count": 7,
+      "b_reference_spaced_tokens": 1366,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 1,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+      "lite_draft_input_tokens": 1339,
+      "lite_reference_compact_tokens": 814,
+      "lite_reference_quote_and_evidence_tokens": 134,
+      "lite_reference_spaced_tokens": 995,
+      "lite_unique_quotes": 2
+    },
+    {
+      "a_input_tokens": 3912,
+      "a_output_tokens": 430,
+      "a_reference_compact_tokens": 885,
+      "a_reference_spaced_tokens": 1116,
+      "a_reference_tokenized_text_tokens": 72,
+      "b_context_field_count": 134,
+      "b_context_value_chars": 3953,
+      "b_eos_reached": false,
+      "b_input_tokens": 4011,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 17896,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 17895
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 33,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 34,
+            "exact_repeated_objects_excess": 33
+          }
+        },
+        "unclosed_delimiters": "{[{[{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 1150,
+      "b_reference_evidence_tokens": 425,
+      "b_reference_quote_count": 7,
+      "b_reference_spaced_tokens": 1370,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 34,
+        "complete_mention_objects": 34,
+        "valid_occurrence_but_conflicting_context": 34,
+        "valid_occurrence_without_context": 34
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+      "lite_draft_input_tokens": 1350,
+      "lite_reference_compact_tokens": 818,
+      "lite_reference_quote_and_evidence_tokens": 134,
+      "lite_reference_spaced_tokens": 999,
+      "lite_unique_quotes": 2
+    },
+    {
+      "a_input_tokens": 3917,
+      "a_output_tokens": 430,
+      "a_reference_compact_tokens": 668,
+      "a_reference_spaced_tokens": 840,
+      "a_reference_tokenized_text_tokens": 72,
+      "b_context_field_count": 94,
+      "b_context_value_chars": 2193,
+      "b_eos_reached": false,
+      "b_input_tokens": 4016,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 18227,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 18226
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 46,
+            "exact_repeated_objects_excess": 44
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{[{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 766,
+      "b_reference_evidence_tokens": 193,
+      "b_reference_quote_count": 3,
+      "b_reference_spaced_tokens": 927,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 1,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+      "lite_draft_input_tokens": 1355,
+      "lite_reference_compact_tokens": 652,
+      "lite_reference_quote_and_evidence_tokens": 122,
+      "lite_reference_spaced_tokens": 792,
+      "lite_unique_quotes": 2
+    },
+    {
+      "a_input_tokens": 3895,
+      "a_output_tokens": 2315,
+      "a_reference_compact_tokens": 2457,
+      "a_reference_spaced_tokens": 3065,
+      "a_reference_tokenized_text_tokens": 117,
+      "b_context_field_count": 2,
+      "b_context_value_chars": 98,
+      "b_eos_reached": false,
+      "b_input_tokens": 3994,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 21691,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 21690
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 653,
+        "duplicate_key_excess_by_name": {
+          "operation": 653
+        },
+        "max_adjacent_same_key_value_run_in_one_object": 653,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 4040,
+      "b_reference_evidence_tokens": 1994,
+      "b_reference_quote_count": 17,
+      "b_reference_spaced_tokens": 4640,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 1,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 1,
+      "b_wrong_level_action_token_identity_mentions": 1,
+      "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+      "lite_draft_input_tokens": 1333,
+      "lite_reference_compact_tokens": 2330,
+      "lite_reference_quote_and_evidence_tokens": 311,
+      "lite_reference_spaced_tokens": 2858,
+      "lite_unique_quotes": 4
+    },
+    {
+      "a_input_tokens": 3937,
+      "a_output_tokens": 3277,
+      "a_reference_compact_tokens": 2639,
+      "a_reference_spaced_tokens": 3291,
+      "a_reference_tokenized_text_tokens": 156,
+      "b_context_field_count": 6,
+      "b_context_value_chars": 557,
+      "b_eos_reached": false,
+      "b_input_tokens": 4036,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 18933,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 18932
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 3,
+        "duplicate_key_excess_by_name": {
+          "occurrence": 3
+        },
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 83,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 3,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{{"
+      },
+      "b_occurrence_max": 3,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 4797,
+      "b_reference_evidence_tokens": 2620,
+      "b_reference_quote_count": 18,
+      "b_reference_spaced_tokens": 5440,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 3,
+        "invalid_occurrence": 2,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+      "lite_draft_input_tokens": 1375,
+      "lite_reference_compact_tokens": 2545,
+      "lite_reference_quote_and_evidence_tokens": 410,
+      "lite_reference_spaced_tokens": 3108,
+      "lite_unique_quotes": 5
+    },
+    {
+      "a_input_tokens": 3924,
+      "a_output_tokens": 359,
+      "a_reference_compact_tokens": 2337,
+      "a_reference_spaced_tokens": 2890,
+      "a_reference_tokenized_text_tokens": 157,
+      "b_context_field_count": 198,
+      "b_context_value_chars": 17359,
+      "b_eos_reached": false,
+      "b_input_tokens": 4023,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 23444,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 23443
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 294,
+        "duplicate_key_excess_by_name": {
+          "context_after": 98,
+          "context_before": 98,
+          "occurrence": 98
+        },
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{[{[{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 3898,
+      "b_reference_evidence_tokens": 1944,
+      "b_reference_quote_count": 14,
+      "b_reference_spaced_tokens": 4442,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {},
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+      "lite_draft_input_tokens": 1362,
+      "lite_reference_compact_tokens": 2299,
+      "lite_reference_quote_and_evidence_tokens": 391,
+      "lite_reference_spaced_tokens": 2779,
+      "lite_unique_quotes": 5
+    },
+    {
+      "a_input_tokens": 3946,
+      "a_output_tokens": 359,
+      "a_reference_compact_tokens": 2449,
+      "a_reference_spaced_tokens": 3039,
+      "a_reference_tokenized_text_tokens": 168,
+      "b_context_field_count": 60,
+      "b_context_value_chars": 5220,
+      "b_eos_reached": false,
+      "b_input_tokens": 4045,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 17103,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 17102
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 28,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 4223,
+      "b_reference_evidence_tokens": 2168,
+      "b_reference_quote_count": 15,
+      "b_reference_spaced_tokens": 4804,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 1,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 1,
+      "b_wrong_level_action_token_identity_mentions": 1,
+      "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+      "lite_draft_input_tokens": 1384,
+      "lite_reference_compact_tokens": 2437,
+      "lite_reference_quote_and_evidence_tokens": 449,
+      "lite_reference_spaced_tokens": 2943,
+      "lite_unique_quotes": 6
+    },
+    {
+      "a_input_tokens": 3861,
+      "a_output_tokens": 893,
+      "a_reference_compact_tokens": 2017,
+      "a_reference_spaced_tokens": 2585,
+      "a_reference_tokenized_text_tokens": 106,
+      "b_context_field_count": 2,
+      "b_context_value_chars": 235,
+      "b_eos_reached": true,
+      "b_input_tokens": 3960,
+      "b_json_error": null,
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 1,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": ""
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 220,
+      "b_reference_compact_tokens": 2792,
+      "b_reference_evidence_tokens": 1158,
+      "b_reference_quote_count": 16,
+      "b_reference_spaced_tokens": 3354,
+      "b_schema_errors": [
+        {
+          "keyword": "additionalProperties",
+          "message": "Additional properties are not allowed ('action', 'identity', 'token' were unexpected)",
+          "path": "/documents/0"
+        },
+        {
+          "keyword": "additionalProperties",
+          "message": "Additional properties are not allowed ('action', 'identity', 'token' were unexpected)",
+          "path": "/documents/0/entities/0/mentions/0"
+        },
+        {
+          "keyword": "required",
+          "message": "'measures' is a required property",
+          "path": "/"
+        },
+        {
+          "keyword": "required",
+          "message": "'facts' is a required property",
+          "path": "/"
+        },
+        {
+          "keyword": "required",
+          "message": "'issues' is a required property",
+          "path": "/"
+        }
+      ],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 1,
+        "complete_mention_objects": 1,
+        "valid_occurrence_but_conflicting_context": 1,
+        "valid_occurrence_without_context": 1
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": true,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 1,
+      "b_wrong_level_action_token_identity_mentions": 1,
+      "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+      "lite_draft_input_tokens": 1299,
+      "lite_reference_compact_tokens": 1766,
+      "lite_reference_quote_and_evidence_tokens": 180,
+      "lite_reference_spaced_tokens": 2243,
+      "lite_unique_quotes": 2
+    },
+    {
+      "a_input_tokens": 3860,
+      "a_output_tokens": 350,
+      "a_reference_compact_tokens": 2017,
+      "a_reference_spaced_tokens": 2585,
+      "a_reference_tokenized_text_tokens": 107,
+      "b_context_field_count": 107,
+      "b_context_value_chars": 9569,
+      "b_eos_reached": false,
+      "b_input_tokens": 3959,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 18034,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 18033
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 35,
+            "exact_repeated_objects_excess": 31
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 53,
+            "exact_repeated_objects_excess": 49
+          }
+        },
+        "unclosed_delimiters": "{[{[{[{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 2810,
+      "b_reference_evidence_tokens": 1176,
+      "b_reference_quote_count": 16,
+      "b_reference_spaced_tokens": 3372,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 53,
+        "complete_mention_objects": 53,
+        "valid_occurrence_but_conflicting_context": 53,
+        "valid_occurrence_without_context": 53
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+      "lite_draft_input_tokens": 1298,
+      "lite_reference_compact_tokens": 1768,
+      "lite_reference_quote_and_evidence_tokens": 182,
+      "lite_reference_spaced_tokens": 2245,
+      "lite_unique_quotes": 2
+    },
+    {
+      "a_input_tokens": 3943,
+      "a_output_tokens": 461,
+      "a_reference_compact_tokens": 1053,
+      "a_reference_spaced_tokens": 1322,
+      "a_reference_tokenized_text_tokens": 104,
+      "b_context_field_count": 8,
+      "b_context_value_chars": 211,
+      "b_eos_reached": true,
+      "b_input_tokens": 4042,
+      "b_json_error": {
+        "at_eof": true,
+        "column": 1,
+        "line": 2,
+        "message": "Expecting ',' delimiter",
+        "position": 1488
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 0,
+        "duplicate_key_excess_by_name": {},
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 5,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 4,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{["
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 530,
+      "b_reference_compact_tokens": 1480,
+      "b_reference_evidence_tokens": 633,
+      "b_reference_quote_count": 8,
+      "b_reference_spaced_tokens": 1737,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {
+        "ambiguous_or_conflicting_context": 4,
+        "complete_mention_objects": 4,
+        "valid_occurrence_but_conflicting_context": 4,
+        "valid_occurrence_without_context": 4
+      },
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": false,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 4,
+      "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+      "lite_draft_input_tokens": 1381,
+      "lite_reference_compact_tokens": 980,
+      "lite_reference_quote_and_evidence_tokens": 178,
+      "lite_reference_spaced_tokens": 1192,
+      "lite_unique_quotes": 2
+    },
+    {
+      "a_input_tokens": 3938,
+      "a_output_tokens": 467,
+      "a_reference_compact_tokens": 1046,
+      "a_reference_spaced_tokens": 1315,
+      "a_reference_tokenized_text_tokens": 100,
+      "b_context_field_count": 286,
+      "b_context_value_chars": 7410,
+      "b_eos_reached": false,
+      "b_input_tokens": 4037,
+      "b_json_error": {
+        "at_eof": false,
+        "column": 16904,
+        "line": 1,
+        "message": "Unterminated string starting at",
+        "position": 16903
+      },
+      "b_lexical": {
+        "closing_mismatch_positions": [],
+        "duplicate_key_excess": 474,
+        "duplicate_key_excess_by_name": {
+          "context_after": 189,
+          "context_before": 95,
+          "occurrence": 190
+        },
+        "max_adjacent_same_key_value_run_in_one_object": 1,
+        "object_counts": {
+          "entities": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "facts": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "measures": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          },
+          "mentions": {
+            "complete_objects": 0,
+            "exact_repeated_objects_excess": 0
+          }
+        },
+        "unclosed_delimiters": "{[{[{[{"
+      },
+      "b_occurrence_max": 1,
+      "b_output_tokens": 6144,
+      "b_reference_compact_tokens": 1462,
+      "b_reference_evidence_tokens": 617,
+      "b_reference_quote_count": 8,
+      "b_reference_spaced_tokens": 1719,
+      "b_schema_errors": [],
+      "b_selector_diagnostic": {},
+      "b_starts_with_object": true,
+      "b_tenant_value_used_as_identity": false,
+      "b_think_or_fence_markers": false,
+      "b_truncated": true,
+      "b_wrong_level_action_token_identity_documents": 0,
+      "b_wrong_level_action_token_identity_mentions": 0,
+      "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+      "lite_draft_input_tokens": 1376,
+      "lite_reference_compact_tokens": 974,
+      "lite_reference_quote_and_evidence_tokens": 174,
+      "lite_reference_spaced_tokens": 1186,
+      "lite_unique_quotes": 2
+    }
+  ],
+  "chat_template": {
+    "b_configuration": {
+      "batch_size": 1,
+      "device": "cuda",
+      "do_sample": false,
+      "enable_thinking": false,
+      "license_expected": "apache-2.0",
+      "max_input_tokens": 6144,
+      "max_new_tokens_by_task": {
+        "gateway_release": 5120,
+        "local_annotation": 6144
+      },
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "model_path": "models/qwen3.5-0.8b",
+      "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "precision": "float16",
+      "seed": 61201
+    },
+    "b_loaded_generation_config": {
+      "_from_model_config": true,
+      "assistant_confidence_threshold": null,
+      "assistant_early_exit": null,
+      "assistant_ensemble_weight": null,
+      "assistant_lookbehind": null,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "cache_config": null,
+      "cache_implementation": null,
+      "compile_config": null,
+      "constraints": null,
+      "continuous_batching_config": null,
+      "decoder_start_token_id": null,
+      "disable_compile": null,
+      "diversity_penalty": null,
+      "do_sample": null,
+      "dola_layers": null,
+      "early_stopping": null,
+      "encoder_no_repeat_ngram_size": null,
+      "encoder_repetition_penalty": null,
+      "eos_token_id": 248044,
+      "epsilon_cutoff": null,
+      "eta_cutoff": null,
+      "exponential_decay_length_penalty": null,
+      "force_words_ids": null,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "guidance_scale": null,
+      "is_assistant": null,
+      "length_penalty": null,
+      "low_memory": null,
+      "max_cache_len": null,
+      "max_length": null,
+      "max_matching_ngram_size": null,
+      "max_new_tokens": null,
+      "max_time": null,
+      "min_length": null,
+      "min_new_tokens": null,
+      "min_p": null,
+      "no_repeat_ngram_size": null,
+      "num_assistant_tokens": null,
+      "num_assistant_tokens_schedule": null,
+      "num_beam_groups": null,
+      "num_beams": null,
+      "num_return_sequences": null,
+      "output_attentions": null,
+      "output_hidden_states": null,
+      "output_logits": null,
+      "output_scores": null,
+      "pad_token_id": null,
+      "penalty_alpha": null,
+      "prefill_chunk_size": null,
+      "prompt_lookup_num_tokens": null,
+      "remove_invalid_values": null,
+      "renormalize_logits": null,
+      "repetition_penalty": null,
+      "return_dict_in_generate": null,
+      "sequence_bias": null,
+      "speculation_type": null,
+      "stop_strings": null,
+      "suppress_tokens": null,
+      "target_lookbehind": null,
+      "temperature": null,
+      "token_healing": null,
+      "top_h": null,
+      "top_k": null,
+      "top_p": null,
+      "transformers_version": "5.25.0",
+      "typical_p": null,
+      "use_cache": true,
+      "use_mtp": null,
+      "watermarking_config": null
+    },
+    "b_software": {
+      "cuda": "13.2",
+      "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "gpu_total_memory_bytes": 3953393664,
+      "python": "3.14.4",
+      "torch": "2.15.0+cu132",
+      "transformers": "5.25.0"
+    },
+    "current_matches_a_saved_template": true,
+    "loaded_model_eos_token": "<|endoftext|>",
+    "max_position_embeddings": 262144,
+    "rendered_non_thinking_suffix": "verified\": true}}}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "tokenizer_eos_token": "<|im_end|>",
+    "tokenizer_eos_token_id": 248046
+  },
+  "codec_prototype": {
+    "domain": "Exact lossless official outputs for tested source-grounded, resolver-compatible fixtures. Not all schema-valid official outputs or all B context strings.",
+    "fact_groups": {
+      "cross_reference": 96,
+      "entity": 4569,
+      "hierarchical": 652,
+      "ordering": 576,
+      "quantitative": 354,
+      "temporal": 486
+    },
+    "fixture_roundtrips": {
+      "train": 1717,
+      "validation": 317
+    },
+    "runtime_installed": false,
+    "smoke_fixture_roundtrips": 23
+  },
+  "counts": {
+    "a_eos_reached": 23,
+    "a_starts_with_json_object": 23,
+    "a_thinking_or_fence_markers": 0,
+    "b_eos_reached": 10,
+    "b_starts_with_json_object": 23,
+    "b_thinking_or_fence_markers": 0,
+    "eos_reached": 10,
+    "json_invalid_eos_terminated": 8,
+    "json_valid": 2,
+    "rows_using_tenant_as_identity": 10,
+    "rows_with_context_fields": 23,
+    "rows_with_duplicate_keys": 9,
+    "rows_with_repeated_fact_objects": 2,
+    "rows_with_repeated_mention_objects": 4,
+    "rows_with_wrong_level_identity_action_token_in_documents": 5,
+    "rows_with_wrong_level_identity_action_token_in_mentions": 11,
+    "schema_valid": 0,
+    "truncated": 13
+  },
+  "length_summary": {
+    "a_input_tokens": {
+      "max": 3946,
+      "mean": 3887.521739130435,
+      "median": 3895,
+      "min": 3794,
+      "sum": 89413
+    },
+    "a_output_tokens": {
+      "max": 3277,
+      "mean": 669.0434782608696,
+      "median": 454,
+      "min": 339,
+      "sum": 15388
+    },
+    "a_reference_compact_tokens": {
+      "max": 2639,
+      "mean": 1845.0434782608695,
+      "median": 2017,
+      "min": 542,
+      "sum": 42436
+    },
+    "a_reference_spaced_tokens": {
+      "max": 3291,
+      "mean": 2311.608695652174,
+      "median": 2585,
+      "min": 688,
+      "sum": 53167
+    },
+    "a_reference_tokenized_text_tokens": {
+      "max": 168,
+      "mean": 99.43478260869566,
+      "median": 100,
+      "min": 46,
+      "sum": 2287
+    },
+    "b_input_tokens": {
+      "max": 4045,
+      "mean": 3986.521739130435,
+      "median": 3994,
+      "min": 3893,
+      "sum": 91690
+    },
+    "b_output_tokens": {
+      "max": 6144,
+      "mean": 3791.9565217391305,
+      "median": 6144,
+      "min": 156,
+      "sum": 87215
+    },
+    "b_reference_compact_tokens": {
+      "max": 4797,
+      "mean": 2730.217391304348,
+      "median": 2845,
+      "min": 536,
+      "sum": 62795
+    },
+    "b_reference_evidence_tokens": {
+      "max": 2620,
+      "mean": 1193.7826086956522,
+      "median": 1158,
+      "min": 109,
+      "sum": 27457
+    },
+    "b_reference_spaced_tokens": {
+      "max": 5440,
+      "mean": 3188.8260869565215,
+      "median": 3354,
+      "min": 677,
+      "sum": 73343
+    },
+    "lite_draft_input_tokens": {
+      "max": 1384,
+      "mean": 1325.5217391304348,
+      "median": 1333,
+      "min": 1232,
+      "sum": 30487
+    },
+    "lite_reference_compact_tokens": {
+      "max": 2545,
+      "mean": 1732,
+      "median": 1914,
+      "min": 478,
+      "sum": 39836
+    },
+    "lite_reference_quote_and_evidence_tokens": {
+      "max": 449,
+      "mean": 231.56521739130434,
+      "median": 240,
+      "min": 105,
+      "sum": 5326
+    },
+    "lite_reference_spaced_tokens": {
+      "max": 3108,
+      "mean": 2131.6521739130435,
+      "median": 2328,
+      "min": 593,
+      "sum": 49028
+    }
+  },
+  "prompt_breakdown": {
+    "A": {
+      "instructions_tokens_standalone": 900,
+      "official_schema_match": true,
+      "schema_minified_tokens": 2531,
+      "schema_titles": 93,
+      "schema_tokens_standalone": 2531,
+      "schema_without_generation_irrelevant_metadata_tokens": 1944,
+      "system_tokens_standalone": 3432
+    },
+    "B": {
+      "instructions_tokens_standalone": 128,
+      "official_schema_match": true,
+      "schema_minified_tokens": 2519,
+      "schema_titles": 88,
+      "schema_tokens_standalone": 3402,
+      "schema_without_generation_irrelevant_metadata_tokens": 1951,
+      "system_tokens_standalone": 3531
+    }
+  },
+  "provenance": {
+    "analysis_script_sha256": "111d982149219c6e13d90d5c761ae059a85e3b856d96d1099be31e7ade8ddc89",
+    "protected_sha256": {
+      "Data/benchmark-candidate.jsonl": "3b7ccbfc84b9376cd8042bc248d261c8881b9e511c44b4dd478a619e19d0cfa8",
+      "Data/coverage-report.json": "57d3fc6960509a143d593c615e9cd2f1bdd8a8abefdad7a200b0126e9f9b4c83",
+      "Data/dataset-card.md": "97c96a6936099aab05637fe3f37bcf955ac010097bf737460805521cf8063203",
+      "Data/leakage-report.json": "5ec4c81d51fa9a678e281ddf495e46a2e7ed01e2912df8e77f20e95511598825",
+      "Data/length-report.json": "23b7ec02b0fee249ef90027aed7e5e0c672e1aa9b94776773c24e243a7ac52cf",
+      "Data/postbuild-verification.json": "8e56c963854b14b800e8592971efb802e5c0d22489211f775ec6627556e1c788",
+      "Data/privacy-evaluation-report.json": "1fec545a452835a5702232116dca61fdd9d006f890b52cdc169b5d52f05e7635",
+      "Data/rejected.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Data/schemas/envelope.schema.json": "0a13b5162fbf499bbdfa1724ba9deaa5fc3566eb47eb3c420e5df69775b01295",
+      "Data/schemas/gateway_release.schema.json": "825d4a8e4d7989b852b3292b6ff8ac81a5a0ab3f9fe293c652d2e802a7581e0c",
+      "Data/schemas/local_annotation.schema.json": "c289de6da1368d7f802ea8dfe3d06143d9641900c6b6e0762ba82225b213adc6",
+      "Data/sft-report.json": "608339946c7bcbc3e9620ecd252f49a15cbc069510cef9de4dd44d34b419c359",
+      "Data/sft/train/gateway_release.jsonl": "b6901146d2cef810e7faa1169f6f854026f5145615018bbf673de22a6e32fbf3",
+      "Data/sft/train/local_annotation.jsonl": "e4dc1798f69363e8a9a61194b30f31d5867d9340b51285796946623caa165cf4",
+      "Data/sft/validation/gateway_release.jsonl": "00c97865ab65ef630a2a3a9806ac92680a699d7908b4c68d7ba6e4f58945db77",
+      "Data/sft/validation/local_annotation.jsonl": "baa64c25729e988a0a0faaef3c2342adee65594b694a45cad13eb2f495eedc26",
+      "Data/smoke-cases.jsonl": "6b07c8de4b9df85fddac29e1c70f15fb03af5a01ed34bb794750b1f140c8000b",
+      "Data/smoke-report.json": "5224512f3704443cb101bba59d22d7e0ca124d00e69b0799c4bb45f473cf96ae",
+      "Data/split-manifest.jsonl": "d112cdfc1de58d2bd2799f33087fe84d6b912bcfd4a5a01ecd26c76781b78ccf",
+      "Data/template-library.jsonl": "0e8d12b74b6a4cae407a0dfac6a440427e18ee5860b3c2fd7a463958905362d0",
+      "Data/test-report.json": "465b4f81a71b1b390868aa9108bd1b9c7095ebdb6e7a08a73b3c154cadd68b2f",
+      "Data/test.jsonl": "25273f3662af3d23f3d0d16fc348fd90d5ab988c1b5845db50339f420aefc7db",
+      "Data/train.jsonl": "78718b146d90fab293c66f80434e85dacb52c674c43b41c565e7a2f083c99f6a",
+      "Data/validation-report.json": "1eb853e4d5edb33c52492fdc6441aaec4cc695437257cefc8152bd937b847c44",
+      "Data/validation.jsonl": "a41099bb4e81fe874d7e441f90bbe5a8e6150ea21298cd29339acaeaed2f18de",
+      "Docs/annotation-guidelines-v2.md": "225563579c0edb967b1403e3d2152729e1b8c0d3af1366471fd3758ffef68fe0",
+      "Docs/benchmark-metrics.md": "a03cb73be3a53181fe0fff438ee11e48a4ce492a6d87d63a70a07ff6aeac65e1",
+      "Docs/dataset-card.md": "97c96a6936099aab05637fe3f37bcf955ac010097bf737460805521cf8063203",
+      "Docs/privacy_gateway_entity_taxonomy_token_schema.md": "76c6122a6b88ad6cc03d0fb5a97bdadb1c0421bb81001fdd2c649060d5577e66",
+      "Docs/relationship-preservation-taxonomy.md": "3cc31f65a47516944f884f82a362eb01bc6568d7275d761a99d341793375513d",
+      "Docs/relationship-preservation-v2.md": "6fa29212eeaf37647c862f3e89c41a71fed532b051507468a45b2841bacb280f",
+      "Docs/relationship-privacy-policy.md": "516f12fddd948c3b4b094c0eb1f06210cf57a6a7e6d618b70b1b53d267a371b1",
+      "Docs/relationship-taxonomy.md": "970e1d1f6eb57b728f2dc7fa7bac157d692836fd08fde816481214001a4d8f2d",
+      "Docs/sft-data-format.md": "2ed39b6e289ddec22d002c596260affd919c2c79821c97ae32068265d7be47b3",
+      "configs/field-instructions-v6.json": "d1be77c92a08e77953f540b7130ba8271d497bc1ebb5bcd9ab0c8bbcaf9ab8d7",
+      "configs/local-qwen35-v6.json": "dd0b9da7fe9445cd7a5afcc46998718cb4fbaf59072b91a2c7cd05129f977615",
+      "configs/prompt-contract-v6a.json": "602df0a081c7fdbe560e23d498ec6efc4e4a7ad1e370c73c63d564b3e7bd69ff",
+      "results/architecture-b-smoke/base-v1/architecture-b-smoke-report.md": "be78cafae6b04da4b548508de85e14528e3e35514a9b9efe952327e7a50a2a03",
+      "results/architecture-b-smoke/base-v1/effective-generation-config.json": "58182234aa90cb3843d43470ff2df2351e7a73b0cd811448ef0eb83611a63147",
+      "results/architecture-b-smoke/base-v1/failure-analysis.json": "c571c0f2625271cd5bf45570b44975cffb6abd54b3c1073c33d3d2cfca50f37f",
+      "results/architecture-b-smoke/base-v1/inference-inputs.jsonl": "c1d736e33aa0f81f524983d4cea712057773965c8b49d3e94ddc75f8794bb367",
+      "results/architecture-b-smoke/base-v1/input-token-audit.json": "c82e79c4fa15bbba8026cc77eb14a4edb788e2a50c691e5ecc52ce329a10f4f9",
+      "results/architecture-b-smoke/base-v1/metrics.json": "aea54c6bb082f5973e40364df50513475b08655504a824d2e447170c28642469",
+      "results/architecture-b-smoke/base-v1/post-gate-predictions.jsonl": "eb79a5c9d491c4616cae71898cb12a892e87e7c4f1ba4571a28e9e3b8228226a",
+      "results/architecture-b-smoke/base-v1/raw-predictions.jsonl": "688aa95e14229683399c7ddb7242761ef79ff6dbc7a20dc719130424bf687aed",
+      "results/architecture-b-smoke/base-v1/resolved-predictions.jsonl": "18345f408e18510e1a13480bc1d43db18c1a5ace5dcc63be2c8aaf13c55a2a48",
+      "results/architecture-b-smoke/base-v1/run-manifest.json": "4490aae9f5c50b26d7cc186ee9b7223d41ec6f501388cdb249c38bfe2c96d756",
+      "results/local-qwen35/v6a-smoke/component-metrics.json": "eee094e408c304e542334109e6adb9e91ed73146e2951f7c57b8fecacfe06bf1",
+      "results/local-qwen35/v6a-smoke/inference-inputs.jsonl": "232f040506c692b0df949bb635e8ac44084d7297501c18e7baf22fcdcaa85bc0",
+      "results/local-qwen35/v6a-smoke/input-token-audit.json": "9f6942d35079f2c0ff2258c55f5cd408cfc3405a2d9066dd91a8d6a103ea670b",
+      "results/local-qwen35/v6a-smoke/raw-predictions.jsonl": "146bdc2e6cd230d33581dc43f5b0a25dd1c9faa1fe6e66f9bd5acd263566a13d",
+      "results/local-qwen35/v6a-smoke/run-manifest.json": "3aed1426556909d50dfec053421878169eebe00781b5228a5b902d4de2fb6139",
+      "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/baseline-report.md": "fe8c55960681c846da2b2b072ab69b119e371b18f7daac0c834911039439ff24",
+      "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/evaluated-predictions.jsonl": "18e14e9948534b6d2586796a23b98462aa7b06a805aed4bfead62ce272abc863",
+      "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/failures.jsonl": "b2b15d66f4114c7e8c2799e2a551fbeaebe93fa37b0e56156818a57a14cabd42",
+      "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/metrics-by-entity.json": "6208541a6a1c386be9f0528c0b1bd1ff8d718a100c23ceaf28045f482f5ac870",
+      "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/metrics-by-relationship.json": "e9bfc50340238b700cec703f17f14367d68bcddc9051e68c4f4f1b74ca6027fa",
+      "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/metrics-by-task.json": "436bba626fc492d9c6e0c9415ccab09871845784b24e319bbfc23e208f458610",
+      "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/metrics-summary.json": "34fdcb48865e39b877d635076cb675147cd0174742c9ecbff7b822312e579851",
+      "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/performance-metrics.json": "6a98d15dbaeb7c9caf2d335890a5eb2e61cfb3c7d5a15643f3ce88017e815532",
+      "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/privacy-metrics.json": "4d66b8a64ca2a9180344daf3a4e8826ca77a4a937eb13c24dc1c8566055d73b6",
+      "results/local-qwen35/v6a-smoke/strict-evaluation/baseline-report.md": "fe8c55960681c846da2b2b072ab69b119e371b18f7daac0c834911039439ff24",
+      "results/local-qwen35/v6a-smoke/strict-evaluation/evaluated-predictions.jsonl": "18e14e9948534b6d2586796a23b98462aa7b06a805aed4bfead62ce272abc863",
+      "results/local-qwen35/v6a-smoke/strict-evaluation/failures.jsonl": "b2b15d66f4114c7e8c2799e2a551fbeaebe93fa37b0e56156818a57a14cabd42",
+      "results/local-qwen35/v6a-smoke/strict-evaluation/metrics-by-entity.json": "6208541a6a1c386be9f0528c0b1bd1ff8d718a100c23ceaf28045f482f5ac870",
+      "results/local-qwen35/v6a-smoke/strict-evaluation/metrics-by-relationship.json": "47769ea771e2d6d61bf1cc2695ffb7a3d223b3b615483d22ddcc5541678cb70d",
+      "results/local-qwen35/v6a-smoke/strict-evaluation/metrics-by-task.json": "ee5c601ad2d59f03627a8e2c407f7ed94bd0ed3c562ab8aec48f9083e118cded",
+      "results/local-qwen35/v6a-smoke/strict-evaluation/metrics-summary.json": "ef42b042bf6082356f8b9c5e239bc6909b2a1ad087c4a7d5a327ad005f26c6c1",
+      "results/local-qwen35/v6a-smoke/strict-evaluation/performance-metrics.json": "6a98d15dbaeb7c9caf2d335890a5eb2e61cfb3c7d5a15643f3ce88017e815532",
+      "results/local-qwen35/v6a-smoke/strict-evaluation/privacy-metrics.json": "4d66b8a64ca2a9180344daf3a4e8826ca77a4a937eb13c24dc1c8566055d73b6",
+      "results/training/checkpoints/full/checkpoint-430/adapter_config.json": "6605adb1a24596a556102c0578182a9b0d67bcfdd532990a9ecef48200ef5f97",
+      "results/training/checkpoints/full/checkpoint-430/adapter_model.safetensors": "c0a594b735a87c1353fbbe92737d3cc563a889f4d023ae77d5add50d6740fe3f",
+      "results/training/validation/checkpoint-430/raw-predictions.jsonl": "c3eb0a6838ee0fdbf863572c4127185cab14a9de0c37123ee8a082c9c57e4b11",
+      "results/training/validation/checkpoint-430/strict-evaluation/baseline-report.md": "4d623ca9a5505332c73ffb5e7c80b841e3d325a279c7950c4d26cac33de219b5",
+      "results/training/validation/checkpoint-430/strict-evaluation/evaluated-predictions.jsonl": "cfca97bf6c220bf4c3aeaa27b0b41f9bbc4b920cde04d1cd7a5adb681e660eb6",
+      "results/training/validation/checkpoint-430/strict-evaluation/failures.jsonl": "295305dada1921b66cf4bd90f740e1030959614654b10c12260b222b1dfd8f0c",
+      "results/training/validation/checkpoint-430/strict-evaluation/metrics-by-entity.json": "135b8a18e40fad8b63628b374182ef74e7533d53288f86f087523195455069f5",
+      "results/training/validation/checkpoint-430/strict-evaluation/metrics-by-relationship.json": "c493c35ef295fa13c878c65d21f7e7507ae5d972844b1c98a1f8ecfa049fe732",
+      "results/training/validation/checkpoint-430/strict-evaluation/metrics-by-task.json": "9040785ff472bb0afe73e8371029520ba6f3f0fa06d4f0327cc80b4199762f02",
+      "results/training/validation/checkpoint-430/strict-evaluation/metrics-summary.json": "50af1f56e7e95e37b095a18fe79240e97fb7b266f0937380feaedc126869a9bd",
+      "results/training/validation/checkpoint-430/strict-evaluation/performance-metrics.json": "8eb9300246a127d9cf1fb5efbe6a23fe5d8b8c0e70623122843912b0424ca36c",
+      "results/training/validation/checkpoint-430/strict-evaluation/privacy-metrics.json": "1f3c95a2f14fb5894f51d83c4ea7d89fdacd148b224443287370064f463b9874",
+      "scripts/architecture_b_smoke.py": "948ca52b69a5de63d65fb71192ebcdcf48f9632af12173f6be5138d08ad00c5b",
+      "scripts/download_qwen35.py": "281b39ef9f57612c5832095aa26eb5f11490620d82f1d56dc14577312bbdf987",
+      "src/privacy_gateway/architecture_b/__init__.py": "097e805869b5e361a889f67d0812753aeb7691a0feca22d307c241427a31f58a",
+      "src/privacy_gateway/architecture_b/contract.py": "c9c6508407c72c2658e16d77ce0880c3449500e945a6717e2717a8287879d02f",
+      "src/privacy_gateway/architecture_b/evaluator.py": "032ea87cf66debbecdda5d999f38cf35b5ad44b41bab9eee3bf876628456d2a0",
+      "src/privacy_gateway/architecture_b/gate.py": "5b98e873cdd2e2a939bba6576fd4d398da4e8ad976bdfffabd35c986540dda06",
+      "src/privacy_gateway/architecture_b/pipeline.py": "4cb7e0cdbc72bc138356933e40a0a773e61ff26235b4c154be8ac1b482f5ae0d",
+      "src/privacy_gateway/architecture_b/policy.py": "cce91552070f52809d61382a927a344d8df28a4eb0b5925b272ba0ae1ccbbc5d",
+      "src/privacy_gateway/architecture_b/projection.py": "217ea7235bd6a2c8d1dbe7b64f63cc8e5341d0f2c44fec4b6d183bee86485fb4",
+      "src/privacy_gateway/architecture_b/resolver.py": "662ab22e1ab5c26d739548e5620549d90870d459acb97831598155e80a351329",
+      "src/privacy_gateway/architecture_b/smoke_metrics.py": "317ef6614ecf77b55e5dcc7d8ca45c45cf132f489b8cfdbe546733b5275742a4",
+      "src/privacy_gateway/core.py": "cefe68707a14a3d33e27689a0135a13833c4c18e4d52d57abed7c10622b13df2",
+      "src/privacy_gateway/evaluation.py": "338b859100b5ae34737727b4557f5979932585d715b49db67f3ea92ac847f500",
+      "src/privacy_gateway/prompt_v6.py": "b56f3001a0d0ed2af2c91c7681bc216d440e1b2c5c784cd92388dfb82aa6aadd"
+    },
+    "tokenizer_files_match_b_run": true,
+    "unchanged": true
+  },
+  "scope": "CPU analysis; no new inference, no gold repair, no Benchmark",
+  "selector_diagnostics_from_complete_original_subobjects": {
+    "ambiguous_or_conflicting_context": 116,
+    "complete_mention_objects": 132,
+    "invalid_occurrence": 15,
+    "mention_not_found": 1,
+    "valid_occurrence_but_conflicting_context": 116,
+    "valid_occurrence_without_context": 116
+  },
+  "version": "architecture-b-smoke-failure-audit-v1"
+}

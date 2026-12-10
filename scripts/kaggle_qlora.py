@@ -24,6 +24,7 @@ FILES = ["configs/prompt-contract.json", "configs/prompt-contract-v6a.json",
          "src/privacy_gateway/core.py", "src/privacy_gateway/prompt_v6.py",
          "src/privacy_gateway/qlora_data.py", "scripts/download_qwen35.py",
          "scripts/qlora_train.py", "results/training/training-data-audit.json",
+         "scripts/qlora_vram_preflight.py",
          "results/training/derived/train.jsonl", "results/training/derived/validation.jsonl"]
 
 
@@ -45,6 +46,14 @@ def authenticated() -> None:
 
 def bundle_paths(mode: str, resume: str | None) -> list[str]:
     paths = list(FILES)
+    if mode in ("smoke", "full"):
+        preflight = BASE / "vram-preflight-kaggle" / "summary.json"
+        if not preflight.is_file():
+            raise RuntimeError("Kaggle VRAM preflight summary required before training")
+        summary = json.loads(preflight.read_text())
+        if summary.get("decision") != "LOCAL_PREFLIGHT_PASSED" or summary.get("config_sha256") != sha256(ROOT / "configs/qlora-training.yaml"):
+            raise RuntimeError("Kaggle VRAM preflight did not pass for current config")
+        paths.append(str(preflight.relative_to(ROOT)))
     if mode == "full":
         report = BASE / "training-smoke-report.md"
         if not report.is_file() or "Decision: **READY_FOR_FULL_TRAINING**." not in report.read_text():
@@ -141,19 +150,20 @@ def collect(run_id: str, wait: bool) -> None:
     if gpu["mode"] != state["mode"] or gpu["model_revision"] != state["model_revision"]:
         raise RuntimeError("Downloaded GPU job model or mode differs from pinned manifest")
     failed = failed or gpu["exit_code"] != 0
-    names = ("training-smoke-manifest.json", "training-smoke-history.jsonl", "training-smoke-report.md") if state["mode"] == "smoke" else ("training-manifest.json", "training-history.jsonl")
+    names = ("vram-preflight-summary.json",) if state["mode"] == "preflight" else (("training-smoke-manifest.json", "training-smoke-history.jsonl", "training-smoke-report.md") if state["mode"] == "smoke" else ("training-manifest.json", "training-history.jsonl"))
     available = [name for name in names if (output / name).is_file()]
     if not failed and len(available) != len(names):
         raise RuntimeError("Downloaded training artifacts incomplete")
     for name in available:
-        target = BASE / name
+        target = BASE / "vram-preflight-kaggle" / "summary.json" if name == "vram-preflight-summary.json" else BASE / name
+        target.parent.mkdir(parents=True, exist_ok=True)
         if target.exists():
             archived = job / ("previous-" + name)
             if archived.exists(): raise RuntimeError(f"Prior archive exists: {archived}")
             target.rename(archived)
         shutil.copy2(output / name, target)
     ckpt = output / "checkpoints" / state["mode"]
-    if not failed and (not ckpt.is_dir() or not list(ckpt.glob("checkpoint-*"))):
+    if state["mode"] != "preflight" and not failed and (not ckpt.is_dir() or not list(ckpt.glob("checkpoint-*"))):
         raise RuntimeError("Downloaded adapter checkpoints missing")
     target = BASE / "checkpoints" / state["mode"]
     if ckpt.is_dir() and list(ckpt.glob("checkpoint-*")):
@@ -188,7 +198,7 @@ def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="command", required=True)
     send = sub.add_parser("submit")
-    send.add_argument("--mode", choices=("smoke", "full"), required=True)
+    send.add_argument("--mode", choices=("preflight", "smoke", "full"), required=True)
     send.add_argument("--run-id", required=True)
     send.add_argument("--resume-checkpoint")
     send.add_argument("--wait", action="store_true")

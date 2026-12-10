@@ -1,0 +1,27 @@
+{
+  "conclusion": {
+    "benchmark_executed": true,
+    "criteria": "Complete, provenance-checked inference and valid token telemetry; no runtime exceptions. JSON/schema/adapter/resolver/truncation model-quality failures are measured, not a 100% benchmark eligibility requirement. Public release remains separately fail-closed.",
+    "public_release_status": "BLOCKED_TRUSTED_RUNTIME_VERIFIER",
+    "status": "FULL_BASELINE_COMPLETED",
+    "technical_failures": [],
+    "technical_pipeline_status": "PASS"
+  },
+  "files_sha256": {
+    "architecture-b-lite-baseline-report.md": "4218b76d07749feaf8d9a4fc90de0c9cd790d1bfae8e46998a61220192acd39e",
+    "diagnostic-metrics.json": "7d62d3cdc92d7a6d57b867806009afa0f87f91ffaba07ef16d694a24e3a0d77a",
+    "failure-analysis.json": "3e4d8a3ccf978ab062e1e2c8054074cda1b597f41fc06a1b84a5412709ddb5dd",
+    "metrics-summary.json": "50ae7e20eb61e066e2eb557389c29b12ea9348c267b305d54e7248d24082c10b",
+    "official-metrics.json": "25ea4650888722a82e5b479b6e61826945ea5fef90b4bb3fc09c8f9cb4d0fe31",
+    "performance-metrics.json": "45c65afd4fbecbfb2730304527daf37fd4699df5e21b9461403b96aa46ca171a",
+    "post-gate-metrics.json": "1955e45323a1c9ad8e4617a7356c4362e1de2313cb691fda58356674993f0376",
+    "post-gate-predictions.jsonl": "9985d6f5bd3aa28f2a2b7b660fd6adba513b88bda83ac62417286d556da23641",
+    "raw-metrics.json": "bbddda23d286bcd9d78f499008e2051acbc9732b485e354f46ea18b0523bf71e",
+    "resolved-predictions.jsonl": "f60a520e5e1526d3be3365d7d69f75a6bc566deeec1290fdb7fe63e166ff667c",
+    "termination-metrics.json": "ab9e34235cb2e0aab71de1b2875667aa855b25147f34cd23b3503de2b707526c"
+  },
+  "freeze_sha256": "37478cbdd423f31903ad37d0076b9bb6f1044ae9a6df18652481c4b97329f529",
+  "merge_sha256": "d16ae7efd73340328628367b857f1354427f2ff257cf87b7a582901efe64a3b3",
+  "status": "completed",
+  "version": "architecture-b-lite-full-baseline-v1"
+}

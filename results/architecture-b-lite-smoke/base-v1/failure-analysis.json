@@ -1,0 +1,3115 @@
+{
+  "architectures": {
+    "A": {
+      "adapter_results": [],
+      "failures": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        }
+      ],
+      "public_predictions": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "gate_reason": "scope_unverified",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "gate_reason": "invalid_public_token",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "gate_reason": "invalid_public_token",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "gate_reason": "invalid_public_token",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        }
+      ],
+      "quality_failures": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 180,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 180,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 18,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 8,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 8,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 8,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 2,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 35,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 165,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 55,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 12,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 7,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 20,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 197,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 15,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 8,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 545,
+            "max_same_key_value_run": 545,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 8,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        }
+      ],
+      "resolved_predictions": []
+    },
+    "B": {
+      "adapter_results": [],
+      "failures": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        }
+      ],
+      "public_predictions": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "gate_reason": "scope_unverified",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "gate_reason": "invalid_public_token",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "gate_reason": "invalid_public_token",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "gate_reason": "invalid_public_token",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        }
+      ],
+      "quality_failures": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 303,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 294,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 12,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 643,
+            "max_same_key_value_run": 644,
+            "unclosed_delimiters": "{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 180,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 653,
+            "max_same_key_value_run": 653,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 14,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 180,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 2,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 2,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "quality_failure": "duplicate_json_key",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 1,
+            "duplicate_key_excess": 3,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 8,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 103,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 8,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 164,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 224,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 2,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 653,
+            "max_same_key_value_run": 653,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 165,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "quality_failure": "duplicate_json_key",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 81,
+            "duplicate_key_excess": 3,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 12,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 294,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 85,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 197,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 111,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 15,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 545,
+            "max_same_key_value_run": 545,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 474,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{[{"
+          },
+          "task": "local_annotation"
+        }
+      ],
+      "resolved_predictions": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "failure": "schema_invalid",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "failure": "schema_invalid",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        }
+      ]
+    },
+    "B-Lite": {
+      "adapter_results": [
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "compact_schema_valid": false,
+          "failure": "duplicate_json_key"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "compact_schema_valid": false,
+          "failure": "compact_schema_invalid"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "compact_schema_valid": false,
+          "failure": "compact_schema_invalid"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "duplicate_json_key"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        },
+        {
+          "adapter_success": false,
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "compact_schema_valid": false,
+          "failure": "malformed_json"
+        }
+      ],
+      "failures": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": false,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": false,
+          "validation_or_resolution_failure": "schema_invalid"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "failure": null,
+          "task": "gateway_release",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "failure": null,
+          "task": "local_annotation",
+          "truncated": true,
+          "validation_or_resolution_failure": "json_parse_failed"
+        }
+      ],
+      "public_predictions": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "gate_reason": "scope_unverified",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "gate_reason": "invalid_public_token",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "gate_reason": "invalid_public_token",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "gate_reason": "duplicate_public_reference",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "gate_reason": "invalid_prediction",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": false
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "gate_reason": "invalid_public_token",
+          "post_gate_output": {
+            "decision": "DENY",
+            "documents": [],
+            "entities": [],
+            "reason_codes": [
+              "ARCHITECTURE_B_GATE_DENY"
+            ],
+            "released_facts": []
+          },
+          "raw_fact_diagnostic": [],
+          "raw_schema_valid": true
+        }
+      ],
+      "quality_failures": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 12,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 37,
+            "duplicate_key_excess": 3,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 1,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 9,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 180,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 6,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "quality_failure": "duplicate_json_key",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 213,
+            "duplicate_key_excess": 4,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 180,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 262,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 262,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 262,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 266,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "quality_failure": "compact_schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 266,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 204,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "quality_failure": "compact_schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 5,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 260,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 2,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 4,
+            "duplicate_key_excess": 1,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 165,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "quality_failure": "duplicate_json_key",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 1,
+            "duplicate_key_excess": 1,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 12,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 252,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{[{[["
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 197,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 262,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "quality_failure": "schema_invalid",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 15,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": ""
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 295,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 0,
+            "duplicate_key_excess": 545,
+            "max_same_key_value_run": 545,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "gateway_release"
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "quality_failure": "malformed_json",
+          "repetition": {
+            "complete_object_or_array_repetition_excess": 214,
+            "duplicate_key_excess": 0,
+            "max_same_key_value_run": 1,
+            "unclosed_delimiters": "{[{"
+          },
+          "task": "local_annotation"
+        }
+      ],
+      "resolved_predictions": [
+        {
+          "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-ordering-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-temporal-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        },
+        {
+          "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+          "failure": "json_parse_failed",
+          "resolved_output": null
+        }
+      ]
+    }
+  },
+  "technical_run_failure": null
+}

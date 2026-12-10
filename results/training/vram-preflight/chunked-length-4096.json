@@ -1,0 +1,31 @@
+{
+  "activation_offload": false,
+  "config_sha256": "1d1bdd1febbaf3b7538ef40f1f2c3466e73c737ce1331c095ead9f396d46a7ce",
+  "cuda_total_bytes": 3953393664,
+  "dtype": "torch.bfloat16",
+  "forward_loss": 0.11780103296041489,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gradient_tensors": 372,
+  "length": 4096,
+  "lora_dropout": 0.05,
+  "loss_backend": "chunked",
+  "memory_after_backward_bytes": 1415928832,
+  "memory_after_forward_loss_bytes": 1783364608,
+  "memory_after_model_peft_bytes": 1360630272,
+  "memory_after_optimizer_step_bytes": 1427143680,
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "optimizer_step_completed": true,
+  "peak_allocated_bytes": 3344939008,
+  "peak_reserved_bytes": 3458203648,
+  "probe_source": {
+    "completion_tokens": 256,
+    "type": "synthetic_memory_probe"
+  },
+  "quantization": "NF4 double quantization",
+  "status": "passed",
+  "step_seconds": 10.846387727997353,
+  "target_modules": 186,
+  "tokens_per_second": 377.6372468621195,
+  "total_seconds": 12.813000252001075,
+  "trainable_parameters": 5411328
+}

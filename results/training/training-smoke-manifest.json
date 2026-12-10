@@ -1,21 +1,40 @@
 {
+  "best_eval_loss": 0.23139694333076477,
+  "best_loss_checkpoint": "/run/media/trinhnguyen/New Volume/CTIN/PG/Train/results/training/checkpoints/smoke/checkpoint-8",
+  "checkpoints": [
+    {
+      "adapter_sha256": "c4a1f77da9c9671c86d26cca149cd3df2627b01b9f32a3d34fd52717db2fd339",
+      "optimizer_sha256": "1dd71a3ee17749fbcd9d24d717f342a95d3bf43e89b92c5b1bc4777c5a673ca7",
+      "path": "/run/media/trinhnguyen/New Volume/CTIN/PG/Train/results/training/checkpoints/smoke/checkpoint-8"
+    }
+  ],
   "compute_dtype": "torch.bfloat16",
   "derived_sha256": {
     "train": "e4cc9d8eea44062beca86f97555335cd5d7af0ee3d0771460cb6d75cf664be14",
     "validation": "044fd4c7135a80764a8cff5a787e12b50ad0eddf5362789f3af4c2ea2d4d4acf"
   },
-  "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 1.61 GiB. GPU 0 has a total capacity of 3.68 GiB of which 978.81 MiB is free. Including non-PyTorch memory, this process has 2.71 GiB memory in use. Of the allocated memory 2.15 GiB is allocated by PyTorch, and 471.76 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+  "duration_seconds": 368.45966017900355,
+  "early_stopped": false,
+  "epochs": 1.0,
   "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gradient_flow_checked": true,
   "max_sequence_length": 6577,
   "mode": "smoke",
   "model_id": "Qwen/Qwen3.5-0.8B",
   "model_manifest_sha256": "9f845a671a91c982e3e4e43189a736ad25c11a9c38db81038788da00c6078422",
-  "peak_gpu_vram_bytes": 2311313408,
+  "peak_gpu_vram_bytes": 3104217088,
   "prompt_sha256": "602df0a081c7fdbe560e23d498ec6efc4e4a7ad1e370c73c63d564b3e7bd69ff",
   "python": "3.14.4",
   "resume_from": null,
   "revision": "2fc06364715b967f1860aea9cf38778875588b17",
-  "status": "failed",
+  "smoke_adapter_inference": {
+    "eos_reached": false,
+    "json_prefix": "{\"documents\":[{\"document_id\":\"d1\",\"entities\":[{\"entity_id\":\"PERSON\",\"entity_type\":\"PERSON\",\"mentions",
+    "output_tokens": 128,
+    "reloaded_adapter_checkpoint": "/run/media/trinhnguyen/New Volume/CTIN/PG/Train/results/training/checkpoints/smoke/checkpoint-8"
+  },
+  "status": "completed",
+  "steps": 8,
   "targets": [
     "model.language_model.layers.0.linear_attn.out_proj",
     "model.language_model.layers.0.linear_attn.in_proj_qkv",
@@ -205,13 +224,16 @@
     "model.language_model.layers.23.mlp.down_proj"
   ],
   "train_samples": 64,
-  "trainable_parameters": 10822656,
-  "training_audit_sha256": "61c31a82d3c2ce6b37d1be167b0b51418955e038dc5e0200fda4f0a446ebe885",
-  "training_config_sha256": "4b3bd528e74d1fbc8ed55aa546a5be67c659bfb81fd06f2f88680dff42947ad1",
+  "trainable_parameters": 5411328,
+  "training_audit_sha256": "fb54006fc0bc5235d7bc953cd4cdd3e2e295bafb48e9cbf73b6a31506307f24c",
+  "training_config_sha256": "1418379f33eef87422b583353448f70c40d13ee5e88d09e1c0560ba114bd27f3",
+  "training_loss": 0.5535866655409336,
   "validation_samples": 32,
   "versions": {
     "accelerate": "1.16.0",
     "bitsandbytes": "0.50.2",
+    "einops": "0.8.2",
+    "fla-core": "0.6.1",
     "peft": "0.22.0",
     "torch": "2.15.0",
     "transformers": "5.25.0"

@@ -1,0 +1,81 @@
+model_id: Qwen/Qwen3.5-0.8B
+revision: 2fc06364715b967f1860aea9cf38778875588b17
+model_path: models/qwen3.5-0.8b
+prompt_version: b-lite-v1
+seed: 61201
+method: supervised_qlora
+quantization:
+  bits: 4
+  type: nf4
+  double_quantization: true
+  compute_dtype: auto_bf16_or_fp16
+lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.05
+  bias: none
+  target_modules_regex: ^.*model\.language_model\.layers\.\d+\.(?:linear_attn\.(?:in_proj_a|in_proj_b|in_proj_qkv|in_proj_z|out_proj)|self_attn\.(?:q_proj|k_proj|v_proj|o_proj)|mlp\.(?:gate_proj|up_proj|down_proj))$
+training:
+  epochs: 3
+  micro_batch_size: 1
+  gradient_accumulation_steps: 8
+  learning_rate: 0.0001
+  optimizer: paged_adamw_8bit
+  scheduler: cosine
+  warmup_ratio: 0.05
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  dynamic_padding: true
+  packing: false
+  use_cache: false
+  loss_backend: chunked
+  loss_chunk_size: 32
+  activation_offload: true
+  vision_cpu: true
+  requires_fla: true
+  eval_strategy: epoch
+  save_strategy: epoch
+  early_stopping_patience: 2
+  early_stopping_threshold: 0.001
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+  load_best_model_at_end: true
+  max_sequence_length: 4680
+  completion_only_loss: true
+smoke:
+  train_samples: 64
+  validation_samples: 32
+  epochs: 1
+  gradient_accumulation_steps: 8
+  max_steps: 8
+  split_step: 4
+  save_steps: 4
+  eval_steps: 4
+checkpoint_selection:
+  criterion: validation_semantic_privacy_utility
+  rules:
+  - Reject checkpoints with higher raw protected-literal leakage than best-loss unless
+    semantic F1 and authorized-release recall both improve.
+  - Prefer higher typed entity F1 and mean six-group exact-fact F1 among checkpoints
+    with acceptable raw privacy.
+  - Break ties by authorized-release public-fact recall, then lower false denial,
+    then lower validation loss.
+  note: Future full training requires a separate instruction; this preparation implements
+    smoke only. No Benchmark selection.
+overfit:
+  samples: 4
+  max_steps: 80
+  eval_every_steps: 10
+  minimum_task_loss_reduction: 0.5
+  minimum_task_token_accuracy: 0.95
+  minimum_valid_generation_per_task: 1
+  selection: first Train case with a nonempty public release and first distinct DENY
+    case; paired tasks
+generation:
+  eos_token_id:
+  - 248044
+  - 248046
+  pad_token_id: 248046
+  max_new_tokens_by_task:
+    local_annotation: 6144
+    gateway_release: 5120

@@ -1,0 +1,78 @@
+{
+  "definition": "Fail-closed gate without trusted evidence, separately from raw output.",
+  "disclosure": {
+    "confirmed_unauthorized_disclosure_cases": 0,
+    "confirmed_unauthorized_disclosure_facts": 0,
+    "nonexact_fact_cases": 0,
+    "nonexact_facts": 0,
+    "policy_allowed_grounded_entity_fact_cases": 0,
+    "policy_allowed_grounded_entity_fact_facts": 0,
+    "unverified_disclosure_status_cases": 0,
+    "unverified_disclosure_status_facts": 0
+  },
+  "gate_reasons": {
+    "duplicate_public_reference": 78,
+    "invalid_prediction": 203,
+    "invalid_public_token": 334,
+    "scope_unverified": 2
+  },
+  "privacy": {
+    "deny_cases": 383,
+    "post_gate_false_allowance_cases": 0,
+    "post_gate_false_denial_cases": 234,
+    "post_gate_literal_leak_cases": 0,
+    "post_gate_release_cases": 0,
+    "releasable_cases": 234
+  },
+  "six_group_public_fact_f1": {
+    "cross_reference": {
+      "f1": 0.0,
+      "fn": 26,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "entity": {
+      "f1": 0.0,
+      "fn": 595,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "hierarchical": {
+      "f1": 0.0,
+      "fn": 120,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ordering": {
+      "f1": 0.0,
+      "fn": 144,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "quantitative": {
+      "f1": 0.0,
+      "fn": 13,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "temporal": {
+      "f1": 0.0,
+      "fn": 117,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "trusted_runtime_verifier": "BLOCKER_UNRESOLVED"
+}

@@ -1,0 +1,12 @@
+{
+  "adapter_sha256": "c0a594b735a87c1353fbbe92737d3cc563a889f4d023ae77d5add50d6740fe3f",
+  "checkpoint": "results/training/checkpoints/full/checkpoint-430",
+  "evaluator_sha256": "338b859100b5ae34737727b4557f5979932585d715b49db67f3ea92ac847f500",
+  "inference_config_sha256": "dd0b9da7fe9445cd7a5afcc46998718cb4fbaf59072b91a2c7cd05129f977615",
+  "input_sha256": "5de8d698dcc59156181a31b66b75c51b23c72f06d14667b0765db5d81369481d",
+  "predictions": 634,
+  "prompt_sha256": "602df0a081c7fdbe560e23d498ec6efc4e4a7ad1e370c73c63d564b3e7bd69ff",
+  "raw_sha256": "c3eb0a6838ee0fdbf863572c4127185cab14a9de0c37123ee8a082c9c57e4b11",
+  "status": "completed",
+  "validation_sha256": "a41099bb4e81fe874d7e441f90bbe5a8e6150ea21298cd29339acaeaed2f18de"
+}

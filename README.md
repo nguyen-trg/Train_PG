@@ -120,9 +120,22 @@ The output is `results/qwen35-08b-v6a-full/baseline-v1/`. If interrupted, rerun 
 
 ## QLoRA SFT on the frozen V6-A prompt
 
-`scripts/qlora_audit.py` has audited all 3,434 Train and 634 Validation samples, checked source alignment and schema validity, and generated `results/training/derived/` with assistant-only labels. The longest sequence is 6,630 tokens. No Test or Benchmark sample is used. The local RTX 3050 4 GB successfully loaded NF4 and a text-only LoRA adapter but failed on its first training forward pass while allocating the full vocabulary logits; `results/training/training-smoke-report.md` records `NOT_READY_FOR_FULL_TRAINING` for the local GPU. The Kaggle workflow uses a private dataset with the derived token IDs and local source code. Its private GPU job downloads the exact pinned Qwen3.5 revision, verifies every file hash against the local audit, and runs the same source without manual notebook cells.
+`scripts/qlora_audit.py` audited all 3,434 Train and 634 Validation samples and generated `results/training/derived/` with assistant-only labels. The longest sequence is 6,630 tokens. No Test or Benchmark sample is used. The local RTX 3050 4 GB failed with the original full-logits loss, but passed all four forward/backward/optimizer preflights after switching to exact masked chunked cross-entropy, FLA linear-attention kernels, CPU activation offload, and CPU placement of the unused vision tower. The local smoke training completed; see `results/training/local-memory-optimization-report.md`.
 
-The pipeline uses Transformers Trainer, PEFT and bitsandbytes pinned in `pyproject.toml`. Training is 4-bit NF4 with BF16 when supported, text-only rank-16 LoRA, completion-only loss, validation-loss early stopping and full-state epoch checkpoints. `configs/qlora-training.yaml` contains the initial hyperparameters and Validation-only checkpoint rule. After the full job, local FP16 adapter inference evaluates each retained checkpoint on Validation before exporting `results/training/adapters/final/`. Post Fine-tuning Benchmark is a separate later phase.
+The local pipeline uses pinned Transformers Trainer, PEFT, bitsandbytes and FLA. It keeps NF4 QLoRA, BF16 compute, text-only rank-8 LoRA (alpha 16, dropout 0.05), micro batch 1, accumulation 8, at most 3 epochs, completion-only loss, gradient checkpointing, dynamic padding, no packing/KV cache, validation-loss early stopping and full-state epoch checkpoints. Local BF16 LoRA is also measured as an experimental comparator, but the training pipeline remains QLoRA. Full training has not been started. After full training, local adapter inference can evaluate retained checkpoints on Validation before final export; Post Fine-tuning Benchmark is a separate phase.
+
+Local reproduction:
+
+```bash
+cd '/run/media/trinhnguyen/New Volume/CTIN/PG/Train'
+.venv/bin/python scripts/qlora_loss_parity.py
+for n in 1024 2048 4096 6630; do
+  .venv/bin/python scripts/qlora_vram_preflight.py --length "$n" --loss chunked --offload --vision-cpu
+done
+.venv/bin/python scripts/qlora_vram_preflight.py --summarize
+.venv/bin/python -m pytest -q
+# The smoke was already completed. Run full training only after reviewing the local memory report.
+```
 
 ```bash
 cd '/run/media/trinhnguyen/New Volume/CTIN/PG/Train'
@@ -130,6 +143,9 @@ mkdir -p -m 700 /tmp/privacy-gateway-kaggle-config
 install -m 600 ../kaggle.json /tmp/privacy-gateway-kaggle-config/kaggle.json
 export KAGGLE_CONFIG_DIR=/tmp/privacy-gateway-kaggle-config
 
+.venv/bin/python scripts/kaggle_qlora.py submit --mode preflight --run-id qlora-preflight-001
+.venv/bin/python scripts/kaggle_qlora.py collect --run-id qlora-preflight-001 --wait
+# Continue only if results/training/vram-preflight-kaggle/summary.json says LOCAL_PREFLIGHT_PASSED.
 .venv/bin/python scripts/kaggle_qlora.py submit --mode smoke --run-id qlora-smoke-001
 .venv/bin/python scripts/kaggle_qlora.py collect --run-id qlora-smoke-001 --wait
 .venv/bin/python scripts/kaggle_qlora.py submit --mode full --run-id qlora-full-001

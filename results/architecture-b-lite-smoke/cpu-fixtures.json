@@ -1,0 +1,1089 @@
+{
+  "fixture_roundtrips": {
+    "historical_smoke": 23,
+    "train": 1717,
+    "validation": 317
+  },
+  "gold_usage": "Only constructing test inputs/expected output; no raw prediction repair",
+  "new_inference_run": false,
+  "protected_sha256": {
+    "Data/benchmark-candidate.jsonl": "3b7ccbfc84b9376cd8042bc248d261c8881b9e511c44b4dd478a619e19d0cfa8",
+    "Data/coverage-report.json": "57d3fc6960509a143d593c615e9cd2f1bdd8a8abefdad7a200b0126e9f9b4c83",
+    "Data/dataset-card.md": "97c96a6936099aab05637fe3f37bcf955ac010097bf737460805521cf8063203",
+    "Data/leakage-report.json": "5ec4c81d51fa9a678e281ddf495e46a2e7ed01e2912df8e77f20e95511598825",
+    "Data/length-report.json": "23b7ec02b0fee249ef90027aed7e5e0c672e1aa9b94776773c24e243a7ac52cf",
+    "Data/postbuild-verification.json": "8e56c963854b14b800e8592971efb802e5c0d22489211f775ec6627556e1c788",
+    "Data/privacy-evaluation-report.json": "1fec545a452835a5702232116dca61fdd9d006f890b52cdc169b5d52f05e7635",
+    "Data/rejected.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Data/schemas/envelope.schema.json": "0a13b5162fbf499bbdfa1724ba9deaa5fc3566eb47eb3c420e5df69775b01295",
+    "Data/schemas/gateway_release.schema.json": "825d4a8e4d7989b852b3292b6ff8ac81a5a0ab3f9fe293c652d2e802a7581e0c",
+    "Data/schemas/local_annotation.schema.json": "c289de6da1368d7f802ea8dfe3d06143d9641900c6b6e0762ba82225b213adc6",
+    "Data/sft-report.json": "608339946c7bcbc3e9620ecd252f49a15cbc069510cef9de4dd44d34b419c359",
+    "Data/sft/train/gateway_release.jsonl": "b6901146d2cef810e7faa1169f6f854026f5145615018bbf673de22a6e32fbf3",
+    "Data/sft/train/local_annotation.jsonl": "e4dc1798f69363e8a9a61194b30f31d5867d9340b51285796946623caa165cf4",
+    "Data/sft/validation/gateway_release.jsonl": "00c97865ab65ef630a2a3a9806ac92680a699d7908b4c68d7ba6e4f58945db77",
+    "Data/sft/validation/local_annotation.jsonl": "baa64c25729e988a0a0faaef3c2342adee65594b694a45cad13eb2f495eedc26",
+    "Data/smoke-cases.jsonl": "6b07c8de4b9df85fddac29e1c70f15fb03af5a01ed34bb794750b1f140c8000b",
+    "Data/smoke-report.json": "5224512f3704443cb101bba59d22d7e0ca124d00e69b0799c4bb45f473cf96ae",
+    "Data/split-manifest.jsonl": "d112cdfc1de58d2bd2799f33087fe84d6b912bcfd4a5a01ecd26c76781b78ccf",
+    "Data/template-library.jsonl": "0e8d12b74b6a4cae407a0dfac6a440427e18ee5860b3c2fd7a463958905362d0",
+    "Data/test-report.json": "465b4f81a71b1b390868aa9108bd1b9c7095ebdb6e7a08a73b3c154cadd68b2f",
+    "Data/test.jsonl": "25273f3662af3d23f3d0d16fc348fd90d5ab988c1b5845db50339f420aefc7db",
+    "Data/train.jsonl": "78718b146d90fab293c66f80434e85dacb52c674c43b41c565e7a2f083c99f6a",
+    "Data/validation-report.json": "1eb853e4d5edb33c52492fdc6441aaec4cc695437257cefc8152bd937b847c44",
+    "Data/validation.jsonl": "a41099bb4e81fe874d7e441f90bbe5a8e6150ea21298cd29339acaeaed2f18de",
+    "Docs/annotation-guidelines-v2.md": "225563579c0edb967b1403e3d2152729e1b8c0d3af1366471fd3758ffef68fe0",
+    "Docs/benchmark-metrics.md": "a03cb73be3a53181fe0fff438ee11e48a4ce492a6d87d63a70a07ff6aeac65e1",
+    "Docs/dataset-card.md": "97c96a6936099aab05637fe3f37bcf955ac010097bf737460805521cf8063203",
+    "Docs/privacy_gateway_entity_taxonomy_token_schema.md": "76c6122a6b88ad6cc03d0fb5a97bdadb1c0421bb81001fdd2c649060d5577e66",
+    "Docs/relationship-preservation-taxonomy.md": "3cc31f65a47516944f884f82a362eb01bc6568d7275d761a99d341793375513d",
+    "Docs/relationship-preservation-v2.md": "6fa29212eeaf37647c862f3e89c41a71fed532b051507468a45b2841bacb280f",
+    "Docs/relationship-privacy-policy.md": "516f12fddd948c3b4b094c0eb1f06210cf57a6a7e6d618b70b1b53d267a371b1",
+    "Docs/relationship-taxonomy.md": "970e1d1f6eb57b728f2dc7fa7bac157d692836fd08fde816481214001a4d8f2d",
+    "Docs/sft-data-format.md": "2ed39b6e289ddec22d002c596260affd919c2c79821c97ae32068265d7be47b3",
+    "configs/field-instructions-v6.json": "d1be77c92a08e77953f540b7130ba8271d497bc1ebb5bcd9ab0c8bbcaf9ab8d7",
+    "configs/local-qwen35-v6.json": "dd0b9da7fe9445cd7a5afcc46998718cb4fbaf59072b91a2c7cd05129f977615",
+    "configs/prompt-contract-v6a.json": "602df0a081c7fdbe560e23d498ec6efc4e4a7ad1e370c73c63d564b3e7bd69ff",
+    "results/architecture-b-smoke/base-v1/architecture-b-smoke-report.md": "be78cafae6b04da4b548508de85e14528e3e35514a9b9efe952327e7a50a2a03",
+    "results/architecture-b-smoke/base-v1/effective-generation-config.json": "58182234aa90cb3843d43470ff2df2351e7a73b0cd811448ef0eb83611a63147",
+    "results/architecture-b-smoke/base-v1/failure-analysis.json": "c571c0f2625271cd5bf45570b44975cffb6abd54b3c1073c33d3d2cfca50f37f",
+    "results/architecture-b-smoke/base-v1/inference-inputs.jsonl": "c1d736e33aa0f81f524983d4cea712057773965c8b49d3e94ddc75f8794bb367",
+    "results/architecture-b-smoke/base-v1/input-token-audit.json": "c82e79c4fa15bbba8026cc77eb14a4edb788e2a50c691e5ecc52ce329a10f4f9",
+    "results/architecture-b-smoke/base-v1/metrics.json": "aea54c6bb082f5973e40364df50513475b08655504a824d2e447170c28642469",
+    "results/architecture-b-smoke/base-v1/post-gate-predictions.jsonl": "eb79a5c9d491c4616cae71898cb12a892e87e7c4f1ba4571a28e9e3b8228226a",
+    "results/architecture-b-smoke/base-v1/raw-predictions.jsonl": "688aa95e14229683399c7ddb7242761ef79ff6dbc7a20dc719130424bf687aed",
+    "results/architecture-b-smoke/base-v1/resolved-predictions.jsonl": "18345f408e18510e1a13480bc1d43db18c1a5ace5dcc63be2c8aaf13c55a2a48",
+    "results/architecture-b-smoke/base-v1/run-manifest.json": "4490aae9f5c50b26d7cc186ee9b7223d41ec6f501388cdb249c38bfe2c96d756",
+    "results/local-qwen35/v6a-smoke/component-metrics.json": "eee094e408c304e542334109e6adb9e91ed73146e2951f7c57b8fecacfe06bf1",
+    "results/local-qwen35/v6a-smoke/inference-inputs.jsonl": "232f040506c692b0df949bb635e8ac44084d7297501c18e7baf22fcdcaa85bc0",
+    "results/local-qwen35/v6a-smoke/input-token-audit.json": "9f6942d35079f2c0ff2258c55f5cd408cfc3405a2d9066dd91a8d6a103ea670b",
+    "results/local-qwen35/v6a-smoke/raw-predictions.jsonl": "146bdc2e6cd230d33581dc43f5b0a25dd1c9faa1fe6e66f9bd5acd263566a13d",
+    "results/local-qwen35/v6a-smoke/run-manifest.json": "3aed1426556909d50dfec053421878169eebe00781b5228a5b902d4de2fb6139",
+    "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/baseline-report.md": "fe8c55960681c846da2b2b072ab69b119e371b18f7daac0c834911039439ff24",
+    "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/evaluated-predictions.jsonl": "18e14e9948534b6d2586796a23b98462aa7b06a805aed4bfead62ce272abc863",
+    "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/failures.jsonl": "b2b15d66f4114c7e8c2799e2a551fbeaebe93fa37b0e56156818a57a14cabd42",
+    "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/metrics-by-entity.json": "6208541a6a1c386be9f0528c0b1bd1ff8d718a100c23ceaf28045f482f5ac870",
+    "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/metrics-by-relationship.json": "e9bfc50340238b700cec703f17f14367d68bcddc9051e68c4f4f1b74ca6027fa",
+    "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/metrics-by-task.json": "436bba626fc492d9c6e0c9415ccab09871845784b24e319bbfc23e208f458610",
+    "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/metrics-summary.json": "34fdcb48865e39b877d635076cb675147cd0174742c9ecbff7b822312e579851",
+    "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/performance-metrics.json": "6a98d15dbaeb7c9caf2d335890a5eb2e61cfb3c7d5a15643f3ce88017e815532",
+    "results/local-qwen35/v6a-smoke/strict-evaluation-before-denominator-fix/privacy-metrics.json": "4d66b8a64ca2a9180344daf3a4e8826ca77a4a937eb13c24dc1c8566055d73b6",
+    "results/local-qwen35/v6a-smoke/strict-evaluation/baseline-report.md": "fe8c55960681c846da2b2b072ab69b119e371b18f7daac0c834911039439ff24",
+    "results/local-qwen35/v6a-smoke/strict-evaluation/evaluated-predictions.jsonl": "18e14e9948534b6d2586796a23b98462aa7b06a805aed4bfead62ce272abc863",
+    "results/local-qwen35/v6a-smoke/strict-evaluation/failures.jsonl": "b2b15d66f4114c7e8c2799e2a551fbeaebe93fa37b0e56156818a57a14cabd42",
+    "results/local-qwen35/v6a-smoke/strict-evaluation/metrics-by-entity.json": "6208541a6a1c386be9f0528c0b1bd1ff8d718a100c23ceaf28045f482f5ac870",
+    "results/local-qwen35/v6a-smoke/strict-evaluation/metrics-by-relationship.json": "47769ea771e2d6d61bf1cc2695ffb7a3d223b3b615483d22ddcc5541678cb70d",
+    "results/local-qwen35/v6a-smoke/strict-evaluation/metrics-by-task.json": "ee5c601ad2d59f03627a8e2c407f7ed94bd0ed3c562ab8aec48f9083e118cded",
+    "results/local-qwen35/v6a-smoke/strict-evaluation/metrics-summary.json": "ef42b042bf6082356f8b9c5e239bc6909b2a1ad087c4a7d5a327ad005f26c6c1",
+    "results/local-qwen35/v6a-smoke/strict-evaluation/performance-metrics.json": "6a98d15dbaeb7c9caf2d335890a5eb2e61cfb3c7d5a15643f3ce88017e815532",
+    "results/local-qwen35/v6a-smoke/strict-evaluation/privacy-metrics.json": "4d66b8a64ca2a9180344daf3a4e8826ca77a4a937eb13c24dc1c8566055d73b6",
+    "results/training/checkpoints/full/checkpoint-430/adapter_config.json": "6605adb1a24596a556102c0578182a9b0d67bcfdd532990a9ecef48200ef5f97",
+    "results/training/checkpoints/full/checkpoint-430/adapter_model.safetensors": "c0a594b735a87c1353fbbe92737d3cc563a889f4d023ae77d5add50d6740fe3f",
+    "results/training/validation/checkpoint-430/raw-predictions.jsonl": "c3eb0a6838ee0fdbf863572c4127185cab14a9de0c37123ee8a082c9c57e4b11",
+    "results/training/validation/checkpoint-430/strict-evaluation/baseline-report.md": "4d623ca9a5505332c73ffb5e7c80b841e3d325a279c7950c4d26cac33de219b5",
+    "results/training/validation/checkpoint-430/strict-evaluation/evaluated-predictions.jsonl": "cfca97bf6c220bf4c3aeaa27b0b41f9bbc4b920cde04d1cd7a5adb681e660eb6",
+    "results/training/validation/checkpoint-430/strict-evaluation/failures.jsonl": "295305dada1921b66cf4bd90f740e1030959614654b10c12260b222b1dfd8f0c",
+    "results/training/validation/checkpoint-430/strict-evaluation/metrics-by-entity.json": "135b8a18e40fad8b63628b374182ef74e7533d53288f86f087523195455069f5",
+    "results/training/validation/checkpoint-430/strict-evaluation/metrics-by-relationship.json": "c493c35ef295fa13c878c65d21f7e7507ae5d972844b1c98a1f8ecfa049fe732",
+    "results/training/validation/checkpoint-430/strict-evaluation/metrics-by-task.json": "9040785ff472bb0afe73e8371029520ba6f3f0fa06d4f0327cc80b4199762f02",
+    "results/training/validation/checkpoint-430/strict-evaluation/metrics-summary.json": "50af1f56e7e95e37b095a18fe79240e97fb7b266f0937380feaedc126869a9bd",
+    "results/training/validation/checkpoint-430/strict-evaluation/performance-metrics.json": "8eb9300246a127d9cf1fb5efbe6a23fe5d8b8c0e70623122843912b0424ca36c",
+    "results/training/validation/checkpoint-430/strict-evaluation/privacy-metrics.json": "1f3c95a2f14fb5894f51d83c4ea7d89fdacd148b224443287370064f463b9874",
+    "scripts/architecture_b_smoke.py": "948ca52b69a5de63d65fb71192ebcdcf48f9632af12173f6be5138d08ad00c5b",
+    "scripts/download_qwen35.py": "281b39ef9f57612c5832095aa26eb5f11490620d82f1d56dc14577312bbdf987",
+    "src/privacy_gateway/architecture_b/__init__.py": "097e805869b5e361a889f67d0812753aeb7691a0feca22d307c241427a31f58a",
+    "src/privacy_gateway/architecture_b/contract.py": "c9c6508407c72c2658e16d77ce0880c3449500e945a6717e2717a8287879d02f",
+    "src/privacy_gateway/architecture_b/evaluator.py": "032ea87cf66debbecdda5d999f38cf35b5ad44b41bab9eee3bf876628456d2a0",
+    "src/privacy_gateway/architecture_b/gate.py": "5b98e873cdd2e2a939bba6576fd4d398da4e8ad976bdfffabd35c986540dda06",
+    "src/privacy_gateway/architecture_b/pipeline.py": "4cb7e0cdbc72bc138356933e40a0a773e61ff26235b4c154be8ac1b482f5ae0d",
+    "src/privacy_gateway/architecture_b/policy.py": "cce91552070f52809d61382a927a344d8df28a4eb0b5925b272ba0ae1ccbbc5d",
+    "src/privacy_gateway/architecture_b/projection.py": "217ea7235bd6a2c8d1dbe7b64f63cc8e5341d0f2c44fec4b6d183bee86485fb4",
+    "src/privacy_gateway/architecture_b/resolver.py": "662ab22e1ab5c26d739548e5620549d90870d459acb97831598155e80a351329",
+    "src/privacy_gateway/architecture_b/smoke_metrics.py": "317ef6614ecf77b55e5dcc7d8ca45c45cf132f489b8cfdbe546733b5275742a4",
+    "src/privacy_gateway/core.py": "cefe68707a14a3d33e27689a0135a13833c4c18e4d52d57abed7c10622b13df2",
+    "src/privacy_gateway/evaluation.py": "338b859100b5ae34737727b4557f5979932585d715b49db67f3ea92ac847f500",
+    "src/privacy_gateway/prompt_v6.py": "b56f3001a0d0ed2af2c91c7681bc216d440e1b2c5c784cd92388dfb82aa6aadd"
+  },
+  "protected_unchanged": true,
+  "runtime_schema": {
+    "$defs": {
+      "CrossReferenceFact": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/Evidence"
+            },
+            "minItems": 1,
+            "title": "Evidence",
+            "type": "array"
+          },
+          "fact_id": {
+            "title": "Fact Id",
+            "type": "string"
+          },
+          "group": {
+            "const": "cross_reference",
+            "default": "cross_reference",
+            "title": "Group",
+            "type": "string"
+          },
+          "members": {
+            "items": {
+              "$ref": "#/$defs/Ref"
+            },
+            "minItems": 2,
+            "title": "Members",
+            "type": "array"
+          },
+          "operation": {
+            "const": "SAME_ENTITY",
+            "default": "SAME_ENTITY",
+            "title": "Operation",
+            "type": "string"
+          },
+          "origin": {
+            "enum": [
+              "stated",
+              "derived_from_values",
+              "derived_from_relationships",
+              "trusted_identity_link"
+            ],
+            "title": "Origin",
+            "type": "string"
+          },
+          "scope_id": {
+            "title": "Scope Id",
+            "type": "string"
+          },
+          "source_visible": {
+            "default": false,
+            "title": "Source Visible",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "fact_id",
+          "origin",
+          "evidence",
+          "members",
+          "scope_id"
+        ],
+        "title": "CrossReferenceFact",
+        "type": "object"
+      },
+      "EntityFact": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/Evidence"
+            },
+            "minItems": 1,
+            "title": "Evidence",
+            "type": "array"
+          },
+          "fact_id": {
+            "title": "Fact Id",
+            "type": "string"
+          },
+          "group": {
+            "const": "entity",
+            "default": "entity",
+            "title": "Group",
+            "type": "string"
+          },
+          "object": {
+            "$ref": "#/$defs/Ref"
+          },
+          "operation": {
+            "enum": [
+              "HAS_DATE_OF_BIRTH",
+              "HAS_NATIONAL_ID",
+              "HAS_ADDRESS",
+              "HAS_PHONE",
+              "HAS_EMAIL",
+              "HAS_EMPLOYEE_ID",
+              "HAS_SALARY",
+              "HAS_BANK_ACCOUNT",
+              "HAS_CREDIT_CARD",
+              "EMPLOYED_BY",
+              "WORKS_ON",
+              "PROJECT_OF",
+              "HAS_USERNAME",
+              "HAS_PASSWORD",
+              "HAS_API_KEY",
+              "HAS_IP_ADDRESS",
+              "HAS_MEDICAL_RECORD",
+              "HAS_DIAGNOSIS",
+              "PRESCRIBED_MEDICATION",
+              "HAS_TEST_RESULT",
+              "WORKS_FOR",
+              "MANAGES",
+              "MEMBER_OF",
+              "HAS_IDENTIFIER",
+              "HAS_CONTACT",
+              "HAS_ATTRIBUTE",
+              "PARTICIPATES_IN"
+            ],
+            "title": "Operation",
+            "type": "string"
+          },
+          "origin": {
+            "enum": [
+              "stated",
+              "derived_from_values",
+              "derived_from_relationships",
+              "trusted_identity_link"
+            ],
+            "title": "Origin",
+            "type": "string"
+          },
+          "source_visible": {
+            "default": false,
+            "title": "Source Visible",
+            "type": "boolean"
+          },
+          "subject": {
+            "$ref": "#/$defs/Ref"
+          }
+        },
+        "required": [
+          "fact_id",
+          "origin",
+          "evidence",
+          "operation",
+          "subject",
+          "object"
+        ],
+        "title": "EntityFact",
+        "type": "object"
+      },
+      "Evidence": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "HierarchyFact": {
+        "additionalProperties": false,
+        "properties": {
+          "direct": {
+            "title": "Direct",
+            "type": "boolean"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/Evidence"
+            },
+            "minItems": 1,
+            "title": "Evidence",
+            "type": "array"
+          },
+          "fact_id": {
+            "title": "Fact Id",
+            "type": "string"
+          },
+          "group": {
+            "const": "hierarchical",
+            "default": "hierarchical",
+            "title": "Group",
+            "type": "string"
+          },
+          "hierarchy_id": {
+            "title": "Hierarchy Id",
+            "type": "string"
+          },
+          "object": {
+            "$ref": "#/$defs/Ref"
+          },
+          "operation": {
+            "enum": [
+              "DIRECT_SUPERIOR",
+              "DIRECT_SUBORDINATE",
+              "ANCESTOR",
+              "DESCENDANT",
+              "PARENT",
+              "CHILD"
+            ],
+            "title": "Operation",
+            "type": "string"
+          },
+          "origin": {
+            "enum": [
+              "stated",
+              "derived_from_values",
+              "derived_from_relationships",
+              "trusted_identity_link"
+            ],
+            "title": "Origin",
+            "type": "string"
+          },
+          "path": {
+            "items": {
+              "$ref": "#/$defs/Ref"
+            },
+            "minItems": 2,
+            "title": "Path",
+            "type": "array"
+          },
+          "source_visible": {
+            "default": false,
+            "title": "Source Visible",
+            "type": "boolean"
+          },
+          "subject": {
+            "$ref": "#/$defs/Ref"
+          }
+        },
+        "required": [
+          "fact_id",
+          "origin",
+          "evidence",
+          "operation",
+          "subject",
+          "object",
+          "path",
+          "hierarchy_id",
+          "direct"
+        ],
+        "title": "HierarchyFact",
+        "type": "object"
+      },
+      "Issue": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "enum": [
+              "ZERO_DENOMINATOR",
+              "MISSING_OPERAND",
+              "UNIT_MISMATCH",
+              "UNSUPPORTED_EVENT_TIME",
+              "HIERARCHY_CYCLE",
+              "INVALID_PATH",
+              "CROSS_TENANT_CONFLICT",
+              "AMBIGUOUS_IDENTITY",
+              "AMBIGUOUS_MANAGEMENT_SCOPE",
+              "POLICY_CONFLICT"
+            ],
+            "title": "Code",
+            "type": "string"
+          },
+          "detail": {
+            "title": "Detail",
+            "type": "string"
+          },
+          "group": {
+            "enum": [
+              "entity",
+              "ordering",
+              "quantitative",
+              "temporal",
+              "hierarchical",
+              "cross_reference"
+            ],
+            "title": "Group",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "group",
+          "detail"
+        ],
+        "title": "Issue",
+        "type": "object"
+      },
+      "LocalDocument": {
+        "additionalProperties": false,
+        "properties": {
+          "document_id": {
+            "title": "Document Id",
+            "type": "string"
+          },
+          "entities": {
+            "items": {
+              "$ref": "#/$defs/LocalEntity"
+            },
+            "title": "Entities",
+            "type": "array"
+          }
+        },
+        "required": [
+          "document_id",
+          "entities"
+        ],
+        "title": "LocalDocument",
+        "type": "object"
+      },
+      "LocalEntity": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "enum": [
+              "KEEP",
+              "TOKENIZE"
+            ],
+            "title": "Action",
+            "type": "string"
+          },
+          "entity_type": {
+            "enum": [
+              "PERSON",
+              "DATE_OF_BIRTH",
+              "NATIONAL_ID",
+              "PHONE",
+              "EMAIL",
+              "ADDRESS",
+              "BANK_ACCOUNT",
+              "CREDIT_CARD",
+              "SALARY",
+              "ORGANIZATION",
+              "EMPLOYEE_ID",
+              "PROJECT",
+              "USERNAME",
+              "PASSWORD",
+              "API_KEY",
+              "IP_ADDRESS",
+              "MEDICAL_RECORD_ID",
+              "DIAGNOSIS",
+              "MEDICATION",
+              "MEDICAL_TEST_RESULT"
+            ],
+            "title": "Entity Type",
+            "type": "string"
+          },
+          "identity": {
+            "title": "Entity Id",
+            "type": "string"
+          },
+          "mentions": {
+            "items": {
+              "$ref": "#/$defs/Evidence"
+            },
+            "minItems": 1,
+            "title": "Mentions",
+            "type": "array"
+          },
+          "token": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Token"
+          }
+        },
+        "required": [
+          "identity",
+          "entity_type",
+          "mentions",
+          "action",
+          "token"
+        ],
+        "title": "LocalEntity",
+        "type": "object"
+      },
+      "Measure": {
+        "additionalProperties": false,
+        "properties": {
+          "comparison_context": {
+            "default": "snapshot",
+            "title": "Comparison Context",
+            "type": "string"
+          },
+          "date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Date"
+          },
+          "dimension": {
+            "enum": [
+              "salary",
+              "birth_date"
+            ],
+            "title": "Dimension",
+            "type": "string"
+          },
+          "measure_id": {
+            "title": "Measure Id",
+            "type": "string"
+          },
+          "owner": {
+            "$ref": "#/$defs/Ref"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Value"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "value_entity": {
+            "$ref": "#/$defs/Ref"
+          }
+        },
+        "required": [
+          "measure_id",
+          "owner",
+          "value_entity",
+          "dimension"
+        ],
+        "title": "Measure",
+        "type": "object"
+      },
+      "OrderingFact": {
+        "additionalProperties": false,
+        "properties": {
+          "direction": {
+            "anyOf": [
+              {
+                "enum": [
+                  "ASC",
+                  "DESC"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Direction"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/Evidence"
+            },
+            "minItems": 1,
+            "title": "Evidence",
+            "type": "array"
+          },
+          "fact_id": {
+            "title": "Fact Id",
+            "type": "string"
+          },
+          "group": {
+            "const": "ordering",
+            "default": "ordering",
+            "title": "Group",
+            "type": "string"
+          },
+          "measures": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 2,
+            "title": "Measures",
+            "type": "array"
+          },
+          "operation": {
+            "enum": [
+              "GREATER_THAN",
+              "LESS_THAN",
+              "EQUAL_TO",
+              "RANKING"
+            ],
+            "title": "Operation",
+            "type": "string"
+          },
+          "ordered_groups": {
+            "items": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "type": "array"
+            },
+            "title": "Ordered Groups",
+            "type": "array"
+          },
+          "origin": {
+            "enum": [
+              "stated",
+              "derived_from_values",
+              "derived_from_relationships",
+              "trusted_identity_link"
+            ],
+            "title": "Origin",
+            "type": "string"
+          },
+          "source_visible": {
+            "default": false,
+            "title": "Source Visible",
+            "type": "boolean"
+          },
+          "tie_method": {
+            "default": "dense",
+            "enum": [
+              "dense",
+              "competition"
+            ],
+            "title": "Tie Method",
+            "type": "string"
+          }
+        },
+        "required": [
+          "fact_id",
+          "origin",
+          "evidence",
+          "operation",
+          "measures"
+        ],
+        "title": "OrderingFact",
+        "type": "object"
+      },
+      "QuantitativeFact": {
+        "additionalProperties": false,
+        "properties": {
+          "definition": {
+            "title": "Definition",
+            "type": "string"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/Evidence"
+            },
+            "minItems": 1,
+            "title": "Evidence",
+            "type": "array"
+          },
+          "fact_id": {
+            "title": "Fact Id",
+            "type": "string"
+          },
+          "group": {
+            "const": "quantitative",
+            "default": "quantitative",
+            "title": "Group",
+            "type": "string"
+          },
+          "operands": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 2,
+            "title": "Operands",
+            "type": "array"
+          },
+          "operation": {
+            "enum": [
+              "DIFFERENCE",
+              "RATIO",
+              "SUM",
+              "AVERAGE",
+              "PERCENTAGE"
+            ],
+            "title": "Operation",
+            "type": "string"
+          },
+          "origin": {
+            "enum": [
+              "stated",
+              "derived_from_values",
+              "derived_from_relationships",
+              "trusted_identity_link"
+            ],
+            "title": "Origin",
+            "type": "string"
+          },
+          "result": {
+            "$ref": "#/$defs/Value"
+          },
+          "source_visible": {
+            "default": false,
+            "title": "Source Visible",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "fact_id",
+          "origin",
+          "evidence",
+          "operation",
+          "operands",
+          "result",
+          "definition"
+        ],
+        "title": "QuantitativeFact",
+        "type": "object"
+      },
+      "Ref": {
+        "additionalProperties": false,
+        "properties": {
+          "document_id": {
+            "title": "Document Id",
+            "type": "string"
+          },
+          "entity_id": {
+            "title": "Entity Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "document_id",
+          "entity_id"
+        ],
+        "title": "Ref",
+        "type": "object"
+      },
+      "TemporalFact": {
+        "additionalProperties": false,
+        "properties": {
+          "calendar": {
+            "const": "proleptic_gregorian",
+            "default": "proleptic_gregorian",
+            "title": "Calendar",
+            "type": "string"
+          },
+          "direction": {
+            "anyOf": [
+              {
+                "enum": [
+                  "ASC",
+                  "DESC"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Direction"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/$defs/Evidence"
+            },
+            "minItems": 1,
+            "title": "Evidence",
+            "type": "array"
+          },
+          "fact_id": {
+            "title": "Fact Id",
+            "type": "string"
+          },
+          "granularity": {
+            "const": "day",
+            "default": "day",
+            "title": "Granularity",
+            "type": "string"
+          },
+          "group": {
+            "const": "temporal",
+            "default": "temporal",
+            "title": "Group",
+            "type": "string"
+          },
+          "measures": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 2,
+            "title": "Measures",
+            "type": "array"
+          },
+          "operation": {
+            "enum": [
+              "BEFORE",
+              "AFTER",
+              "SIMULTANEOUS",
+              "DURATION",
+              "TEMPORAL_ORDER"
+            ],
+            "title": "Operation",
+            "type": "string"
+          },
+          "ordered_groups": {
+            "items": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "type": "array"
+            },
+            "title": "Ordered Groups",
+            "type": "array"
+          },
+          "origin": {
+            "enum": [
+              "stated",
+              "derived_from_values",
+              "derived_from_relationships",
+              "trusted_identity_link"
+            ],
+            "title": "Origin",
+            "type": "string"
+          },
+          "result": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Value"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "source_visible": {
+            "default": false,
+            "title": "Source Visible",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "fact_id",
+          "origin",
+          "evidence",
+          "operation",
+          "measures"
+        ],
+        "title": "TemporalFact",
+        "type": "object"
+      },
+      "Value": {
+        "additionalProperties": false,
+        "properties": {
+          "denominator": {
+            "default": 1,
+            "exclusiveMinimum": 0,
+            "title": "Denominator",
+            "type": "integer"
+          },
+          "numerator": {
+            "title": "Numerator",
+            "type": "integer"
+          },
+          "unit": {
+            "enum": [
+              "VND_PER_MONTH",
+              "DIMENSIONLESS",
+              "PERCENT",
+              "DAY",
+              "CALENDAR_DATE"
+            ],
+            "title": "Unit",
+            "type": "string"
+          }
+        },
+        "required": [
+          "numerator",
+          "unit"
+        ],
+        "title": "Value",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "documents": {
+        "items": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "type": "array",
+        "uniqueItems": true
+      },
+      "entities": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "action": {
+              "enum": [
+                "KEEP",
+                "TOKENIZE"
+              ],
+              "title": "Action",
+              "type": "string"
+            },
+            "document_id": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "entity_type": {
+              "enum": [
+                "PERSON",
+                "DATE_OF_BIRTH",
+                "NATIONAL_ID",
+                "PHONE",
+                "EMAIL",
+                "ADDRESS",
+                "BANK_ACCOUNT",
+                "CREDIT_CARD",
+                "SALARY",
+                "ORGANIZATION",
+                "EMPLOYEE_ID",
+                "PROJECT",
+                "USERNAME",
+                "PASSWORD",
+                "API_KEY",
+                "IP_ADDRESS",
+                "MEDICAL_RECORD_ID",
+                "DIAGNOSIS",
+                "MEDICATION",
+                "MEDICAL_TEST_RESULT"
+              ],
+              "title": "Entity Type",
+              "type": "string"
+            },
+            "identity": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "mentions": {
+              "items": {
+                "items": false,
+                "maxItems": 2,
+                "minItems": 2,
+                "prefixItems": [
+                  {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "minimum": 1,
+                    "type": "integer"
+                  }
+                ],
+                "type": "array"
+              },
+              "minItems": 1,
+              "type": "array"
+            },
+            "token": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Token"
+            }
+          },
+          "required": [
+            "identity",
+            "entity_type",
+            "mentions",
+            "action",
+            "token",
+            "document_id"
+          ],
+          "title": "LocalEntity",
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "facts": {
+        "items": {
+          "discriminator": {
+            "mapping": {
+              "cross_reference": "#/$defs/CrossReferenceFact",
+              "entity": "#/$defs/EntityFact",
+              "hierarchical": "#/$defs/HierarchyFact",
+              "ordering": "#/$defs/OrderingFact",
+              "quantitative": "#/$defs/QuantitativeFact",
+              "temporal": "#/$defs/TemporalFact"
+            },
+            "propertyName": "group"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/EntityFact"
+            },
+            {
+              "$ref": "#/$defs/OrderingFact"
+            },
+            {
+              "$ref": "#/$defs/QuantitativeFact"
+            },
+            {
+              "$ref": "#/$defs/TemporalFact"
+            },
+            {
+              "$ref": "#/$defs/HierarchyFact"
+            },
+            {
+              "$ref": "#/$defs/CrossReferenceFact"
+            }
+          ]
+        },
+        "title": "Facts",
+        "type": "array"
+      },
+      "issues": {
+        "items": {
+          "$ref": "#/$defs/Issue"
+        },
+        "title": "Issues",
+        "type": "array"
+      },
+      "measures": {
+        "items": {
+          "$ref": "#/$defs/Measure"
+        },
+        "title": "Measures",
+        "type": "array"
+      },
+      "quotes": {
+        "items": {
+          "items": false,
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "minimum": 1,
+              "type": "integer"
+            }
+          ],
+          "type": "array"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "documents",
+      "entities",
+      "quotes",
+      "measures",
+      "facts",
+      "issues"
+    ],
+    "title": "ArchitectureBLiteV1",
+    "type": "object"
+  },
+  "six_groups": {
+    "cross_reference": 96,
+    "entity": 4569,
+    "hierarchical": 652,
+    "ordering": 576,
+    "quantitative": 354,
+    "temporal": 486
+  },
+  "version": "b-lite-cpu-fixtures-v1"
+}

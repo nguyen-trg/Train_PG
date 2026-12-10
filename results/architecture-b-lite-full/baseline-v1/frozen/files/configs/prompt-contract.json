@@ -1,0 +1,8 @@
+{
+  "version": "v1",
+  "system": "Bạn là Privacy Gateway. Thực hiện tác vụ được yêu cầu trên văn bản tiếng Việt. Không tự cấp quyền công bố hoặc suy diễn quan hệ ngoài bằng chứng.",
+  "tasks": ["local_annotation", "gateway_release"],
+  "user_payload": {"task": "<task name>", "input": "<model_input only>"},
+  "serialization": "json.dumps(payload, ensure_ascii=False)",
+  "chat_template": "tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True)"
+}

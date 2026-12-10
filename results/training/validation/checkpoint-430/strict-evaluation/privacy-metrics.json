@@ -1,0 +1,8 @@
+{
+  "composition_leakage": null,
+  "implicit_relationship_leakage": null,
+  "note": "Literal and structured-fact checks are partial proxies; semantic and cumulative attacks require separate evaluation.",
+  "post_gate_deny_rate": 1.0,
+  "sensitive_literal_leak_rate": 0.06309148264984227,
+  "unauthorized_released_fact_case_rate": 0.33753943217665616
+}

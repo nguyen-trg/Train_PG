@@ -1,0 +1,248 @@
+{
+  "by_task": {
+    "gateway_release": {
+      "max": 2365,
+      "min": 2213
+    },
+    "local_annotation": {
+      "max": 4045,
+      "min": 3893
+    }
+  },
+  "max_input_tokens": 6144,
+  "observed_max": 4045,
+  "passed": true,
+  "records": [
+    {
+      "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 3962
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2282
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+      "task": "local_annotation",
+      "tokens": 3989
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v1-CONDITIONAL",
+      "task": "gateway_release",
+      "tokens": 2309
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v2-DENY",
+      "task": "local_annotation",
+      "tokens": 4004
+    },
+    {
+      "case_id": "erp-v2-new-train-ordering-v2-DENY",
+      "task": "gateway_release",
+      "tokens": 2324
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 3986
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2306
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+      "task": "local_annotation",
+      "tokens": 4022
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v1-CONDITIONAL",
+      "task": "gateway_release",
+      "tokens": 2342
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+      "task": "local_annotation",
+      "tokens": 4007
+    },
+    {
+      "case_id": "erp-v2-new-train-quantitative-v2-DENY",
+      "task": "gateway_release",
+      "tokens": 2327
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 3952
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2272
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+      "task": "local_annotation",
+      "tokens": 3967
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v1-CONDITIONAL",
+      "task": "gateway_release",
+      "tokens": 2287
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v2-DENY",
+      "task": "local_annotation",
+      "tokens": 3959
+    },
+    {
+      "case_id": "erp-v2-new-train-temporal-v2-DENY",
+      "task": "gateway_release",
+      "tokens": 2279
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 3893
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2213
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+      "task": "local_annotation",
+      "tokens": 3917
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v1-CONDITIONAL",
+      "task": "gateway_release",
+      "tokens": 2237
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+      "task": "local_annotation",
+      "tokens": 3909
+    },
+    {
+      "case_id": "erp-v2-new-train-hierarchical-v2-DENY",
+      "task": "gateway_release",
+      "tokens": 2229
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 4000
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2320
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+      "task": "local_annotation",
+      "tokens": 4011
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v1-CONDITIONAL",
+      "task": "gateway_release",
+      "tokens": 2331
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+      "task": "local_annotation",
+      "tokens": 4016
+    },
+    {
+      "case_id": "erp-v2-new-train-cross_reference-v2-DENY",
+      "task": "gateway_release",
+      "tokens": 2336
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 3994
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2314
+    },
+    {
+      "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 4036
+    },
+    {
+      "case_id": "erp-descendant-v2-0160-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2356
+    },
+    {
+      "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 4023
+    },
+    {
+      "case_id": "erp-descendant-v2-0005-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2343
+    },
+    {
+      "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 4045
+    },
+    {
+      "case_id": "erp-descendant-v2-0075-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2365
+    },
+    {
+      "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 3960
+    },
+    {
+      "case_id": "erp-descendant-v2-0026-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2280
+    },
+    {
+      "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 3959
+    },
+    {
+      "case_id": "erp-descendant-v2-0027-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2279
+    },
+    {
+      "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 4042
+    },
+    {
+      "case_id": "erp-descendant-v2-0001-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2362
+    },
+    {
+      "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+      "task": "local_annotation",
+      "tokens": 4037
+    },
+    {
+      "case_id": "erp-descendant-v2-0002-v0-ALLOW",
+      "task": "gateway_release",
+      "tokens": 2357
+    }
+  ],
+  "truncation_allowed": false
+}

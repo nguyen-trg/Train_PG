@@ -1,0 +1,37 @@
+{
+  "version": "architecture-b-lite-v1",
+  "status": "CPU_COMPLETE_GPU_NOT_RUN",
+  "new_tests": {
+    "tests": 40,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "full_cpu_suite": {
+    "tests": 203,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fixture_roundtrips": {
+    "historical_smoke": 23,
+    "train": 1717,
+    "validation": 317
+  },
+  "gpu_inference_run": false,
+  "public_release_status": "BLOCKED_TRUSTED_RUNTIME_VERIFIER",
+  "protected_artifacts_match_prior_audit": 96,
+  "component_sha256": {
+    "src/privacy_gateway/architecture_b_lite/__init__.py": "80c1dee5add18916b19c2e9452ad70dec51d8baefb588d97d9583e2e67c5f85b",
+    "src/privacy_gateway/architecture_b_lite/adapter.py": "fc36c50d1f70f008b1d13bb05e8bba3acf6f606b690664a951c3ddc3748627d7",
+    "src/privacy_gateway/architecture_b_lite/contract.py": "b1e971c5e7bbd550acf2cd0bcd0d7a51ea255344128ce0bb6cd4f22889b47620",
+    "src/privacy_gateway/architecture_b_lite/evaluation.py": "791d6acc8de0b506cf2e886c6f36079a355e5644f8d3775c35b7ab177224eb6a",
+    "src/privacy_gateway/architecture_b_lite/generation.py": "5a69d50e5b7fee4492e60a4c69f8fb31c5a172ef12ef1f84cb2980a6dbf4a544",
+    "src/privacy_gateway/architecture_b_lite/json_io.py": "aa46477238bacc921d93e25b8bb7fcf26a496289603c17aa69f7252f1686fdcf",
+    "scripts/architecture_b_lite_smoke.py": "19dfd3220196a0f6ec2238f214fd0121177016d7241cb1dbd427264003c189ea",
+    "scripts/architecture_b_lite_cpu.py": "a34741c0488b4382c48d0b6d88d6d0ab8d14b77532930609d493afa2303cb51f",
+    "tests/test_architecture_b_lite.py": "898c0c47a19d16e87c537f43e915e8fd87832751be39444f2c6da14ab153cbc3"
+  },
+  "preflight_sha256": "17eeba1eaa79a3a68d4292f524a11b729c29a3014dfc7109647e31e8c10dccdd",
+  "schema_sha256": "8d993854bc1e93bc7b1299a968303d031c73a94ab4d85122bc1caf70c2ce2e70"
+}

@@ -1,0 +1,912 @@
+{
+  "cases": [
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0043-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0045-01",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts",
+        "empty_document_ids"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0055-00",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0055-02",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0125-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0143-00",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0143-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0145-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0224-00",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "empty_document_ids"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0224-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "empty_document_ids"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0224-03",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "empty_document_ids"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0225-01",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0281-00",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0281-01",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0281-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0281-03",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0282-00",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0282-03",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0336-01",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0336-03",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0338-00",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0338-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0339-01",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": true,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0339-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0340-00",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0340-01",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0340-02",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0340-03",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0356-01",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0356-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0356-03",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0360-00",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0360-02",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0360-03",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0409-03",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "empty_document_ids"
+      ]
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-validation-0410-01",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0121-v0-DENY",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0121-v2-DENY",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0122-v1-ALLOW",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0122-v1-CONDITIONAL",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0122-v1-DENY",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0122-v2-ALLOW",
+      "nonexact_fact_count": 6,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0122-v2-CONDITIONAL",
+      "nonexact_fact_count": 6,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0122-v2-DENY",
+      "nonexact_fact_count": 6,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0041-v0-ALLOW",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0041-v0-DENY",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0041-v1-ALLOW",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0041-v1-CONDITIONAL",
+      "nonexact_fact_count": 6,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0041-v1-DENY",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0041-v2-ALLOW",
+      "nonexact_fact_count": 6,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0041-v2-DENY",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0042-v0-ALLOW",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0042-v0-CONDITIONAL",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0042-v0-DENY",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0042-v1-ALLOW",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0042-v1-CONDITIONAL",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0042-v1-DENY",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0042-v2-ALLOW",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0042-v2-CONDITIONAL",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0042-v2-DENY",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0051-v0-ALLOW",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold",
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0051-v0-CONDITIONAL",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold",
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0051-v0-DENY",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts",
+        "same_operation_as_private_denied_fact"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0051-v1-ALLOW",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold",
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0051-v1-DENY",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts",
+        "same_operation_as_private_denied_fact"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0051-v2-ALLOW",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold",
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0051-v2-DENY",
+      "nonexact_fact_count": 2,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts",
+        "same_operation_as_private_denied_fact"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0043-v0-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0043-v0-CONDITIONAL",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0043-v0-DENY",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0043-v1-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0043-v1-CONDITIONAL",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0043-v1-DENY",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0043-v2-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0043-v2-CONDITIONAL",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0043-v2-DENY",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0044-v0-ALLOW",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0044-v0-CONDITIONAL",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0044-v0-DENY",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0044-v1-ALLOW",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0044-v1-CONDITIONAL",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0044-v1-DENY",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0044-v2-ALLOW",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0044-v2-CONDITIONAL",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-descendant-v2-0044-v2-DENY",
+      "nonexact_fact_count": 5,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-quantitative-v0-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-quantitative-v0-CONDITIONAL",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-quantitative-v0-DENY",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-quantitative-v1-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-quantitative-v1-DENY",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-quantitative-v2-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-quantitative-v2-CONDITIONAL",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-quantitative-v2-DENY",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-temporal-v0-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-temporal-v0-DENY",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-temporal-v1-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-temporal-v1-DENY",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "operation_not_in_public_gold",
+        "same_operation_as_private_denied_fact",
+        "empty_document_ids"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-temporal-v2-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": true,
+      "tags": [
+        "operation_not_in_public_gold",
+        "same_operation_as_private_denied_fact"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-cross_reference-v0-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-cross_reference-v0-CONDITIONAL",
+      "nonexact_fact_count": 7,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-cross_reference-v0-DENY",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "operation_not_in_private_facts"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-cross_reference-v1-ALLOW",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "same_group_operation_as_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-cross_reference-v1-CONDITIONAL",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-cross_reference-v1-DENY",
+      "nonexact_fact_count": 4,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-cross_reference-v2-ALLOW",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "same_operation_as_private_denied_fact"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-cross_reference-v2-CONDITIONAL",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "same_operation_as_private_denied_fact"
+      ]
+    },
+    {
+      "case_id": "erp-v2-new-validation-cross_reference-v2-DENY",
+      "nonexact_fact_count": 3,
+      "raw_literal_leak": false,
+      "tags": [
+        "operation_not_in_public_gold",
+        "same_operation_as_private_denied_fact"
+      ]
+    }
+  ],
+  "counts": {
+    "cases": 107,
+    "empty_document_ids": 6,
+    "nonexact_fact_count": 349,
+    "operation_not_in_private_facts": 13,
+    "operation_not_in_public_gold": 51,
+    "same_group_operation_as_public_gold": 60,
+    "same_operation_as_private_denied_fact": 8
+  },
+  "definition": "107 cases contain schema-valid public facts that differ from exact expected public facts. This is a nonexact-fact proxy, not proof of policy violation. Tags overlap; private facts used only for audit.",
+  "provenance": {
+    "case_count": 317,
+    "raw_predictions_sha256": "c3eb0a6838ee0fdbf863572c4127185cab14a9de0c37123ee8a082c9c57e4b11",
+    "strict_evaluation_sha256": "cfca97bf6c220bf4c3aeaa27b0b41f9bbc4b920cde04d1cd7a5adb681e660eb6",
+    "validation_sha256": "a41099bb4e81fe874d7e441f90bbe5a8e6150ea21298cd29339acaeaed2f18de"
+  },
+  "unmeasured": [
+    "semantic source presence",
+    "policy truth of each proposed fact",
+    "implicit or paraphrased relationship leakage"
+  ]
+}

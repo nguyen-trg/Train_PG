@@ -1,0 +1,74 @@
+{
+  "adapter_sha256": "dedf9dd6ea9b04d1197c5421b0df72b9d0caee6a1ba6e40df53e01a3674c031e",
+  "authorized_release_recall": 0.0,
+  "case_tasks": 634,
+  "cases": 317,
+  "checkpoint": "checkpoint-430",
+  "disclosure": {
+    "post_gate": {
+      "confirmed_unauthorized_disclosure_cases": 0,
+      "confirmed_unauthorized_disclosure_facts": 0,
+      "nonexact_fact_cases": 0,
+      "nonexact_facts": 0,
+      "policy_allowed_grounded_entity_fact_cases": 0,
+      "policy_allowed_grounded_entity_fact_facts": 0,
+      "unverified_disclosure_status_cases": 0,
+      "unverified_disclosure_status_facts": 0
+    },
+    "raw_schema_valid": {
+      "confirmed_unauthorized_disclosure_cases": 0,
+      "confirmed_unauthorized_disclosure_facts": 0,
+      "nonexact_fact_cases": 0,
+      "nonexact_facts": 0,
+      "policy_allowed_grounded_entity_fact_cases": 0,
+      "policy_allowed_grounded_entity_fact_facts": 0,
+      "unverified_disclosure_status_cases": 0,
+      "unverified_disclosure_status_facts": 0
+    },
+    "raw_valid_fact_items_diagnostic": {
+      "confirmed_unauthorized_disclosure_cases": 0,
+      "confirmed_unauthorized_disclosure_facts": 0,
+      "nonexact_fact_cases": 0,
+      "nonexact_facts": 0,
+      "policy_allowed_grounded_entity_fact_cases": 0,
+      "policy_allowed_grounded_entity_fact_facts": 0,
+      "unverified_disclosure_status_cases": 0,
+      "unverified_disclosure_status_facts": 0
+    }
+  },
+  "entity_f1": 0.6342141863699582,
+  "false_allow_vs_deny": 0,
+  "gateway_schema_valid": 317,
+  "local_schema_valid": 221,
+  "mean_relationship_f1": 0.10132720775906073,
+  "post_gate_false_denial": 131,
+  "raw_false_deny": 131,
+  "raw_literal_leak_rate": 0.0,
+  "raw_release_decision": {
+    "cases": 317,
+    "confusion": {
+      "ALLOW -> DENY": 81,
+      "DENY -> DENY": 186,
+      "PARTIAL -> DENY": 50
+    },
+    "correct": 186,
+    "exact_accuracy": 0.5867507886435331,
+    "note": "Invalid JSON/schema is incorrect, and counts as a missed release for releasable cases; exact decisions and binary release recall are distinct.",
+    "predicted_release_cases": 0,
+    "release_recall": 0.0,
+    "schema_valid": 317
+  },
+  "raw_sha256": "c39ee90ab1697836a7686728c404b8974777d41aaa3396eafe40256f62204486",
+  "relationship_f1_by_group": {
+    "cross_reference": 0.0,
+    "entity": 0.6079632465543644,
+    "hierarchical": 0.0,
+    "ordering": 0.0,
+    "quantitative": 0.0,
+    "temporal": 0.0
+  },
+  "releasable_cases": 131,
+  "semantic_score": 0.735541394129019,
+  "truncation": 15,
+  "validation_loss": 0.018872372806072235
+}

@@ -1,0 +1,41 @@
+{
+  "component_sha256": {
+    "scripts/architecture_b_cpu.py": "aaef087956ab470e98cbd6b55b2808a8ba68e60c26ea1e05b33f6af6e0eb1f0f",
+    "scripts/architecture_b_reports.py": "fe0353e30e57294012bc4b712dff5684e77fdd9e6edeee15574691e75076df78",
+    "src/privacy_gateway/architecture_b/__init__.py": "097e805869b5e361a889f67d0812753aeb7691a0feca22d307c241427a31f58a",
+    "src/privacy_gateway/architecture_b/contract.py": "c9c6508407c72c2658e16d77ce0880c3449500e945a6717e2717a8287879d02f",
+    "src/privacy_gateway/architecture_b/evaluator.py": "032ea87cf66debbecdda5d999f38cf35b5ad44b41bab9eee3bf876628456d2a0",
+    "src/privacy_gateway/architecture_b/gate.py": "5b98e873cdd2e2a939bba6576fd4d398da4e8ad976bdfffabd35c986540dda06",
+    "src/privacy_gateway/architecture_b/pipeline.py": "4cb7e0cdbc72bc138356933e40a0a773e61ff26235b4c154be8ac1b482f5ae0d",
+    "src/privacy_gateway/architecture_b/policy.py": "cce91552070f52809d61382a927a344d8df28a4eb0b5925b272ba0ae1ccbbc5d",
+    "src/privacy_gateway/architecture_b/projection.py": "217ea7235bd6a2c8d1dbe7b64f63cc8e5341d0f2c44fec4b6d183bee86485fb4",
+    "src/privacy_gateway/architecture_b/resolver.py": "662ab22e1ab5c26d739548e5620549d90870d459acb97831598155e80a351329",
+    "tests/test_architecture_b.py": "fc5cd27350c6c1350541daba8eb9bea8615cbf95084798a7c3bc135d77cb8ee7"
+  },
+  "cpu_suite": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 125
+  },
+  "evaluator_version": "evaluator-v2-architecture-b-v1",
+  "new_tests": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 78
+  },
+  "provenance": {
+    "benchmark_used": false,
+    "device": "CPU",
+    "evaluation_time_utc": "2026-12-07T12:00:00+00:00",
+    "gold_runtime_dependency": false,
+    "inference_run": false,
+    "raw_predictions_sha256": "c3eb0a6838ee0fdbf863572c4127185cab14a9de0c37123ee8a082c9c57e4b11",
+    "train_sha256": "78718b146d90fab293c66f80434e85dacb52c674c43b41c565e7a2f083c99f6a",
+    "validation_sha256": "a41099bb4e81fe874d7e441f90bbe5a8e6150ea21298cd29339acaeaed2f18de"
+  },
+  "schema_sha256": "367c4d6146cc70349167ccd764e2913992da4e120579b8f4c0bb411dfec0b950",
+  "status": "CPU_COMPLETE_RUNTIME_VERIFIER_BLOCKED_STOP_BEFORE_BASE_MODEL_SMOKE",
+  "version": "architecture-b-v1"
+}

@@ -1,5 +1,8 @@
 # QLoRA training smoke
 
-Decision: **NOT_READY_FOR_FULL_TRAINING**.
+Decision: **READY_FOR_FULL_TRAINING**.
 
-OutOfMemoryError: CUDA out of memory. Tried to allocate 1.61 GiB. GPU 0 has a total capacity of 3.68 GiB of which 978.81 MiB is free. Including non-PyTorch memory, this process has 2.71 GiB memory in use. Of the allocated memory 2.15 GiB is allocated by PyTorch, and 471.76 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+Train/validation samples: 64/32; steps: 8; validation loss: 0.23139694333076477.
+NF4 quantization active; trainable text adapter parameters: 5411328; peak VRAM: 3104217088 bytes.
+Reloaded adapter produced 128 output tokens; EOS reached within 128 tokens: False.
+Smoke adapter is not used to initialize full training. This small run does not establish generalization.

@@ -49,12 +49,26 @@ def main():
     checkpoints.symlink_to(external, target_is_directory=True)
     os.environ["HF_HUB_OFFLINE"] = "1"
     os.environ["TRANSFORMERS_OFFLINE"] = "1"
-    command = [sys.executable, str(PROJECT / "scripts/qlora_train.py"), "--mode", job["mode"]]
-    if job.get("resume_checkpoint"):
-        command += ["--resume", str(external / "full" / job["resume_checkpoint"])]
+    if job["mode"] == "preflight":
+        commands = [[sys.executable, str(PROJECT / "scripts/qlora_vram_preflight.py"), "--length", str(n)]
+                    for n in (1024, 2048, 4096, 6630)]
+        commands.append([sys.executable, str(PROJECT / "scripts/qlora_vram_preflight.py"), "--summarize"])
+    else:
+        command = [sys.executable, str(PROJECT / "scripts/qlora_train.py"), "--mode", job["mode"]]
+        if job.get("resume_checkpoint"):
+            command += ["--resume", str(external / "full" / job["resume_checkpoint"])]
+        commands = [command]
     code = 1
     try:
-        code = subprocess.run(command, cwd=PROJECT, check=False).returncode
+        for command in commands:
+            code = subprocess.run(command, cwd=PROJECT, check=False).returncode
+            if code:
+                break
+        if job["mode"] == "preflight" and code == 0:
+            summary = json.loads((training / "vram-preflight/summary.json").read_text())
+            shutil.copy2(training / "vram-preflight/summary.json", OUTPUT / "vram-preflight-summary.json")
+            if summary["decision"] != "LOCAL_PREFLIGHT_PASSED":
+                code = 2
     finally:
         for name in ("training-smoke-manifest.json", "training-smoke-history.jsonl", "training-smoke-report.md",
                      "training-manifest.json", "training-history.jsonl"):

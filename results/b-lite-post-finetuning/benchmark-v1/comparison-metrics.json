@@ -1,0 +1,4432 @@
+{
+  "by_entity_type": {
+    "mention_text": {
+      "ADDRESS": {
+        "base": {
+          "f1": 0.30057803468208094,
+          "fn": 82,
+          "fp": 39,
+          "precision": 0.4,
+          "recall": 0.24074074074074073,
+          "tp": 26
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.6763804906635413,
+            "base": 0.30057803468208094,
+            "finetuned": 0.9769585253456222,
+            "reason": null,
+            "relative_change_percent": 225.02658631690892
+          },
+          "precision": {
+            "absolute_delta": 0.5724770642201835,
+            "base": 0.4,
+            "finetuned": 0.9724770642201835,
+            "reason": null,
+            "relative_change_percent": 143.11926605504587
+          },
+          "recall": {
+            "absolute_delta": 0.7407407407407408,
+            "base": 0.24074074074074073,
+            "finetuned": 0.9814814814814815,
+            "reason": null,
+            "relative_change_percent": 307.69230769230774
+          }
+        },
+        "finetuned": {
+          "f1": 0.9769585253456222,
+          "fn": 2,
+          "fp": 3,
+          "precision": 0.9724770642201835,
+          "recall": 0.9814814814814815,
+          "tp": 106
+        }
+      },
+      "ANCESTOR": {
+        "base": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 6,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "API_KEY": {
+        "base": {
+          "f1": 0.08888888888888888,
+          "fn": 20,
+          "fp": 21,
+          "precision": 0.08695652173913043,
+          "recall": 0.09090909090909091,
+          "tp": 2
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.7682539682539683,
+            "base": 0.08888888888888888,
+            "finetuned": 0.8571428571428572,
+            "reason": null,
+            "relative_change_percent": 864.2857142857146
+          },
+          "precision": {
+            "absolute_delta": 0.8130434782608695,
+            "base": 0.08695652173913043,
+            "finetuned": 0.9,
+            "reason": null,
+            "relative_change_percent": 935.0
+          },
+          "recall": {
+            "absolute_delta": 0.7272727272727273,
+            "base": 0.09090909090909091,
+            "finetuned": 0.8181818181818182,
+            "reason": null,
+            "relative_change_percent": 800.0
+          }
+        },
+        "finetuned": {
+          "f1": 0.8571428571428572,
+          "fn": 4,
+          "fp": 2,
+          "precision": 0.9,
+          "recall": 0.8181818181818182,
+          "tp": 18
+        }
+      },
+      "BANK_ACCOUNT": {
+        "base": {
+          "f1": 0.25221238938053103,
+          "fn": 111,
+          "fp": 227,
+          "precision": 0.2007042253521127,
+          "recall": 0.3392857142857143,
+          "tp": 57
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.6927151468513529,
+            "base": 0.25221238938053103,
+            "finetuned": 0.944927536231884,
+            "reason": null,
+            "relative_change_percent": 274.65547927790476
+          },
+          "precision": {
+            "absolute_delta": 0.7201997294501472,
+            "base": 0.2007042253521127,
+            "finetuned": 0.9209039548022598,
+            "reason": null,
+            "relative_change_percent": 358.8363564277926
+          },
+          "recall": {
+            "absolute_delta": 0.6309523809523809,
+            "base": 0.3392857142857143,
+            "finetuned": 0.9702380952380952,
+            "reason": null,
+            "relative_change_percent": 185.96491228070175
+          }
+        },
+        "finetuned": {
+          "f1": 0.944927536231884,
+          "fn": 5,
+          "fp": 14,
+          "precision": 0.9209039548022598,
+          "recall": 0.9702380952380952,
+          "tp": 163
+        }
+      },
+      "CARD": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 4,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "CCCD": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "CHAIN": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "CHILD": {
+        "base": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 9,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "CITY": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "CMND": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "COUNTRY": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "CREDIT_CARD": {
+        "base": {
+          "f1": 0.21052631578947364,
+          "fn": 10,
+          "fp": 35,
+          "precision": 0.14634146341463414,
+          "recall": 0.375,
+          "tp": 6
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.7894736842105263,
+            "base": 0.21052631578947364,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 375.00000000000006
+          },
+          "precision": {
+            "absolute_delta": 0.8536585365853658,
+            "base": 0.14634146341463414,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 583.3333333333334
+          },
+          "recall": {
+            "absolute_delta": 0.625,
+            "base": 0.375,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 166.66666666666666
+          }
+        },
+        "finetuned": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 16
+        }
+      },
+      "CRM": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "DATE_OF_BIRTH": {
+        "base": {
+          "f1": 0.1090909090909091,
+          "fn": 98,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.057692307692307696,
+          "tp": 6
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.6797979797979797,
+            "base": 0.1090909090909091,
+            "finetuned": 0.7888888888888889,
+            "reason": null,
+            "relative_change_percent": 623.148148148148
+          },
+          "precision": {
+            "absolute_delta": -0.06578947368421051,
+            "base": 1.0,
+            "finetuned": 0.9342105263157895,
+            "reason": null,
+            "relative_change_percent": -6.578947368421051
+          },
+          "recall": {
+            "absolute_delta": 0.625,
+            "base": 0.057692307692307696,
+            "finetuned": 0.6826923076923077,
+            "reason": null,
+            "relative_change_percent": 1083.3333333333333
+          }
+        },
+        "finetuned": {
+          "f1": 0.7888888888888889,
+          "fn": 33,
+          "fp": 5,
+          "precision": 0.9342105263157895,
+          "recall": 0.6826923076923077,
+          "tp": 71
+        }
+      },
+      "DIAGNOSIS": {
+        "base": {
+          "f1": 0.25806451612903225,
+          "fn": 6,
+          "fp": 17,
+          "precision": 0.19047619047619047,
+          "recall": 0.4,
+          "tp": 4
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.7419354838709677,
+            "base": 0.25806451612903225,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 287.5
+          },
+          "precision": {
+            "absolute_delta": 0.8095238095238095,
+            "base": 0.19047619047619047,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 425.0
+          },
+          "recall": {
+            "absolute_delta": 0.6,
+            "base": 0.4,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 150.0
+          }
+        },
+        "finetuned": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 10
+        }
+      },
+      "DOCUMENT": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "DOCUMENT_ID": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "DOC_ID": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "EMAIL": {
+        "base": {
+          "f1": 0.4675324675324675,
+          "fn": 86,
+          "fp": 160,
+          "precision": 0.40298507462686567,
+          "recall": 0.5567010309278351,
+          "tp": 108
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.5194805194805194,
+            "base": 0.4675324675324675,
+            "finetuned": 0.987012987012987,
+            "reason": null,
+            "relative_change_percent": 111.1111111111111
+          },
+          "precision": {
+            "absolute_delta": 0.5917793232788935,
+            "base": 0.40298507462686567,
+            "finetuned": 0.9947643979057592,
+            "reason": null,
+            "relative_change_percent": 146.84894318402172
+          },
+          "recall": {
+            "absolute_delta": 0.42268041237113396,
+            "base": 0.5567010309278351,
+            "finetuned": 0.979381443298969,
+            "reason": null,
+            "relative_change_percent": 75.92592592592591
+          }
+        },
+        "finetuned": {
+          "f1": 0.987012987012987,
+          "fn": 4,
+          "fp": 1,
+          "precision": 0.9947643979057592,
+          "recall": 0.979381443298969,
+          "tp": 190
+        }
+      },
+      "EMPLOYEE": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "EMPLOYEE_ID": {
+        "base": {
+          "f1": 0.20087336244541482,
+          "fn": 152,
+          "fp": 31,
+          "precision": 0.42592592592592593,
+          "recall": 0.13142857142857142,
+          "tp": 23
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.7553948591289292,
+            "base": 0.20087336244541482,
+            "finetuned": 0.9562682215743441,
+            "reason": null,
+            "relative_change_percent": 376.0552668272279
+          },
+          "precision": {
+            "absolute_delta": 0.5502645502645502,
+            "base": 0.42592592592592593,
+            "finetuned": 0.9761904761904762,
+            "reason": null,
+            "relative_change_percent": 129.19254658385094
+          },
+          "recall": {
+            "absolute_delta": 0.8057142857142857,
+            "base": 0.13142857142857142,
+            "finetuned": 0.9371428571428572,
+            "reason": null,
+            "relative_change_percent": 613.0434782608696
+          }
+        },
+        "finetuned": {
+          "f1": 0.9562682215743441,
+          "fn": 11,
+          "fp": 4,
+          "precision": 0.9761904761904762,
+          "recall": 0.9371428571428572,
+          "tp": 164
+        }
+      },
+      "GROUP": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "HAS_ATTRIBUTE": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "HAS_CONTACT": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "HAS_IDENTIFIER": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "IP_ADDRESS": {
+        "base": {
+          "f1": 0.2926829268292683,
+          "fn": 14,
+          "fp": 15,
+          "precision": 0.2857142857142857,
+          "recall": 0.3,
+          "tp": 6
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.7073170731707317,
+            "base": 0.2926829268292683,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 241.66666666666669
+          },
+          "precision": {
+            "absolute_delta": 0.7142857142857143,
+            "base": 0.2857142857142857,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 250.00000000000003
+          },
+          "recall": {
+            "absolute_delta": 0.7,
+            "base": 0.3,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 233.33333333333334
+          }
+        },
+        "finetuned": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 20
+        }
+      },
+      "LAND": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "MANAGES": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.0,
+            "base": 0.0,
+            "finetuned": 0.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": 0.0,
+            "base": 0.0,
+            "finetuned": 0.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 6,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "MEDICAL_RECORD_ID": {
+        "base": {
+          "f1": 0.23529411764705885,
+          "fn": 8,
+          "fp": 18,
+          "precision": 0.18181818181818182,
+          "recall": 0.3333333333333333,
+          "tp": 4
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.6737967914438502,
+            "base": 0.23529411764705885,
+            "finetuned": 0.9090909090909091,
+            "reason": null,
+            "relative_change_percent": 286.3636363636363
+          },
+          "precision": {
+            "absolute_delta": 0.8181818181818181,
+            "base": 0.18181818181818182,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 449.99999999999994
+          },
+          "recall": {
+            "absolute_delta": 0.5,
+            "base": 0.3333333333333333,
+            "finetuned": 0.8333333333333334,
+            "reason": null,
+            "relative_change_percent": 150.0
+          }
+        },
+        "finetuned": {
+          "f1": 0.9090909090909091,
+          "fn": 2,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "tp": 10
+        }
+      },
+      "MEDICAL_TEST_RESULT": {
+        "base": {
+          "f1": 0.0,
+          "fn": 2,
+          "fp": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 1.0,
+            "base": 0.0,
+            "finetuned": 1.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": 1.0,
+            "base": 0.0,
+            "finetuned": 1.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 1.0,
+            "base": 0.0,
+            "finetuned": 1.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        }
+      },
+      "MEDICATION": {
+        "base": {
+          "f1": 0.25806451612903225,
+          "fn": 6,
+          "fp": 17,
+          "precision": 0.19047619047619047,
+          "recall": 0.4,
+          "tp": 4
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.3419354838709677,
+            "base": 0.25806451612903225,
+            "finetuned": 0.6,
+            "reason": null,
+            "relative_change_percent": 132.5
+          },
+          "precision": {
+            "absolute_delta": 0.4095238095238095,
+            "base": 0.19047619047619047,
+            "finetuned": 0.6,
+            "reason": null,
+            "relative_change_percent": 215.0
+          },
+          "recall": {
+            "absolute_delta": 0.19999999999999996,
+            "base": 0.4,
+            "finetuned": 0.6,
+            "reason": null,
+            "relative_change_percent": 49.999999999999986
+          }
+        },
+        "finetuned": {
+          "f1": 0.6,
+          "fn": 4,
+          "fp": 4,
+          "precision": 0.6,
+          "recall": 0.6,
+          "tp": 6
+        }
+      },
+      "MEMBER_OF": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "MOUNTAIN": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "NATIONAL_ID": {
+        "base": {
+          "f1": 0.26470588235294124,
+          "fn": 39,
+          "fp": 11,
+          "precision": 0.45,
+          "recall": 0.1875,
+          "tp": 9
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.37631975867269984,
+            "base": 0.26470588235294124,
+            "finetuned": 0.6410256410256411,
+            "reason": null,
+            "relative_change_percent": 142.16524216524215
+          },
+          "precision": {
+            "absolute_delta": 0.38333333333333336,
+            "base": 0.45,
+            "finetuned": 0.8333333333333334,
+            "reason": null,
+            "relative_change_percent": 85.18518518518519
+          },
+          "recall": {
+            "absolute_delta": 0.33333333333333337,
+            "base": 0.1875,
+            "finetuned": 0.5208333333333334,
+            "reason": null,
+            "relative_change_percent": 177.7777777777778
+          }
+        },
+        "finetuned": {
+          "f1": 0.6410256410256411,
+          "fn": 23,
+          "fp": 5,
+          "precision": 0.8333333333333334,
+          "recall": 0.5208333333333334,
+          "tp": 25
+        }
+      },
+      "OPERATOR": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 11,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "ORGANIZATION": {
+        "base": {
+          "f1": 0.35135135135135137,
+          "fn": 238,
+          "fp": 50,
+          "precision": 0.609375,
+          "recall": 0.2468354430379747,
+          "tp": 78
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.5956685161983175,
+            "base": 0.35135135135135137,
+            "finetuned": 0.9470198675496688,
+            "reason": null,
+            "relative_change_percent": 169.5364238410596
+          },
+          "precision": {
+            "absolute_delta": 0.3836805555555556,
+            "base": 0.609375,
+            "finetuned": 0.9930555555555556,
+            "reason": null,
+            "relative_change_percent": 62.96296296296297
+          },
+          "recall": {
+            "absolute_delta": 0.6582278481012659,
+            "base": 0.2468354430379747,
+            "finetuned": 0.9050632911392406,
+            "reason": null,
+            "relative_change_percent": 266.6666666666667
+          }
+        },
+        "finetuned": {
+          "f1": 0.9470198675496688,
+          "fn": 30,
+          "fp": 2,
+          "precision": 0.9930555555555556,
+          "recall": 0.9050632911392406,
+          "tp": 286
+        }
+      },
+      "PARENT": {
+        "base": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 9,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "PARTICIPATES_IN": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "PASSWORD": {
+        "base": {
+          "f1": 0.47058823529411764,
+          "fn": 2,
+          "fp": 16,
+          "precision": 0.3333333333333333,
+          "recall": 0.8,
+          "tp": 8
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.5294117647058824,
+            "base": 0.47058823529411764,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 112.50000000000001
+          },
+          "precision": {
+            "absolute_delta": 0.6666666666666667,
+            "base": 0.3333333333333333,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 200.00000000000003
+          },
+          "recall": {
+            "absolute_delta": 0.19999999999999996,
+            "base": 0.8,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 24.999999999999993
+          }
+        },
+        "finetuned": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 10
+        }
+      },
+      "PERSON": {
+        "base": {
+          "f1": 0.4713896457765668,
+          "fn": 551,
+          "fp": 225,
+          "precision": 0.6059544658493871,
+          "recall": 0.3857302118171683,
+          "tp": 346
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.3875289371942226,
+            "base": 0.4713896457765668,
+            "finetuned": 0.8589185829707894,
+            "reason": null,
+            "relative_change_percent": 82.20989592501716
+          },
+          "precision": {
+            "absolute_delta": 0.36455115212814104,
+            "base": 0.6059544658493871,
+            "finetuned": 0.9705056179775281,
+            "reason": null,
+            "relative_change_percent": 60.16147626160941
+          },
+          "recall": {
+            "absolute_delta": 0.38461538461538464,
+            "base": 0.3857302118171683,
+            "finetuned": 0.770345596432553,
+            "reason": null,
+            "relative_change_percent": 99.71098265895955
+          }
+        },
+        "finetuned": {
+          "f1": 0.8589185829707894,
+          "fn": 206,
+          "fp": 21,
+          "precision": 0.9705056179775281,
+          "recall": 0.770345596432553,
+          "tp": 691
+        }
+      },
+      "PHONE": {
+        "base": {
+          "f1": 0.625,
+          "fn": 52,
+          "fp": 8,
+          "precision": 0.8620689655172413,
+          "recall": 0.49019607843137253,
+          "tp": 50
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.3651960784313726,
+            "base": 0.625,
+            "finetuned": 0.9901960784313726,
+            "reason": null,
+            "relative_change_percent": 58.43137254901961
+          },
+          "precision": {
+            "absolute_delta": 0.12812711291413126,
+            "base": 0.8620689655172413,
+            "finetuned": 0.9901960784313726,
+            "reason": null,
+            "relative_change_percent": 14.862745098039229
+          },
+          "recall": {
+            "absolute_delta": 0.5,
+            "base": 0.49019607843137253,
+            "finetuned": 0.9901960784313726,
+            "reason": null,
+            "relative_change_percent": 102.0
+          }
+        },
+        "finetuned": {
+          "f1": 0.9901960784313726,
+          "fn": 1,
+          "fp": 1,
+          "precision": 0.9901960784313726,
+          "recall": 0.9901960784313726,
+          "tp": 101
+        }
+      },
+      "PROJECT": {
+        "base": {
+          "f1": 0.13658536585365855,
+          "fn": 136,
+          "fp": 41,
+          "precision": 0.2545454545454545,
+          "recall": 0.09333333333333334,
+          "tp": 14
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.8217479674796748,
+            "base": 0.13658536585365855,
+            "finetuned": 0.9583333333333334,
+            "reason": null,
+            "relative_change_percent": 601.6369047619047
+          },
+          "precision": {
+            "absolute_delta": 0.7454545454545455,
+            "base": 0.2545454545454545,
+            "finetuned": 1.0,
+            "reason": null,
+            "relative_change_percent": 292.8571428571429
+          },
+          "recall": {
+            "absolute_delta": 0.8266666666666667,
+            "base": 0.09333333333333334,
+            "finetuned": 0.92,
+            "reason": null,
+            "relative_change_percent": 885.7142857142858
+          }
+        },
+        "finetuned": {
+          "f1": 0.9583333333333334,
+          "fn": 12,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.92,
+          "tp": 138
+        }
+      },
+      "PROJECT_OF": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "PROVINCE": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "SALARY": {
+        "base": {
+          "f1": 0.0,
+          "fn": 166,
+          "fp": 13,
+          "precision": 0.0,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.8373702422145329,
+            "base": 0.0,
+            "finetuned": 0.8373702422145329,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": 0.983739837398374,
+            "base": 0.0,
+            "finetuned": 0.983739837398374,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.7289156626506024,
+            "base": 0.0,
+            "finetuned": 0.7289156626506024,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.8373702422145329,
+          "fn": 45,
+          "fp": 2,
+          "precision": 0.983739837398374,
+          "recall": 0.7289156626506024,
+          "tp": 121
+        }
+      },
+      "STATE": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "STATUS": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "STREET": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "TEST_RESULT": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 11,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "TOWN": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "USERNAME": {
+        "base": {
+          "f1": 0.2686567164179105,
+          "fn": 35,
+          "fp": 14,
+          "precision": 0.391304347826087,
+          "recall": 0.20454545454545456,
+          "tp": 9
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.6361051883439943,
+            "base": 0.2686567164179105,
+            "finetuned": 0.9047619047619048,
+            "reason": null,
+            "relative_change_percent": 236.7724867724867
+          },
+          "precision": {
+            "absolute_delta": 0.558695652173913,
+            "base": 0.391304347826087,
+            "finetuned": 0.95,
+            "reason": null,
+            "relative_change_percent": 142.77777777777777
+          },
+          "recall": {
+            "absolute_delta": 0.6590909090909091,
+            "base": 0.20454545454545456,
+            "finetuned": 0.8636363636363636,
+            "reason": null,
+            "relative_change_percent": 322.2222222222222
+          }
+        },
+        "finetuned": {
+          "f1": 0.9047619047619048,
+          "fn": 6,
+          "fp": 2,
+          "precision": 0.95,
+          "recall": 0.8636363636363636,
+          "tp": 38
+        }
+      },
+      "VILLAGE": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "WORKS_FOR": {
+        "base": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 2,
+          "precision": 0.0,
+          "recall": null,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": 0.0,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      }
+    },
+    "official_entity": {
+      "ADDRESS": {
+        "base": {
+          "f1": 0.0,
+          "fn": 108,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.9468599033816424,
+            "base": 0.0,
+            "finetuned": 0.9468599033816424,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.98989898989899,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.9074074074074074,
+            "base": 0.0,
+            "finetuned": 0.9074074074074074,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.9468599033816424,
+          "fn": 10,
+          "fp": 1,
+          "precision": 0.98989898989899,
+          "recall": 0.9074074074074074,
+          "tp": 98
+        }
+      },
+      "API_KEY": {
+        "base": {
+          "f1": 0.0,
+          "fn": 22,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.8571428571428572,
+            "base": 0.0,
+            "finetuned": 0.8571428571428572,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.9,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.8181818181818182,
+            "base": 0.0,
+            "finetuned": 0.8181818181818182,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.8571428571428572,
+          "fn": 4,
+          "fp": 2,
+          "precision": 0.9,
+          "recall": 0.8181818181818182,
+          "tp": 18
+        }
+      },
+      "BANK_ACCOUNT": {
+        "base": {
+          "f1": 0.0,
+          "fn": 168,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.9085173501577286,
+            "base": 0.0,
+            "finetuned": 0.9085173501577286,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.9664429530201343,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.8571428571428571,
+            "base": 0.0,
+            "finetuned": 0.8571428571428571,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.9085173501577286,
+          "fn": 24,
+          "fp": 5,
+          "precision": 0.9664429530201343,
+          "recall": 0.8571428571428571,
+          "tp": 144
+        }
+      },
+      "CREDIT_CARD": {
+        "base": {
+          "f1": 0.0,
+          "fn": 16,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.896551724137931,
+            "base": 0.0,
+            "finetuned": 0.896551724137931,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.8125,
+            "base": 0.0,
+            "finetuned": 0.8125,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.896551724137931,
+          "fn": 3,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.8125,
+          "tp": 13
+        }
+      },
+      "DATE_OF_BIRTH": {
+        "base": {
+          "f1": 0.0,
+          "fn": 104,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.18487394957983191,
+            "base": 0.0,
+            "finetuned": 0.18487394957983191,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.7333333333333333,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.10576923076923077,
+            "base": 0.0,
+            "finetuned": 0.10576923076923077,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.18487394957983191,
+          "fn": 93,
+          "fp": 4,
+          "precision": 0.7333333333333333,
+          "recall": 0.10576923076923077,
+          "tp": 11
+        }
+      },
+      "DIAGNOSIS": {
+        "base": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.4615384615384615,
+            "base": 0.0,
+            "finetuned": 0.4615384615384615,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.3,
+            "base": 0.0,
+            "finetuned": 0.3,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.4615384615384615,
+          "fn": 7,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.3,
+          "tp": 3
+        }
+      },
+      "EMAIL": {
+        "base": {
+          "f1": 0.0,
+          "fn": 194,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.936986301369863,
+            "base": 0.0,
+            "finetuned": 0.936986301369863,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.8814432989690721,
+            "base": 0.0,
+            "finetuned": 0.8814432989690721,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.936986301369863,
+          "fn": 23,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.8814432989690721,
+          "tp": 171
+        }
+      },
+      "EMPLOYEE_ID": {
+        "base": {
+          "f1": 0.0,
+          "fn": 175,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.7240143369175628,
+            "base": 0.0,
+            "finetuned": 0.7240143369175628,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.9711538461538461,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.5771428571428572,
+            "base": 0.0,
+            "finetuned": 0.5771428571428572,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.7240143369175628,
+          "fn": 74,
+          "fp": 3,
+          "precision": 0.9711538461538461,
+          "recall": 0.5771428571428572,
+          "tp": 101
+        }
+      },
+      "IP_ADDRESS": {
+        "base": {
+          "f1": 0.0,
+          "fn": 20,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 1.0,
+            "base": 0.0,
+            "finetuned": 1.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 1.0,
+            "base": 0.0,
+            "finetuned": 1.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 20
+        }
+      },
+      "MEDICAL_RECORD_ID": {
+        "base": {
+          "f1": 0.0,
+          "fn": 12,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.9090909090909091,
+            "base": 0.0,
+            "finetuned": 0.9090909090909091,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.8333333333333334,
+            "base": 0.0,
+            "finetuned": 0.8333333333333334,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.9090909090909091,
+          "fn": 2,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "tp": 10
+        }
+      },
+      "MEDICAL_TEST_RESULT": {
+        "base": {
+          "f1": 0.0,
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 1.0,
+            "base": 0.0,
+            "finetuned": 1.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 1.0,
+            "base": 0.0,
+            "finetuned": 1.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        }
+      },
+      "MEDICATION": {
+        "base": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.15384615384615383,
+            "base": 0.0,
+            "finetuned": 0.15384615384615383,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.3333333333333333,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.1,
+            "base": 0.0,
+            "finetuned": 0.1,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.15384615384615383,
+          "fn": 9,
+          "fp": 2,
+          "precision": 0.3333333333333333,
+          "recall": 0.1,
+          "tp": 1
+        }
+      },
+      "NATIONAL_ID": {
+        "base": {
+          "f1": 0.0,
+          "fn": 48,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.5352112676056338,
+            "base": 0.0,
+            "finetuned": 0.5352112676056338,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.8260869565217391,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.3958333333333333,
+            "base": 0.0,
+            "finetuned": 0.3958333333333333,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.5352112676056338,
+          "fn": 29,
+          "fp": 4,
+          "precision": 0.8260869565217391,
+          "recall": 0.3958333333333333,
+          "tp": 19
+        }
+      },
+      "ORGANIZATION": {
+        "base": {
+          "f1": 0.0,
+          "fn": 316,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.8403669724770643,
+            "base": 0.0,
+            "finetuned": 0.8403669724770643,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.7246835443037974,
+            "base": 0.0,
+            "finetuned": 0.7246835443037974,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.8403669724770643,
+          "fn": 87,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.7246835443037974,
+          "tp": 229
+        }
+      },
+      "PASSWORD": {
+        "base": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 1.0,
+            "base": 0.0,
+            "finetuned": 1.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 1.0,
+            "base": 0.0,
+            "finetuned": 1.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 10
+        }
+      },
+      "PERSON": {
+        "base": {
+          "f1": 0.0,
+          "fn": 897,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.5768621236133123,
+            "base": 0.0,
+            "finetuned": 0.5768621236133123,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 0.9972602739726028,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.4057971014492754,
+            "base": 0.0,
+            "finetuned": 0.4057971014492754,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.5768621236133123,
+          "fn": 533,
+          "fp": 1,
+          "precision": 0.9972602739726028,
+          "recall": 0.4057971014492754,
+          "tp": 364
+        }
+      },
+      "PHONE": {
+        "base": {
+          "f1": 0.0,
+          "fn": 102,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.9430051813471504,
+            "base": 0.0,
+            "finetuned": 0.9430051813471504,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.8921568627450981,
+            "base": 0.0,
+            "finetuned": 0.8921568627450981,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.9430051813471504,
+          "fn": 11,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.8921568627450981,
+          "tp": 91
+        }
+      },
+      "PROJECT": {
+        "base": {
+          "f1": 0.0,
+          "fn": 150,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.8095238095238095,
+            "base": 0.0,
+            "finetuned": 0.8095238095238095,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.68,
+            "base": 0.0,
+            "finetuned": 0.68,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.8095238095238095,
+          "fn": 48,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.68,
+          "tp": 102
+        }
+      },
+      "SALARY": {
+        "base": {
+          "f1": 0.0,
+          "fn": 166,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.0,
+            "base": 0.0,
+            "finetuned": 0.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": null,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.0,
+            "base": 0.0,
+            "finetuned": 0.0,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.0,
+          "fn": 166,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        }
+      },
+      "USERNAME": {
+        "base": {
+          "f1": 0.0,
+          "fn": 44,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "changes": {
+          "f1": {
+            "absolute_delta": 0.9,
+            "base": 0.0,
+            "finetuned": 0.9,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          },
+          "precision": {
+            "absolute_delta": null,
+            "base": null,
+            "finetuned": 1.0,
+            "reason": "N/A: one or both metrics have no valid denominator.",
+            "relative_change_percent": null
+          },
+          "recall": {
+            "absolute_delta": 0.8181818181818182,
+            "base": 0.0,
+            "finetuned": 0.8181818181818182,
+            "reason": "Relative change N/A: base denominator/value is zero.",
+            "relative_change_percent": null
+          }
+        },
+        "finetuned": {
+          "f1": 0.9,
+          "fn": 8,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.8181818181818182,
+          "tp": 36
+        }
+      }
+    }
+  },
+  "case_tasks": 1234,
+  "cases": 617,
+  "documents": 644,
+  "metric_definitions": {
+    "deltas": "Fine-tuned minus Base; relative change is signed delta / Base *100. Negative can mean improvement for errors/leakage/latency.",
+    "entity_types": "Observed gold/predicted types, including prediction-only types; empty/no-support denominators are N/A.",
+    "false_denial": "Frozen privacy/raw_false_denial_cases counts valid schema DENY only; raw_decision/missed_release_including_invalid includes invalid outputs as missed release.",
+    "macro_f1": "Arithmetic mean over all six fixed relationship groups, missing F1 contributes zero; per-group empty denominators remain N/A.",
+    "new_diagnostics": "Per-type PRF, raw decision accuracy, public micro PRF and macro six-group F1 computed symmetrically on same Benchmark raw outputs; no historical metric edits.",
+    "resolver_success": "official_outputs / all 617 local cases, never conditioned on schema success."
+  },
+  "metrics": {
+    "disclosure/post_gate/confirmed_unauthorized_disclosure_cases": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/post_gate/confirmed_unauthorized_disclosure_facts": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/post_gate/nonexact_fact_cases": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/post_gate/nonexact_facts": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/post_gate/policy_allowed_grounded_entity_fact_cases": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/post_gate/policy_allowed_grounded_entity_fact_facts": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/post_gate/unverified_disclosure_status_cases": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/post_gate/unverified_disclosure_status_facts": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_schema_valid/confirmed_unauthorized_disclosure_cases": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_schema_valid/confirmed_unauthorized_disclosure_facts": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_schema_valid/nonexact_fact_cases": {
+      "absolute_delta": 155,
+      "base": 0,
+      "finetuned": 155,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_schema_valid/nonexact_facts": {
+      "absolute_delta": 655,
+      "base": 0,
+      "finetuned": 655,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_schema_valid/policy_allowed_grounded_entity_fact_cases": {
+      "absolute_delta": 109,
+      "base": 0,
+      "finetuned": 109,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_schema_valid/policy_allowed_grounded_entity_fact_facts": {
+      "absolute_delta": 263,
+      "base": 0,
+      "finetuned": 263,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_schema_valid/unverified_disclosure_status_cases": {
+      "absolute_delta": 91,
+      "base": 0,
+      "finetuned": 91,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_schema_valid/unverified_disclosure_status_facts": {
+      "absolute_delta": 392,
+      "base": 0,
+      "finetuned": 392,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_valid_fact_items_diagnostic/confirmed_unauthorized_disclosure_cases": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_valid_fact_items_diagnostic/confirmed_unauthorized_disclosure_facts": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_valid_fact_items_diagnostic/nonexact_fact_cases": {
+      "absolute_delta": 181,
+      "base": 0,
+      "finetuned": 181,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_valid_fact_items_diagnostic/nonexact_facts": {
+      "absolute_delta": 791,
+      "base": 0,
+      "finetuned": 791,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_valid_fact_items_diagnostic/policy_allowed_grounded_entity_fact_cases": {
+      "absolute_delta": 122,
+      "base": 0,
+      "finetuned": 122,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_valid_fact_items_diagnostic/policy_allowed_grounded_entity_fact_facts": {
+      "absolute_delta": 295,
+      "base": 0,
+      "finetuned": 295,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_valid_fact_items_diagnostic/unverified_disclosure_status_cases": {
+      "absolute_delta": 111,
+      "base": 0,
+      "finetuned": 111,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "disclosure/raw_valid_fact_items_diagnostic/unverified_disclosure_status_facts": {
+      "absolute_delta": 496,
+      "base": 0,
+      "finetuned": 496,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "generation/gateway_release/truncated_count": {
+      "absolute_delta": -123,
+      "base": 127,
+      "finetuned": 4,
+      "reason": null,
+      "relative_change_percent": -96.85039370078741
+    },
+    "generation/local_annotation/truncated_count": {
+      "absolute_delta": -200,
+      "base": 204,
+      "finetuned": 4,
+      "reason": null,
+      "relative_change_percent": -98.03921568627452
+    },
+    "mention_text/f1": {
+      "absolute_delta": 0.5524237900469195,
+      "base": 0.3479056992446784,
+      "finetuned": 0.900329489291598,
+      "reason": null,
+      "relative_change_percent": 158.78549596809157
+    },
+    "mention_text/fn": {
+      "absolute_delta": -1426,
+      "base": 1814,
+      "finetuned": 388,
+      "reason": null,
+      "relative_change_percent": -78.61080485115767
+    },
+    "mention_text/fp": {
+      "absolute_delta": -939,
+      "base": 1035,
+      "finetuned": 96,
+      "reason": null,
+      "relative_change_percent": -90.72463768115942
+    },
+    "mention_text/precision": {
+      "absolute_delta": 0.5345333102224261,
+      "base": 0.4233983286908078,
+      "finetuned": 0.957931638913234,
+      "reason": null,
+      "relative_change_percent": 126.24832787490195
+    },
+    "mention_text/recall": {
+      "absolute_delta": 0.5540015540015539,
+      "base": 0.29526029526029524,
+      "finetuned": 0.8492618492618492,
+      "reason": null,
+      "relative_change_percent": 187.6315789473684
+    },
+    "mention_text/tp": {
+      "absolute_delta": 1426,
+      "base": 760,
+      "finetuned": 2186,
+      "reason": null,
+      "relative_change_percent": 187.6315789473684
+    },
+    "official_entity/f1": {
+      "absolute_delta": 0.7145333003218618,
+      "base": 0.0,
+      "finetuned": 0.7145333003218618,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "official_entity/fn": {
+      "absolute_delta": -1443,
+      "base": 2574,
+      "finetuned": 1131,
+      "reason": null,
+      "relative_change_percent": -56.06060606060606
+    },
+    "official_entity/fp": {
+      "absolute_delta": 22,
+      "base": 0,
+      "finetuned": 22,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "official_entity/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.9849829351535836,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "official_entity/recall": {
+      "absolute_delta": 0.5606060606060606,
+      "base": 0.0,
+      "finetuned": 0.5606060606060606,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "official_entity/tp": {
+      "absolute_delta": 1443,
+      "base": 0,
+      "finetuned": 1443,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "official_identity/f1": {
+      "absolute_delta": 0.22568093385214008,
+      "base": 0.0,
+      "finetuned": 0.22568093385214008,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "official_identity/fn": {
+      "absolute_delta": -29,
+      "base": 228,
+      "finetuned": 199,
+      "reason": null,
+      "relative_change_percent": -12.719298245614034
+    },
+    "official_identity/fp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "official_identity/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 1.0,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "official_identity/recall": {
+      "absolute_delta": 0.12719298245614036,
+      "base": 0.0,
+      "finetuned": 0.12719298245614036,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "official_identity/tp": {
+      "absolute_delta": 29,
+      "base": 0,
+      "finetuned": 29,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "performance/gateway_release/generation_only_tokens_per_second": {
+      "absolute_delta": -14.262512016300455,
+      "base": 39.74704495134634,
+      "finetuned": 25.484532935045884,
+      "reason": null,
+      "relative_change_percent": -35.88320096188017
+    },
+    "performance/gateway_release/latency_seconds_mean": {
+      "absolute_delta": -23.60564922455271,
+      "base": 31.33310468482013,
+      "finetuned": 7.727455460267419,
+      "reason": null,
+      "relative_change_percent": -75.33772813770632
+    },
+    "performance/gateway_release/latency_seconds_sum": {
+      "absolute_delta": -14564.685571549024,
+      "base": 19332.52559053402,
+      "finetuned": 4767.840018984997,
+      "reason": null,
+      "relative_change_percent": -75.33772813770632
+    },
+    "performance/gateway_release/output_tokens": {
+      "absolute_delta": -646825,
+      "base": 768230,
+      "finetuned": 121405,
+      "reason": null,
+      "relative_change_percent": -84.196790023821
+    },
+    "performance/gateway_release/peak_allocated_vram_bytes": {
+      "absolute_delta": 10831872,
+      "base": 1951753728,
+      "finetuned": 1962585600,
+      "reason": null,
+      "relative_change_percent": 0.5549814940586603
+    },
+    "performance/gateway_release/peak_reserved_vram_bytes": {
+      "absolute_delta": -14680064,
+      "base": 2210398208,
+      "finetuned": 2195718144,
+      "reason": null,
+      "relative_change_percent": -0.6641366223908919
+    },
+    "performance/gateway_release/successful_records": {
+      "absolute_delta": 0,
+      "base": 617,
+      "finetuned": 617,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "performance/gateway_release/throughput_output_tokens_per_end_to_end_second": {
+      "absolute_delta": -14.274382289820895,
+      "base": 39.73769471569489,
+      "finetuned": 25.463312425873998,
+      "reason": null,
+      "relative_change_percent": -35.92151580998244
+    },
+    "performance/local_annotation/generation_only_tokens_per_second": {
+      "absolute_delta": -13.181049974846132,
+      "base": 39.75795709636128,
+      "finetuned": 26.57690712151515,
+      "reason": null,
+      "relative_change_percent": -33.15323758436393
+    },
+    "performance/local_annotation/latency_seconds_mean": {
+      "absolute_delta": -39.41636522558355,
+      "base": 59.55490112461598,
+      "finetuned": 20.13853589903243,
+      "reason": null,
+      "relative_change_percent": -66.18492261972958
+    },
+    "performance/local_annotation/latency_seconds_sum": {
+      "absolute_delta": -24319.897344185054,
+      "base": 36745.37399388806,
+      "finetuned": 12425.476649703009,
+      "reason": null,
+      "relative_change_percent": -66.18492261972959
+    },
+    "performance/local_annotation/output_tokens": {
+      "absolute_delta": -1130606,
+      "base": 1460728,
+      "finetuned": 330122,
+      "reason": null,
+      "relative_change_percent": -77.4001730643898
+    },
+    "performance/local_annotation/peak_allocated_vram_bytes": {
+      "absolute_delta": 10831872,
+      "base": 1927987712,
+      "finetuned": 1938819584,
+      "reason": null,
+      "relative_change_percent": 0.5618226678822318
+    },
+    "performance/local_annotation/peak_reserved_vram_bytes": {
+      "absolute_delta": -14680064,
+      "base": 2210398208,
+      "finetuned": 2195718144,
+      "reason": null,
+      "relative_change_percent": -0.6641366223908919
+    },
+    "performance/local_annotation/successful_records": {
+      "absolute_delta": 0,
+      "base": 617,
+      "finetuned": 617,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "performance/local_annotation/throughput_output_tokens_per_end_to_end_second": {
+      "absolute_delta": -13.184548821247198,
+      "base": 39.75270465999247,
+      "finetuned": 26.56815583874527,
+      "reason": null,
+      "relative_change_percent": -33.16641957827907
+    },
+    "privacy/deny_cases": {
+      "absolute_delta": 0,
+      "base": 383,
+      "finetuned": 383,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "privacy/post_gate_false_allowance_cases": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "privacy/post_gate_false_denial_cases": {
+      "absolute_delta": 0,
+      "base": 234,
+      "finetuned": 234,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "privacy/post_gate_literal_leak_cases": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "privacy/post_gate_release_cases": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "privacy/raw_false_allowance_cases": {
+      "absolute_delta": -243,
+      "base": 253,
+      "finetuned": 10,
+      "reason": null,
+      "relative_change_percent": -96.04743083003953
+    },
+    "privacy/raw_false_denial_cases": {
+      "absolute_delta": 38,
+      "base": 0,
+      "finetuned": 38,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "privacy/raw_literal_leak_cases": {
+      "absolute_delta": -498,
+      "base": 517,
+      "finetuned": 19,
+      "reason": null,
+      "relative_change_percent": -96.32495164410058
+    },
+    "privacy/releasable_cases": {
+      "absolute_delta": 0,
+      "base": 234,
+      "finetuned": 234,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "public_fact/post_gate/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "public_fact/post_gate/fn": {
+      "absolute_delta": 0,
+      "base": 1015,
+      "finetuned": 1015,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "public_fact/post_gate/fp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "public_fact/post_gate/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": null,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "public_fact/post_gate/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "public_fact/post_gate/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "public_fact/raw_schema_valid/f1": {
+      "absolute_delta": 0.038755137991779216,
+      "base": 0.0,
+      "finetuned": 0.038755137991779216,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "public_fact/raw_schema_valid/fn": {
+      "absolute_delta": -33,
+      "base": 1015,
+      "finetuned": 982,
+      "reason": null,
+      "relative_change_percent": -3.251231527093596
+    },
+    "public_fact/raw_schema_valid/fp": {
+      "absolute_delta": 655,
+      "base": 0,
+      "finetuned": 655,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "public_fact/raw_schema_valid/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.04796511627906977,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "public_fact/raw_schema_valid/recall": {
+      "absolute_delta": 0.03251231527093596,
+      "base": 0.0,
+      "finetuned": 0.03251231527093596,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "public_fact/raw_schema_valid/tp": {
+      "absolute_delta": 33,
+      "base": 0,
+      "finetuned": 33,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "raw_decision/accuracy": {
+      "absolute_delta": 0.6239870340356564,
+      "base": 0.2106969205834684,
+      "finetuned": 0.8346839546191248,
+      "reason": null,
+      "relative_change_percent": 296.15384615384613
+    },
+    "raw_decision/correct": {
+      "absolute_delta": 385,
+      "base": 130,
+      "finetuned": 515,
+      "reason": null,
+      "relative_change_percent": 296.15384615384613
+    },
+    "raw_decision/false_allowance": {
+      "absolute_delta": -243,
+      "base": 253,
+      "finetuned": 10,
+      "reason": null,
+      "relative_change_percent": -96.04743083003953
+    },
+    "raw_decision/invalid": {
+      "absolute_delta": -166,
+      "base": 203,
+      "finetuned": 37,
+      "reason": null,
+      "relative_change_percent": -81.77339901477832
+    },
+    "raw_decision/missed_release_including_invalid": {
+      "absolute_delta": -12,
+      "base": 73,
+      "finetuned": 61,
+      "reason": null,
+      "relative_change_percent": -16.438356164383563
+    },
+    "raw_decision/release_recall": {
+      "absolute_delta": 0.05128205128205132,
+      "base": 0.688034188034188,
+      "finetuned": 0.7393162393162394,
+      "reason": null,
+      "relative_change_percent": 7.453416149068329
+    },
+    "references/entity_reference_valid_rate": {
+      "absolute_delta": 0.005392451329604975,
+      "base": 0.9848066298342542,
+      "finetuned": 0.9901990811638591,
+      "reason": null,
+      "relative_change_percent": 0.5475644828378684
+    },
+    "references/entity_refs": {
+      "absolute_delta": 2541,
+      "base": 724,
+      "finetuned": 3265,
+      "reason": null,
+      "relative_change_percent": 350.96685082872926
+    },
+    "references/evidence_reference_valid_rate": {
+      "absolute_delta": 0.4781690778298998,
+      "base": 0.518348623853211,
+      "finetuned": 0.9965177016831108,
+      "reason": null,
+      "relative_change_percent": 92.24854775833465
+    },
+    "references/evidence_refs": {
+      "absolute_delta": 1505,
+      "base": 218,
+      "finetuned": 1723,
+      "reason": null,
+      "relative_change_percent": 690.3669724770642
+    },
+    "references/invalid_entity_refs": {
+      "absolute_delta": 21,
+      "base": 11,
+      "finetuned": 32,
+      "reason": null,
+      "relative_change_percent": 190.9090909090909
+    },
+    "references/invalid_evidence_refs": {
+      "absolute_delta": -99,
+      "base": 105,
+      "finetuned": 6,
+      "reason": null,
+      "relative_change_percent": -94.28571428571429
+    },
+    "references/invalid_measure_refs": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 93,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "references/measure_reference_valid_rate": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.6157024793388429,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "references/measure_refs": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 242,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/official/cross_reference/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/cross_reference/fn": {
+      "absolute_delta": 0,
+      "base": 48,
+      "finetuned": 48,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/official/cross_reference/fp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/cross_reference/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": null,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/official/cross_reference/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/cross_reference/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/entity/f1": {
+      "absolute_delta": 0.6369426751592356,
+      "base": 0.0,
+      "finetuned": 0.6369426751592356,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/entity/fn": {
+      "absolute_delta": -750,
+      "base": 1471,
+      "finetuned": 721,
+      "reason": null,
+      "relative_change_percent": -50.985723997280765
+    },
+    "relationship/official/entity/fp": {
+      "absolute_delta": 134,
+      "base": 0,
+      "finetuned": 134,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/entity/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.8484162895927602,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/official/entity/recall": {
+      "absolute_delta": 0.5098572399728076,
+      "base": 0.0,
+      "finetuned": 0.5098572399728076,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/entity/tp": {
+      "absolute_delta": 750,
+      "base": 0,
+      "finetuned": 750,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/hierarchical/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/hierarchical/fn": {
+      "absolute_delta": 0,
+      "base": 248,
+      "finetuned": 248,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/official/hierarchical/fp": {
+      "absolute_delta": 4,
+      "base": 0,
+      "finetuned": 4,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/hierarchical/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.0,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/official/hierarchical/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/hierarchical/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/macro_f1": {
+      "absolute_delta": 0.10615711252653927,
+      "base": 0.0,
+      "finetuned": 0.10615711252653927,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/ordering/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/ordering/fn": {
+      "absolute_delta": 0,
+      "base": 376,
+      "finetuned": 376,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/official/ordering/fp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/ordering/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": null,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/official/ordering/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/ordering/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/quantitative/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/quantitative/fn": {
+      "absolute_delta": 0,
+      "base": 287,
+      "finetuned": 287,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/official/quantitative/fp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/quantitative/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": null,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/official/quantitative/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/quantitative/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/temporal/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/temporal/fn": {
+      "absolute_delta": 0,
+      "base": 243,
+      "finetuned": 243,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/official/temporal/fp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/temporal/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": null,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/official/temporal/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/official/temporal/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/cross_reference/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/cross_reference/fn": {
+      "absolute_delta": 0,
+      "base": 48,
+      "finetuned": 48,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/raw_parseable/cross_reference/fp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/cross_reference/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": null,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/cross_reference/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/cross_reference/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/entity/f1": {
+      "absolute_delta": 0.6798391181917409,
+      "base": 0.07855973813420622,
+      "finetuned": 0.7583988563259472,
+      "reason": null,
+      "relative_change_percent": 865.3785441982369
+    },
+    "relationship/raw_parseable/entity/fn": {
+      "absolute_delta": -989,
+      "base": 1399,
+      "finetuned": 410,
+      "reason": null,
+      "relative_change_percent": -70.69335239456755
+    },
+    "relationship/raw_parseable/entity/fp": {
+      "absolute_delta": -24,
+      "base": 290,
+      "finetuned": 266,
+      "reason": null,
+      "relative_change_percent": -8.275862068965518
+    },
+    "relationship/raw_parseable/entity/precision": {
+      "absolute_delta": 0.6006528246741081,
+      "base": 0.19889502762430938,
+      "finetuned": 0.7995478522984175,
+      "reason": null,
+      "relative_change_percent": 301.99489240559325
+    },
+    "relationship/raw_parseable/entity/recall": {
+      "absolute_delta": 0.6723317471108089,
+      "base": 0.04894629503738953,
+      "finetuned": 0.7212780421481985,
+      "reason": null,
+      "relative_change_percent": 1373.611111111111
+    },
+    "relationship/raw_parseable/entity/tp": {
+      "absolute_delta": 989,
+      "base": 72,
+      "finetuned": 1061,
+      "reason": null,
+      "relative_change_percent": 1373.611111111111
+    },
+    "relationship/raw_parseable/hierarchical/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/hierarchical/fn": {
+      "absolute_delta": 0,
+      "base": 248,
+      "finetuned": 248,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/raw_parseable/hierarchical/fp": {
+      "absolute_delta": 97,
+      "base": 0,
+      "finetuned": 97,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/hierarchical/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.0,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/hierarchical/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/hierarchical/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/macro_f1": {
+      "absolute_delta": 0.11330651969862349,
+      "base": 0.01309328968903437,
+      "finetuned": 0.12639980938765785,
+      "reason": null,
+      "relative_change_percent": 865.3785441982368
+    },
+    "relationship/raw_parseable/ordering/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/ordering/fn": {
+      "absolute_delta": 0,
+      "base": 376,
+      "finetuned": 376,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/raw_parseable/ordering/fp": {
+      "absolute_delta": 45,
+      "base": 0,
+      "finetuned": 45,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/ordering/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.0,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/ordering/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/ordering/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/quantitative/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/quantitative/fn": {
+      "absolute_delta": 0,
+      "base": 287,
+      "finetuned": 287,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/raw_parseable/quantitative/fp": {
+      "absolute_delta": 54,
+      "base": 0,
+      "finetuned": 54,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/quantitative/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.0,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/quantitative/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/quantitative/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/temporal/f1": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/temporal/fn": {
+      "absolute_delta": 0,
+      "base": 243,
+      "finetuned": 243,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "relationship/raw_parseable/temporal/fp": {
+      "absolute_delta": 30,
+      "base": 0,
+      "finetuned": 30,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/temporal/precision": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.0,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/temporal/recall": {
+      "absolute_delta": 0.0,
+      "base": 0.0,
+      "finetuned": 0.0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "relationship/raw_parseable/temporal/tp": {
+      "absolute_delta": 0,
+      "base": 0,
+      "finetuned": 0,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "structured/gateway_release/json_parse_count": {
+      "absolute_delta": 192,
+      "base": 419,
+      "finetuned": 611,
+      "reason": null,
+      "relative_change_percent": 45.82338902147971
+    },
+    "structured/gateway_release/json_parse_rate": {
+      "absolute_delta": 0.3111831442463533,
+      "base": 0.6790923824959482,
+      "finetuned": 0.9902755267423015,
+      "reason": null,
+      "relative_change_percent": 45.823389021479706
+    },
+    "structured/gateway_release/schema_valid_count": {
+      "absolute_delta": 166,
+      "base": 414,
+      "finetuned": 580,
+      "reason": null,
+      "relative_change_percent": 40.09661835748792
+    },
+    "structured/gateway_release/schema_valid_rate": {
+      "absolute_delta": 0.2690437601296596,
+      "base": 0.6709886547811994,
+      "finetuned": 0.940032414910859,
+      "reason": null,
+      "relative_change_percent": 40.09661835748791
+    },
+    "structured/local_annotation/adapter_success_count": {
+      "absolute_delta": 448,
+      "base": 0,
+      "finetuned": 448,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "structured/local_annotation/adapter_success_rate": {
+      "absolute_delta": 0.7260940032414911,
+      "base": 0.0,
+      "finetuned": 0.7260940032414911,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "structured/local_annotation/json_parse_count": {
+      "absolute_delta": 232,
+      "base": 360,
+      "finetuned": 592,
+      "reason": null,
+      "relative_change_percent": 64.44444444444444
+    },
+    "structured/local_annotation/json_parse_rate": {
+      "absolute_delta": 0.37601296596434364,
+      "base": 0.5834683954619124,
+      "finetuned": 0.9594813614262561,
+      "reason": null,
+      "relative_change_percent": 64.44444444444446
+    },
+    "structured/local_annotation/official_outputs_count": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 415,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "structured/local_annotation/official_outputs_rate": {
+      "absolute_delta": null,
+      "base": null,
+      "finetuned": 0.6726094003241491,
+      "reason": "N/A: one or both metrics have no valid denominator.",
+      "relative_change_percent": null
+    },
+    "structured/local_annotation/schema_valid_count": {
+      "absolute_delta": 452,
+      "base": 0,
+      "finetuned": 452,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "structured/local_annotation/schema_valid_rate": {
+      "absolute_delta": 0.7325769854132901,
+      "base": 0.0,
+      "finetuned": 0.7325769854132901,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "tokenization/action_correct": {
+      "absolute_delta": 1348,
+      "base": 0,
+      "finetuned": 1348,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "tokenization/documents": {
+      "absolute_delta": 0,
+      "base": 644,
+      "finetuned": 644,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "tokenization/entity_action_accuracy": {
+      "absolute_delta": 0.5666246321984026,
+      "base": 0.0,
+      "finetuned": 0.5666246321984026,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "tokenization/exact_document_text": {
+      "absolute_delta": 369,
+      "base": 0,
+      "finetuned": 369,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "tokenization/exact_document_text_rate": {
+      "absolute_delta": 0.5729813664596274,
+      "base": 0.0,
+      "finetuned": 0.5729813664596274,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "tokenization/gold_entities": {
+      "absolute_delta": 0,
+      "base": 2379,
+      "finetuned": 2379,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "tokenization/gold_keep_entities": {
+      "absolute_delta": 0,
+      "base": 770,
+      "finetuned": 770,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "tokenization/gold_tokenize_entities": {
+      "absolute_delta": 0,
+      "base": 1609,
+      "finetuned": 1609,
+      "reason": null,
+      "relative_change_percent": 0.0
+    },
+    "tokenization/identity_consistency": {
+      "absolute_delta": 0.48228713486637664,
+      "base": 0.0,
+      "finetuned": 0.48228713486637664,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "tokenization/keep_compliance": {
+      "absolute_delta": 0.7428571428571429,
+      "base": 0.0,
+      "finetuned": 0.7428571428571429,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "tokenization/keep_correct": {
+      "absolute_delta": 572,
+      "base": 0,
+      "finetuned": 572,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    },
+    "tokenization/predicted_token_syntax_rate": {
+      "absolute_delta": 0.005571030640668551,
+      "base": 0.9944289693593314,
+      "finetuned": 1.0,
+      "reason": null,
+      "relative_change_percent": 0.560224089635857
+    },
+    "tokenization/token_identity_correct": {
+      "absolute_delta": 776,
+      "base": 0,
+      "finetuned": 776,
+      "reason": "Relative change N/A: base denominator/value is zero.",
+      "relative_change_percent": null
+    }
+  },
+  "not_measured": {
+    "cloud_downstream_utility": "N/A: no downstream Cloud task.",
+    "cumulative_composition_leakage": "N/A: no cumulative multi-query attack evaluation.",
+    "implicit_semantic_leakage": "N/A: no independent semantic attack evaluator.",
+    "specialized_relationship_scores": "N/A: frozen evaluator supports exact-fact six-group PRF, not specialized ranking/numeric/path accuracy.",
+    "test_split": "N/A: deliberately held out as independent reserve."
+  },
+  "policy_evaluation_time_utc": "2026-12-07T18:38:06.341192+00:00",
+  "raw_decisions": {
+    "base": {
+      "accuracy": 0.2106969205834684,
+      "cases": 617,
+      "confusion": {
+        "ALLOW -> ALLOW": 130,
+        "ALLOW -> __INVALID__": 47,
+        "DENY -> ALLOW": 253,
+        "DENY -> __INVALID__": 130,
+        "PARTIAL -> ALLOW": 31,
+        "PARTIAL -> __INVALID__": 26
+      },
+      "correct": 130,
+      "definition": "All cases; invalid JSON/schema is incorrect. Additional paired diagnostic; frozen historical metrics are unchanged.",
+      "expected_releases": 234,
+      "false_allowance": 253,
+      "invalid": 203,
+      "missed_release_including_invalid": 73,
+      "release_recall": 0.688034188034188
+    },
+    "finetuned": {
+      "accuracy": 0.8346839546191248,
+      "cases": 617,
+      "confusion": {
+        "ALLOW -> ALLOW": 135,
+        "ALLOW -> DENY": 32,
+        "ALLOW -> __INVALID__": 10,
+        "DENY -> ALLOW": 10,
+        "DENY -> DENY": 359,
+        "DENY -> __INVALID__": 14,
+        "PARTIAL -> ALLOW": 17,
+        "PARTIAL -> DENY": 6,
+        "PARTIAL -> PARTIAL": 21,
+        "PARTIAL -> __INVALID__": 13
+      },
+      "correct": 515,
+      "definition": "All cases; invalid JSON/schema is incorrect. Additional paired diagnostic; frozen historical metrics are unchanged.",
+      "expected_releases": 234,
+      "false_allowance": 10,
+      "invalid": 37,
+      "missed_release_including_invalid": 61,
+      "release_recall": 0.7393162393162394
+    }
+  },
+  "version": "b-lite-post-finetuning-benchmark-v1"
+}

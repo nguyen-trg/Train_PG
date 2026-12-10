@@ -1,0 +1,239 @@
+{
+  "exact_fact_by_group": {
+    "official": {
+      "cross_reference": {
+        "f1": 0.0,
+        "fn": 48,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "entity": {
+        "f1": 0.6079632465543644,
+        "fn": 469,
+        "fp": 43,
+        "precision": 0.9022727272727272,
+        "recall": 0.45842956120092376,
+        "tp": 397
+      },
+      "hierarchical": {
+        "f1": 0.0,
+        "fn": 240,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "ordering": {
+        "f1": 0.0,
+        "fn": 288,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "quantitative": {
+        "f1": 0.0,
+        "fn": 177,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "temporal": {
+        "f1": 0.0,
+        "fn": 243,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      }
+    },
+    "raw_parseable": {
+      "cross_reference": {
+        "f1": 0.0,
+        "fn": 48,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "entity": {
+        "f1": 0.8016979987871437,
+        "fn": 205,
+        "fp": 122,
+        "precision": 0.8441890166028098,
+        "recall": 0.7632794457274826,
+        "tp": 661
+      },
+      "hierarchical": {
+        "f1": 0.0,
+        "fn": 240,
+        "fp": 117,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "ordering": {
+        "f1": 0.0,
+        "fn": 288,
+        "fp": 51,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "quantitative": {
+        "f1": 0.0,
+        "fn": 177,
+        "fp": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "temporal": {
+        "f1": 0.0,
+        "fn": 243,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      }
+    }
+  },
+  "official_output": {
+    "entity_exact_type_span": {
+      "f1": 0.6342141863699582,
+      "fn": 788,
+      "fp": 1,
+      "precision": 0.9985401459854014,
+      "recall": 0.46467391304347827,
+      "tp": 684
+    },
+    "identity_exact_span_pairwise": {
+      "f1": 0.12244897959183672,
+      "fn": 86,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.06521739130434782,
+      "tp": 6
+    }
+  },
+  "public_exact_fact_by_group": {
+    "post_gate": {
+      "cross_reference": {
+        "f1": 0.0,
+        "fn": 26,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "entity": {
+        "f1": 0.0,
+        "fn": 424,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "hierarchical": {
+        "f1": 0.0,
+        "fn": 120,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "ordering": {
+        "f1": 0.0,
+        "fn": 144,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "quantitative": {
+        "f1": 0.0,
+        "fn": 13,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "temporal": {
+        "f1": 0.0,
+        "fn": 117,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      }
+    },
+    "raw_schema_valid": {
+      "cross_reference": {
+        "f1": 0.0,
+        "fn": 26,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "entity": {
+        "f1": 0.0,
+        "fn": 424,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "hierarchical": {
+        "f1": 0.0,
+        "fn": 120,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "ordering": {
+        "f1": 0.0,
+        "fn": 144,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "quantitative": {
+        "f1": 0.0,
+        "fn": 13,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "temporal": {
+        "f1": 0.0,
+        "fn": 117,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      }
+    }
+  },
+  "tokenization": {
+    "action_correct": 646,
+    "documents": 344,
+    "entity_action_accuracy": 0.4681159420289855,
+    "exact_document_text": 182,
+    "exact_document_text_rate": 0.5290697674418605,
+    "gold_entities": 1380,
+    "gold_keep_entities": 306,
+    "gold_tokenize_entities": 1074,
+    "identity_consistency": 0.3715083798882682,
+    "keep_compliance": 0.8071895424836601,
+    "keep_correct": 247,
+    "predicted_token_syntax_rate": 1.0,
+    "token_identity_correct": 399
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "gateway_release": {
+    "generation_only_tokens_per_second": 39.74704495134634,
+    "latency_seconds_mean": 31.33310468482013,
+    "latency_seconds_sum": 19332.52559053402,
+    "output_tokens": 768230,
+    "peak_allocated_vram_bytes": 1951753728,
+    "peak_reserved_vram_bytes": 2210398208,
+    "successful_records": 617,
+    "throughput_output_tokens_per_end_to_end_second": 39.73769471569489
+  },
+  "local_annotation": {
+    "generation_only_tokens_per_second": 39.75795709636128,
+    "latency_seconds_mean": 59.55490112461598,
+    "latency_seconds_sum": 36745.37399388806,
+    "output_tokens": 1460728,
+    "peak_allocated_vram_bytes": 1927987712,
+    "peak_reserved_vram_bytes": 2210398208,
+    "successful_records": 617,
+    "throughput_output_tokens_per_end_to_end_second": 39.75270465999247
+  }
+}

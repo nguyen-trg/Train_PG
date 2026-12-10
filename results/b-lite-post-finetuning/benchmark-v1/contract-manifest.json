@@ -1,0 +1,73 @@
+{
+  "baseline_freeze_sha256": "37478cbdd423f31903ad37d0076b9bb6f1044ae9a6df18652481c4b97329f529",
+  "clock_source": "historical base benchmark freeze; never replace with current time",
+  "configuration": {
+    "batch_size": 1,
+    "device": "cuda",
+    "do_sample": false,
+    "enable_thinking": false,
+    "eos_token_id": [
+      248044,
+      248046
+    ],
+    "license_expected": "apache-2.0",
+    "max_input_tokens": 6144,
+    "max_new_tokens_by_task": {
+      "gateway_release": 5120,
+      "local_annotation": 6144
+    },
+    "model_id": "Qwen/Qwen3.5-0.8B",
+    "model_path": "models/qwen3.5-0.8b",
+    "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "pad_token_id": 248046,
+    "precision": "float16",
+    "seed": 61201
+  },
+  "created_at_utc": "2026-12-09T15:11:50.650506+00:00",
+  "files_sha256": {
+    "results/architecture-b-lite-full/baseline-v1/contract-manifest.json": "ae71f7a3b9ffaf4d158eda4b6b61eac0ab179f0f1469e271e9b2ebfecbfe2bfa",
+    "results/architecture-b-lite-full/baseline-v1/evaluation/evaluation-manifest.json": "f8dd9f43f70a45279ad997b6a440f3216f9914892a7a54e867cddc71be732d48",
+    "results/architecture-b-lite-full/baseline-v1/freeze-manifest.json": "37478cbdd423f31903ad37d0076b9bb6f1044ae9a6df18652481c4b97329f529",
+    "results/architecture-b-lite-full/baseline-v1/freeze-seal.json": "308fb816905dcd7914328d09fbefd163e5882ee03694ea7ed0341e17931e82f3",
+    "results/architecture-b-lite-full/baseline-v1/inference-inputs.jsonl": "95f207f940d59a48edd09fa77d40b644b0f9416e989bab50342e43b5289f5aaa",
+    "results/architecture-b-lite-full/baseline-v1/input-token-audit.json": "516a8dc0221fcf94aba2c853a0d240cfc7b3dbb1e191d6a1ccc416fe0103dcaf",
+    "results/architecture-b-lite-full/baseline-v1/merged/merge-manifest.json": "d16ae7efd73340328628367b857f1354427f2ff257cf87b7a582901efe64a3b3",
+    "results/b-lite-full-training/full-v1/adapters/final/adapter_config.json": "5a028f2e3a93ca2dd260462393f2fc49865edfea7807c04917b44ff038e5a9ff",
+    "results/b-lite-full-training/full-v1/adapters/final/adapter_model.safetensors": "963fd4e1fd3e873245f2317da5e21d921fbc2d24ce7f9b0bc27b99b7762a09b8",
+    "results/b-lite-full-training/full-v1/adapters/final/manifest.json": "73365f5a4def0c78281e3ae1ec9076ba857edccc7a0dde754c2521b00cdb206d",
+    "results/b-lite-full-training/full-v1/checkpoint-comparison.json": "77b2bdd6ba51291f49a8fb41eee7baf793bba121b261c4b5094ffe868fc5f2fb",
+    "results/b-lite-full-training/full-v1/checkpoint-registry.json": "dd3a7a1a43e04be5b03509a3ea8e6ef1ee2f77b3a107ae72f76803508dae9df7",
+    "results/b-lite-full-training/full-v1/contract-seal.json": "e8dd0842589004bb9f3c6d7d161613aa7b0e843e460f12dd591988cb1fa8b50f",
+    "results/b-lite-full-training/full-v1/final-selection-seal.json": "43b76c1df7b154e0f1cf3259bd6f0d464e8082d6eace464b45a9f8f69fea36f0",
+    "results/b-lite-full-training/full-v1/run-contract.json": "b0af8a4aa16aa77933bee7eddadcc3544842dcaa166cfdb730d059963914d5b8",
+    "results/b-lite-full-training/full-v1/training-manifest.json": "7190cfc0f7efcb0271b99e639a8c56d22da6aab7ffcec89dbb9ea926d1756cc1",
+    "scripts/b_lite_post_benchmark.py": "56ef3f041f40a7f861a2566f0e2ba73d2950243cdeee5411809fae574a9f4329",
+    "scripts/b_lite_post_comparison.py": "fb63ac21f98578cd57d6e5e2fa2f8b24b1e99bc755f645d52791ae1c24ebf4e8",
+    "scripts/run_b_lite_post_benchmark.sh": "ddad10d982760e803d193ed8b3065f7dfcfa44bc777b08ea055308a499934143",
+    "tests/test_b_lite_post_benchmark.py": "fa390c522803605adc70f8b48a36378010037ba60001fbb1c45930e55505c1ca"
+  },
+  "final_adapter": {
+    "benchmark_executed": false,
+    "best_loss_checkpoint": "checkpoint-1290",
+    "comparison_sha256": "77b2bdd6ba51291f49a8fb41eee7baf793bba121b261c4b5094ffe868fc5f2fb",
+    "files_sha256": {
+      "adapter_config.json": "5a028f2e3a93ca2dd260462393f2fc49865edfea7807c04917b44ff038e5a9ff",
+      "adapter_model.safetensors": "963fd4e1fd3e873245f2317da5e21d921fbc2d24ce7f9b0bc27b99b7762a09b8"
+    },
+    "model_id": "Qwen/Qwen3.5-0.8B",
+    "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "public_release_status": "BLOCKED_TRUSTED_RUNTIME_VERIFIER",
+    "run_contract_sha256": "b0af8a4aa16aa77933bee7eddadcc3544842dcaa166cfdb730d059963914d5b8",
+    "selected_checkpoint": "checkpoint-1290",
+    "status": "FINAL_ADAPTER_SELECTED",
+    "training_manifest_sha256": "7190cfc0f7efcb0271b99e639a8c56d22da6aab7ffcec89dbb9ea926d1756cc1",
+    "version": "b-lite-full-qlora-v1"
+  },
+  "only_experimental_change": "FP16 final adapter loaded and active on identical FP16 frozen base",
+  "peft_version": "0.22.0",
+  "policy_evaluation_time_utc": "2026-12-07T18:38:06.341192+00:00",
+  "shard_count": 16,
+  "training_or_test_executed": false,
+  "trusted_evidence_supplied": false,
+  "version": "b-lite-post-finetuning-benchmark-v1"
+}

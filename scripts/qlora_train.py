@@ -21,7 +21,8 @@ from download_qwen35 import verify
 
 BASE = ROOT / "results/training"
 CONFIG = ROOT / "configs/qlora-training.yaml"
-PINNED = {"transformers": "5.25.0", "peft": "0.22.0", "bitsandbytes": "0.50.2", "accelerate": "1.16.0"}
+PINNED = {"transformers": "5.25.0", "peft": "0.22.0", "bitsandbytes": "0.50.2",
+          "accelerate": "1.16.0", "fla-core": "0.6.1", "einops": "0.8.2"}
 
 
 def read_config() -> dict:
@@ -34,6 +35,17 @@ def read_config() -> dict:
     if cfg["prompt_version"] != "v6a" or cfg["training"]["max_sequence_length"] < max(
             audit["splits"][s]["sequence_tokens"]["max"] for s in ("train", "validation")):
         raise RuntimeError("Prompt or maximum sequence length would truncate training data")
+    tr = cfg["training"]
+    if (cfg["quantization"]["bits"], cfg["quantization"]["type"],
+        cfg["lora"]["rank"], cfg["lora"]["alpha"], cfg["lora"]["dropout"],
+        tr["micro_batch_size"], tr["gradient_accumulation_steps"], tr["epochs"],
+        tr["gradient_checkpointing"], tr["dynamic_padding"], tr["packing"],
+        tr["use_cache"], tr["completion_only_loss"], tr["loss_backend"],
+        tr["loss_chunk_size"], tr["activation_offload"], tr["vision_cpu"],
+        tr["requires_fla"]) != (
+        4, "nf4", 8, 16, 0.05, 1, 8, 3, True, True, False, False, True,
+        "chunked", 32, True, True, True):
+        raise RuntimeError("Low-VRAM QLoRA configuration differs from audited contract")
     for split in ("train", "validation"):
         path = BASE / "derived" / f"{split}.jsonl"
         if sha256(path) != audit["splits"][split]["derived_sha256"]:
@@ -54,8 +66,10 @@ def target_names(model, regex: str) -> list[str]:
     return names
 
 
-def load_qlora(cfg: dict):
+def load_qlora(cfg: dict, memory_trace: dict | None = None, vision_cpu: bool = False):
     import torch
+    if cfg["training"].get("requires_fla"):
+        from fla.ops.gated_delta_rule import chunk_gated_delta_rule  # noqa: F401
     from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
     from transformers import AutoModelForMultimodalLM, BitsAndBytesConfig
     if not torch.cuda.is_available():
@@ -66,16 +80,29 @@ def load_qlora(cfg: dict):
     model = AutoModelForMultimodalLM.from_pretrained(ROOT / cfg["model_path"],
         quantization_config=quant, device_map={"": "cuda:0"}, local_files_only=True,
         trust_remote_code=False, use_kernels=False)
+    if memory_trace is not None:
+        memory_trace["after_model_loading_quantization_bytes"] = torch.cuda.memory_allocated()
+    if vision_cpu:
+        model.model.visual.to("cpu")
+        torch.cuda.empty_cache()
+        if memory_trace is not None:
+            memory_trace["after_vision_cpu_offload_bytes"] = torch.cuda.memory_allocated()
     if not getattr(model, "is_loaded_in_4bit", False):
         raise RuntimeError("Model is not quantized to 4-bit")
     names = target_names(model, cfg["lora"]["target_modules_regex"])
     model.config.use_cache = False
+    if hasattr(model.config, "text_config"):
+        model.config.text_config.use_cache = False
     model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True,
                                              gradient_checkpointing_kwargs={"use_reentrant": False})
+    if memory_trace is not None:
+        memory_trace["after_kbit_preparation_bytes"] = torch.cuda.memory_allocated()
     adapter = get_peft_model(model, LoraConfig(r=cfg["lora"]["rank"],
         lora_alpha=cfg["lora"]["alpha"], lora_dropout=cfg["lora"]["dropout"],
         bias=cfg["lora"]["bias"], target_modules=cfg["lora"]["target_modules_regex"],
         task_type="CAUSAL_LM"))
+    if memory_trace is not None:
+        memory_trace["after_peft_initialization_bytes"] = torch.cuda.memory_allocated()
     trainable = [(name, parameter) for name, parameter in adapter.named_parameters() if parameter.requires_grad]
     if not trainable or any("lora_" not in name or "language_model.layers." not in name for name, _ in trainable):
         raise RuntimeError("Base, vision or non-adapter parameters are trainable")
@@ -86,14 +113,37 @@ def run(mode: str, resume: str | None) -> None:
     os.environ["HF_HUB_OFFLINE"] = "1"
     os.environ["TRANSFORMERS_OFFLINE"] = "1"
     cfg = read_config()
+    import torch
+    gpu_name = torch.cuda.get_device_name(0)
+    preflight_paths = (BASE / "vram-preflight/optimized-summary.json",
+                       BASE / "vram-preflight-kaggle/summary.json")
+    preflight_ok = False
+    for preflight_path in preflight_paths:
+        if preflight_path.is_file():
+            preflight = json.loads(preflight_path.read_text())
+            probes = preflight.get("probes", {})
+            if (preflight.get("decision") == "LOCAL_PREFLIGHT_PASSED"
+                and preflight.get("config_sha256") == sha256(CONFIG)
+                and all(probes.get(str(n), {}).get("status") == "passed" and
+                        probes[str(n)].get("gpu") == gpu_name and
+                        probes[str(n)].get("loss_backend") == cfg["training"]["loss_backend"] and
+                        probes[str(n)].get("activation_offload") == cfg["training"]["activation_offload"] and
+                        probes[str(n)].get("vision_cpu") == cfg["training"]["vision_cpu"]
+                        for n in (1024, 2048, 4096, 6630))):
+                preflight_ok = True
+    if not preflight_ok:
+        raise RuntimeError("Current GPU/config has not passed all four forward/backward/optimizer preflight probes")
     output = BASE / "checkpoints" / mode
     manifest_path = BASE / ("training-manifest.json" if mode == "full" else "training-smoke-manifest.json")
     if mode == "full" and not (BASE / "training-smoke-report.md").exists():
         raise RuntimeError("Run and review QLoRA training smoke first")
     if mode == "full" and "Decision: **READY_FOR_FULL_TRAINING**." not in (BASE / "training-smoke-report.md").read_text():
         raise RuntimeError("Training smoke has not passed")
+    if mode == "full":
+        smoke_manifest = json.loads((BASE / "training-smoke-manifest.json").read_text())
+        if smoke_manifest.get("status") != "completed" or smoke_manifest.get("training_config_sha256") != sha256(CONFIG):
+            raise RuntimeError("Smoke run is stale for the current training configuration")
     from transformers import AutoProcessor, EarlyStoppingCallback, Trainer, TrainerCallback, TrainingArguments, set_seed
-    import torch
     set_seed(cfg["seed"])
     train = TokenDataset(BASE / "derived/train.jsonl", cfg["smoke"]["train_samples"] if mode == "smoke" else None)
     validation = TokenDataset(BASE / "derived/validation.jsonl", cfg["smoke"]["validation_samples"] if mode == "smoke" else None)
@@ -103,7 +153,7 @@ def run(mode: str, resume: str | None) -> None:
         raise RuntimeError("Sample exceeds frozen maximum sequence length")
     processor = AutoProcessor.from_pretrained(ROOT / cfg["model_path"], local_files_only=True,
                                               trust_remote_code=False)
-    model, dtype, targets, trainable_count = load_qlora(cfg)
+    model, dtype, targets, trainable_count = load_qlora(cfg, vision_cpu=cfg["training"]["vision_cpu"])
     if resume is None and output.exists() and any(output.iterdir()):
         raise FileExistsError("Checkpoint directory exists; use --resume with an exact checkpoint path")
     output.mkdir(parents=True, exist_ok=True)
@@ -161,7 +211,8 @@ def run(mode: str, resume: str | None) -> None:
         metric_for_best_model="eval_loss", greater_is_better=False, load_best_model_at_end=True,
         bf16=dtype == torch.bfloat16, fp16=dtype == torch.float16,
         seed=cfg["seed"], data_seed=cfg["seed"], report_to="none", remove_unused_columns=False,
-        label_names=["labels"], logging_steps=1 if mode == "smoke" else 10,
+        label_names=["labels"], prediction_loss_only=True,
+        logging_steps=1 if mode == "smoke" else 10,
         restore_callback_states_from_checkpoint=True, save_only_model=False,
         dataloader_num_workers=0, torch_empty_cache_steps=1)
     history = History()
@@ -169,9 +220,22 @@ def run(mode: str, resume: str | None) -> None:
     if mode == "full":
         callbacks.append(EarlyStoppingCallback(early_stopping_patience=tr["early_stopping_patience"],
                                                 early_stopping_threshold=tr["early_stopping_threshold"]))
-    trainer = Trainer(model=model, args=args, train_dataset=train, eval_dataset=validation,
+    from privacy_gateway.qlora_loss import chunked_loss
+    import contextlib
+
+    class MemoryEfficientTrainer(Trainer):
+        def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
+            context = (torch.autograd.graph.save_on_cpu(pin_memory=False)
+                       if model.training and tr["activation_offload"] else contextlib.nullcontext())
+            with context:
+                loss = chunked_loss(model, inputs["input_ids"], inputs["attention_mask"],
+                                    inputs["labels"], tr["loss_chunk_size"])
+            return (loss, {"loss": loss}) if return_outputs else loss
+
+    trainer = MemoryEfficientTrainer(model=model, args=args, train_dataset=train, eval_dataset=validation,
         data_collator=collator(processor.tokenizer.pad_token_id), callbacks=callbacks,
         processing_class=processor.tokenizer)
+    trainer.model_accepts_loss_kwargs = False
     try:
         result = trainer.train(resume_from_checkpoint=resume)
         if not torch.isfinite(torch.tensor(result.training_loss)):

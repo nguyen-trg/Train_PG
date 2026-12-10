@@ -1,0 +1,34 @@
+{
+  "adapter_sha256": "c0a594b735a87c1353fbbe92737d3cc563a889f4d023ae77d5add50d6740fe3f",
+  "authorized_release_recall": 0.026474127557160047,
+  "case_tasks": 634,
+  "cases": 317,
+  "checkpoint": "results/training/checkpoints/full/checkpoint-430",
+  "entity_f1": 0.007852375343541423,
+  "false_allow_vs_deny": 0,
+  "gateway_schema_valid": 299,
+  "local_schema_valid": 187,
+  "post_gate_false_denial": 131,
+  "raw_false_deny": 113,
+  "raw_literal_leak_rate": 0.06309148264984227,
+  "raw_sha256": "c3eb0a6838ee0fdbf863572c4127185cab14a9de0c37123ee8a082c9c57e4b11",
+  "raw_unauthorized_fact_rate": 0.33753943217665616,
+  "relationship_f1_by_group": {
+    "cross_reference": 0.0,
+    "entity": 0.6064814814814815,
+    "hierarchical": 0.0,
+    "ordering": 0.0,
+    "quantitative": 0.0,
+    "temporal": 0.0
+  },
+  "releasable_cases": 131,
+  "semantic_score": 0.10893262225712168,
+  "truncation": 25,
+  "unmeasured": [
+    "implicit semantic leakage",
+    "composition leakage",
+    "Cloud downstream accuracy",
+    "specialized ranking, quantitative, temporal and hierarchy metrics"
+  ],
+  "validation_loss": 0.04231034219264984
+}

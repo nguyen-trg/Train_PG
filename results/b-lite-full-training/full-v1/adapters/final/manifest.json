@@ -1,0 +1,17 @@
+{
+  "benchmark_executed": false,
+  "best_loss_checkpoint": "checkpoint-1290",
+  "comparison_sha256": "77b2bdd6ba51291f49a8fb41eee7baf793bba121b261c4b5094ffe868fc5f2fb",
+  "files_sha256": {
+    "adapter_config.json": "5a028f2e3a93ca2dd260462393f2fc49865edfea7807c04917b44ff038e5a9ff",
+    "adapter_model.safetensors": "963fd4e1fd3e873245f2317da5e21d921fbc2d24ce7f9b0bc27b99b7762a09b8"
+  },
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "public_release_status": "BLOCKED_TRUSTED_RUNTIME_VERIFIER",
+  "run_contract_sha256": "b0af8a4aa16aa77933bee7eddadcc3544842dcaa166cfdb730d059963914d5b8",
+  "selected_checkpoint": "checkpoint-1290",
+  "status": "FINAL_ADAPTER_SELECTED",
+  "training_manifest_sha256": "7190cfc0f7efcb0271b99e639a8c56d22da6aab7ffcec89dbb9ea926d1756cc1",
+  "version": "b-lite-full-qlora-v1"
+}

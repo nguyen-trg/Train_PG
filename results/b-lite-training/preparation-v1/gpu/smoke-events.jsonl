@@ -1,0 +1,12 @@
+{"step": 1, "gradient_checked_steps": 1, "peak_vram_bytes": 2283865088, "loss": 0.8375039100646973, "grad_norm": 4.07791805267334, "learning_rate": 0.0, "epoch": 0.125}
+{"step": 2, "gradient_checked_steps": 2, "peak_vram_bytes": 2283865088, "loss": 0.842330813407898, "grad_norm": 4.187510967254639, "learning_rate": 0.0001, "epoch": 0.25}
+{"step": 3, "gradient_checked_steps": 3, "peak_vram_bytes": 2283865088, "loss": 0.48175662755966187, "grad_norm": 1.781115174293518, "learning_rate": 9.504844339512095e-05, "epoch": 0.375}
+{"step": 4, "gradient_checked_steps": 4, "peak_vram_bytes": 2283865088, "loss": 0.566429615020752, "grad_norm": 4.2958760261535645, "learning_rate": 8.117449009293668e-05, "epoch": 0.5}
+{"step": 4, "gradient_checked_steps": 4, "peak_vram_bytes": 2283865088, "eval_loss": 0.2980722188949585, "eval_runtime": 31.7828, "eval_samples_per_second": 1.007, "eval_steps_per_second": 1.007, "epoch": 0.5}
+{"step": 4, "gradient_checked_steps": 4, "peak_vram_bytes": 2283865088, "train_runtime": 133.275, "train_samples_per_second": 0.24, "train_steps_per_second": 0.03, "total_flos": 276217561686528.0, "train_loss": 0.6820052415132523, "epoch": 0.5}
+{"step": 5, "gradient_checked_steps": 1, "peak_vram_bytes": 3615051264, "loss": 0.31057673692703247, "grad_norm": 1.740256667137146, "learning_rate": 6.112604669781572e-05, "epoch": 0.625}
+{"step": 6, "gradient_checked_steps": 2, "peak_vram_bytes": 3615051264, "loss": 0.34644943475723267, "grad_norm": 2.026688575744629, "learning_rate": 3.887395330218429e-05, "epoch": 0.75}
+{"step": 7, "gradient_checked_steps": 3, "peak_vram_bytes": 3615051264, "loss": 0.19771990180015564, "grad_norm": 0.8301841616630554, "learning_rate": 1.8825509907063327e-05, "epoch": 0.875}
+{"step": 8, "gradient_checked_steps": 4, "peak_vram_bytes": 3615051264, "loss": 0.21315732598304749, "grad_norm": 1.6429755687713623, "learning_rate": 4.951556604879048e-06, "epoch": 1.0}
+{"step": 8, "gradient_checked_steps": 4, "peak_vram_bytes": 3615051264, "eval_loss": 0.1874454766511917, "eval_runtime": 31.877, "eval_samples_per_second": 1.004, "eval_steps_per_second": 1.004, "epoch": 1.0}
+{"step": 8, "gradient_checked_steps": 4, "peak_vram_bytes": 3615051264, "train_runtime": 134.6348, "train_samples_per_second": 0.238, "train_steps_per_second": 0.03, "total_flos": 552709794104832.0, "train_loss": 0.26697584986686707, "epoch": 1.0}

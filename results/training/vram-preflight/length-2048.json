@@ -1,0 +1,21 @@
+{
+  "config_sha256": "1d1bdd1febbaf3b7538ef40f1f2c3466e73c737ce1331c095ead9f396d46a7ce",
+  "cuda_total_bytes": 3953393664,
+  "dtype": "torch.bfloat16",
+  "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 1.89 GiB. GPU 0 has a total capacity of 3.68 GiB of which 158.81 MiB is free. Including non-PyTorch memory, this process has 3.51 GiB memory in use. Of the allocated memory 3.37 GiB is allocated by PyTorch, and 49.31 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "length": 2048,
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "peak_allocated_bytes": 3622617600,
+  "peak_reserved_bytes": 3665821696,
+  "probe_source": {
+    "completion_tokens": 256,
+    "type": "synthetic_memory_probe"
+  },
+  "quantization": "NF4 double quantization",
+  "status": "failed",
+  "target_modules": 186,
+  "total_seconds": 3.063837663998129,
+  "traceback": "e \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/peft/tuners/tuners_utils.py\", line 370, in forward\n    return self.model(*args, **kwargs)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *args, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/transformers/utils/deprecation.py\", line 178, in wrapped_func\n    return func(*args, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py\", line 1936, in forward\n    loss = self.loss_function(\n        logits=logits, labels=labels, vocab_size=self.config.text_config.vocab_size, **kwargs\n    )\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/transformers/loss/loss_utils.py\", line 73, in ForCausalLMLoss\n    loss = fixed_cross_entropy(logits, shift_labels, num_items_in_batch, ignore_index, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/transformers/loss/loss_utils.py\", line 43, in fixed_cross_entropy\n    loss = nn.functional.cross_entropy(source, target, ignore_index=ignore_index, reduction=reduction)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/functional.py\", line 3561, in cross_entropy\n    return torch._C._nn.cross_entropy_loss(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        input,\n        ^^^^^^\n    ...<5 lines>...\n        label_smoothing,\n        ^^^^^^^^^^^^^^^^\n    )\n    ^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.89 GiB. GPU 0 has a total capacity of 3.68 GiB of which 158.81 MiB is free. Including non-PyTorch memory, this process has 3.51 GiB memory in use. Of the allocated memory 3.37 GiB is allocated by PyTorch, and 49.31 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.\n",
+  "trainable_parameters": 5411328
+}

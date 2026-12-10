@@ -1,0 +1,11 @@
+{
+  "benchmark_used": false,
+  "decision": "BLOCKED",
+  "full_training_started": false,
+  "public_release_status": "BLOCKED_TRUSTED_RUNTIME_VERIFIER",
+  "reasons": [
+    "memory_preflight: not_run",
+    "training_smoke: not_run",
+    "tiny_overfit: not_run"
+  ]
+}

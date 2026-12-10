@@ -1,0 +1,10 @@
+{
+  "chunked_loss": 0.31546810269355774,
+  "compared_gradient_tensors": 372,
+  "eos_label_preserved": true,
+  "loss_abs_diff": 2.682209014892578e-07,
+  "max_adapter_gradient_abs_diff": 0.0018161088228225708,
+  "prompt_labels_masked": true,
+  "status": "passed",
+  "stock_loss": 0.31546783447265625
+}

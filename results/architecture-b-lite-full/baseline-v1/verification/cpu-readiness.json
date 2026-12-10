@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_CPU_COMPATIBLE_GPU_NOT_RUN",
+  "cpu_tests": {
+    "tests": 212,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "freeze_sha256": "37478cbdd423f31903ad37d0076b9bb6f1044ae9a6df18652481c4b97329f529",
+  "contract_sha256": "ae71f7a3b9ffaf4d158eda4b6b61eac0ab179f0f1469e271e9b2ebfecbfe2bfa",
+  "cpu_suite_sha256": "c465c1098940e1d1496bb63b31f71fd975c5f400c8c9d83b6775601cec587604",
+  "source_artifacts_unchanged": 96,
+  "case_tasks": 1234,
+  "gpu_inference_run": false,
+  "public_release_status": "BLOCKED_TRUSTED_RUNTIME_VERIFIER"
+}

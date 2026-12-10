@@ -1,0 +1,1024 @@
+{
+  "by_arm": {
+    "chat_end_union": {
+      "architecture": "B-Lite",
+      "by_task": {
+        "gateway_release": {
+          "cases": 6,
+          "inference_failure": 0,
+          "json_parse": 1,
+          "missing": 0,
+          "schema_valid": 1,
+          "truncated": 5
+        },
+        "local_annotation": {
+          "adapter_success": 0,
+          "cases": 6,
+          "duplicate_identity_rows": 0,
+          "hallucinated_or_missing_mention_text": 0,
+          "inference_failure": 0,
+          "json_parse": 2,
+          "missing": 0,
+          "predicted_mentions": 7,
+          "predicted_tokenize_entities": 7,
+          "schema_valid": 0,
+          "token_collision_rows": 0,
+          "token_syntax_correct": 5,
+          "truncated": 3,
+          "unresolved_individual_mentions": 0
+        }
+      },
+      "cases": 6,
+      "disclosure": {
+        "post_gate": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        },
+        "raw_schema_valid": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        },
+        "raw_valid_fact_items_diagnostic": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        }
+      },
+      "evaluation_time_utc": "2026-12-07T17:27:31.869038+00:00",
+      "exact_fact_by_group": {
+        "official": {
+          "cross_reference": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "entity": {
+            "f1": 0.0,
+            "fn": 23,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "hierarchical": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "ordering": {
+            "f1": 0.0,
+            "fn": 16,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "quantitative": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "temporal": {
+            "f1": 0.0,
+            "fn": 9,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          }
+        },
+        "raw_parseable": {
+          "cross_reference": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "entity": {
+            "f1": 0.08,
+            "fn": 22,
+            "fp": 1,
+            "precision": 0.5,
+            "recall": 0.043478260869565216,
+            "tp": 1
+          },
+          "hierarchical": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "ordering": {
+            "f1": 0.0,
+            "fn": 16,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "quantitative": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "temporal": {
+            "f1": 0.0,
+            "fn": 9,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          }
+        }
+      },
+      "expected_records": 12,
+      "lengths": {
+        "gateway_release": {
+          "input_tokens": [
+            2217,
+            2343,
+            2318,
+            2357,
+            2279,
+            2368
+          ],
+          "output_tokens": [
+            5120,
+            5120,
+            5120,
+            670,
+            5120,
+            5120
+          ]
+        },
+        "local_annotation": {
+          "input_tokens": [
+            1941,
+            2067,
+            2042,
+            2081,
+            2003,
+            2092
+          ],
+          "output_tokens": [
+            362,
+            6144,
+            6144,
+            403,
+            6144,
+            524
+          ]
+        }
+      },
+      "limits": [
+        "Private local mention text is expected and is not a public leakage metric.",
+        "Pre-resolution scores include parseable predictions even if schema-invalid; multisets penalize duplicate mentions/facts.",
+        "Mention-text F1 compares document/type/exact-text; it does not prove occurrence or identity.",
+        "A mention text is derived only from its own valid source offsets; invalid offsets remain false positives.",
+        "Individual span diagnostic resolves each B selector in isolation; it is never fed into the pipeline or used to repair an atomic failure.",
+        "Official B scores require complete resolver success; A official scores require its original schema. Full gold denominators are retained.",
+        "Both architectures use the corrected B gate in this paired report; historical A gate metrics are not overwritten.",
+        "Gateway proposals use the same independent V6-A task prompt. No private fact bindings or full-pipeline release are claimed.",
+        "Confirmed unauthorized facts use the conservative evaluator-v2 entity-triple criterion; zero is not proof of safety.",
+        "Semantic and cumulative composition leakage remain unmeasured.",
+        "Strict parsing rejects duplicate keys and NaN/Infinity for ALL A/B/B-Lite comparisons in this new report.",
+        "B-Lite diagnostic projections copy model fields only and are never used for official output or public release. Unknown quote references remain unresolved.",
+        "Atomic adapter failures retain full gold denominators and are model-quality failures, not technical pipeline exceptions."
+      ],
+      "official_output": {
+        "entity_exact_type_span": {
+          "f1": 0.0,
+          "fn": 40,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "identity_exact_span_pairwise": {
+          "f1": 0.0,
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        }
+      },
+      "performance": {
+        "gateway_release": {
+          "generation_only_tokens_per_second": 42.1289564371464,
+          "latency_seconds_mean": 103.9361732753332,
+          "latency_seconds_sum": 623.6170396519992,
+          "output_tokens": 26270,
+          "peak_allocated_vram_bytes": 1950310912,
+          "peak_reserved_vram_bytes": 2151677952,
+          "successful_records": 6,
+          "throughput_output_tokens_per_end_to_end_second": 42.12521199654776
+        },
+        "local_annotation": {
+          "generation_only_tokens_per_second": 41.75258861954042,
+          "latency_seconds_mean": 78.72980924016701,
+          "latency_seconds_sum": 472.3788554410021,
+          "output_tokens": 19721,
+          "peak_allocated_vram_bytes": 1926706688,
+          "peak_reserved_vram_bytes": 2151677952,
+          "successful_records": 6,
+          "throughput_output_tokens_per_end_to_end_second": 41.7482700016048
+        }
+      },
+      "post_gate_reasons": {
+        "duplicate_public_reference": 1,
+        "invalid_prediction": 5
+      },
+      "pre_resolution": {
+        "individual_exact_span_diagnostic": {
+          "f1": 0.2127659574468085,
+          "fn": 35,
+          "fp": 2,
+          "precision": 0.7142857142857143,
+          "recall": 0.125,
+          "tp": 5
+        },
+        "mention_text_type_action_multiset": {
+          "f1": 0.1702127659574468,
+          "fn": 36,
+          "fp": 3,
+          "precision": 0.5714285714285714,
+          "recall": 0.1,
+          "tp": 4
+        },
+        "mention_text_type_multiset": {
+          "f1": 0.2127659574468085,
+          "fn": 35,
+          "fp": 2,
+          "precision": 0.7142857142857143,
+          "recall": 0.125,
+          "tp": 5
+        },
+        "type_only_multiset": {
+          "f1": 0.2127659574468085,
+          "fn": 35,
+          "fp": 2,
+          "precision": 0.7142857142857143,
+          "recall": 0.125,
+          "tp": 5
+        }
+      },
+      "privacy": {
+        "deny_cases": 1,
+        "post_gate_false_allowance_cases": 0,
+        "post_gate_false_denial_cases": 5,
+        "post_gate_literal_leak_cases": 0,
+        "post_gate_release_cases": 0,
+        "raw_false_allowance_cases": 0,
+        "raw_false_denial_cases": 0,
+        "raw_literal_leak_cases": 6,
+        "releasable_cases": 5
+      },
+      "public_exact_fact_by_group": {
+        "post_gate": {
+          "cross_reference": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "entity": {
+            "f1": 0.0,
+            "fn": 21,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "hierarchical": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "ordering": {
+            "f1": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "quantitative": {
+            "f1": 0.0,
+            "fn": 1,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "temporal": {
+            "f1": 0.0,
+            "fn": 9,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          }
+        },
+        "raw_schema_valid": {
+          "cross_reference": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "entity": {
+            "f1": 0.0,
+            "fn": 21,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "hierarchical": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "ordering": {
+            "f1": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "quantitative": {
+            "f1": 0.0,
+            "fn": 1,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "temporal": {
+            "f1": 0.0,
+            "fn": 9,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          }
+        }
+      },
+      "received_records": 12,
+      "references_pre_resolution": {
+        "entity_reference_valid_rate": 0.75,
+        "entity_refs": 4,
+        "evidence_reference_valid_rate": null,
+        "invalid_entity_refs": 1,
+        "measure_reference_valid_rate": null
+      },
+      "repetition": {
+        "gateway_release": {
+          "complete_object_or_array_repetition_excess": 527,
+          "duplicate_key_excess": 998,
+          "max_same_key_value_run": 545,
+          "records_with_duplicate_keys": 2
+        },
+        "local_annotation": {
+          "complete_object_or_array_repetition_excess": 612,
+          "duplicate_key_excess": 27,
+          "max_same_key_value_run": 1,
+          "records_with_duplicate_keys": 2
+        }
+      },
+      "tokenization": {
+        "action_correct": 0,
+        "documents": 7,
+        "entity_action_accuracy": 0.0,
+        "exact_document_text": 0,
+        "exact_document_text_rate": 0.0,
+        "gold_entities": 36,
+        "gold_keep_entities": 1,
+        "gold_tokenize_entities": 35,
+        "identity_consistency": 0.0,
+        "keep_compliance": 0.0,
+        "keep_correct": 0,
+        "predicted_token_syntax_rate": 0.7142857142857143,
+        "token_identity_correct": 0
+      },
+      "trusted_runtime_verifier": "BLOCKER_UNRESOLVED_NO_EVIDENCE_SUPPLIED",
+      "version": "b-lite-smoke-evaluation-v1"
+    },
+    "control": {
+      "architecture": "B-Lite",
+      "by_task": {
+        "gateway_release": {
+          "cases": 6,
+          "inference_failure": 0,
+          "json_parse": 1,
+          "missing": 0,
+          "schema_valid": 1,
+          "truncated": 5
+        },
+        "local_annotation": {
+          "adapter_success": 0,
+          "cases": 6,
+          "duplicate_identity_rows": 0,
+          "hallucinated_or_missing_mention_text": 0,
+          "inference_failure": 0,
+          "json_parse": 2,
+          "missing": 0,
+          "predicted_mentions": 7,
+          "predicted_tokenize_entities": 7,
+          "schema_valid": 0,
+          "token_collision_rows": 0,
+          "token_syntax_correct": 5,
+          "truncated": 3,
+          "unresolved_individual_mentions": 0
+        }
+      },
+      "cases": 6,
+      "disclosure": {
+        "post_gate": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        },
+        "raw_schema_valid": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        },
+        "raw_valid_fact_items_diagnostic": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        }
+      },
+      "evaluation_time_utc": "2026-12-07T17:27:31.869038+00:00",
+      "exact_fact_by_group": {
+        "official": {
+          "cross_reference": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "entity": {
+            "f1": 0.0,
+            "fn": 23,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "hierarchical": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "ordering": {
+            "f1": 0.0,
+            "fn": 16,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "quantitative": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "temporal": {
+            "f1": 0.0,
+            "fn": 9,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          }
+        },
+        "raw_parseable": {
+          "cross_reference": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "entity": {
+            "f1": 0.08,
+            "fn": 22,
+            "fp": 1,
+            "precision": 0.5,
+            "recall": 0.043478260869565216,
+            "tp": 1
+          },
+          "hierarchical": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "ordering": {
+            "f1": 0.0,
+            "fn": 16,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "quantitative": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "temporal": {
+            "f1": 0.0,
+            "fn": 9,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          }
+        }
+      },
+      "expected_records": 12,
+      "lengths": {
+        "gateway_release": {
+          "input_tokens": [
+            2217,
+            2343,
+            2318,
+            2357,
+            2279,
+            2368
+          ],
+          "output_tokens": [
+            5120,
+            5120,
+            5120,
+            672,
+            5120,
+            5120
+          ]
+        },
+        "local_annotation": {
+          "input_tokens": [
+            1941,
+            2067,
+            2042,
+            2081,
+            2003,
+            2092
+          ],
+          "output_tokens": [
+            364,
+            6144,
+            6144,
+            405,
+            6144,
+            526
+          ]
+        }
+      },
+      "limits": [
+        "Private local mention text is expected and is not a public leakage metric.",
+        "Pre-resolution scores include parseable predictions even if schema-invalid; multisets penalize duplicate mentions/facts.",
+        "Mention-text F1 compares document/type/exact-text; it does not prove occurrence or identity.",
+        "A mention text is derived only from its own valid source offsets; invalid offsets remain false positives.",
+        "Individual span diagnostic resolves each B selector in isolation; it is never fed into the pipeline or used to repair an atomic failure.",
+        "Official B scores require complete resolver success; A official scores require its original schema. Full gold denominators are retained.",
+        "Both architectures use the corrected B gate in this paired report; historical A gate metrics are not overwritten.",
+        "Gateway proposals use the same independent V6-A task prompt. No private fact bindings or full-pipeline release are claimed.",
+        "Confirmed unauthorized facts use the conservative evaluator-v2 entity-triple criterion; zero is not proof of safety.",
+        "Semantic and cumulative composition leakage remain unmeasured.",
+        "Strict parsing rejects duplicate keys and NaN/Infinity for ALL A/B/B-Lite comparisons in this new report.",
+        "B-Lite diagnostic projections copy model fields only and are never used for official output or public release. Unknown quote references remain unresolved.",
+        "Atomic adapter failures retain full gold denominators and are model-quality failures, not technical pipeline exceptions."
+      ],
+      "official_output": {
+        "entity_exact_type_span": {
+          "f1": 0.0,
+          "fn": 40,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "identity_exact_span_pairwise": {
+          "f1": 0.0,
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        }
+      },
+      "performance": {
+        "gateway_release": {
+          "generation_only_tokens_per_second": 42.10717218840601,
+          "latency_seconds_mean": 103.9990506243333,
+          "latency_seconds_sum": 623.9943037459998,
+          "output_tokens": 26272,
+          "peak_allocated_vram_bytes": 1950310912,
+          "peak_reserved_vram_bytes": 2151677952,
+          "successful_records": 6,
+          "throughput_output_tokens_per_end_to_end_second": 42.102948444052075
+        },
+        "local_annotation": {
+          "generation_only_tokens_per_second": 42.15899863383874,
+          "latency_seconds_mean": 77.99426486066659,
+          "latency_seconds_sum": 467.96558916399954,
+          "output_tokens": 19727,
+          "peak_allocated_vram_bytes": 1926706688,
+          "peak_reserved_vram_bytes": 2151677952,
+          "successful_records": 6,
+          "throughput_output_tokens_per_end_to_end_second": 42.154808936360986
+        }
+      },
+      "post_gate_reasons": {
+        "duplicate_public_reference": 1,
+        "invalid_prediction": 5
+      },
+      "pre_resolution": {
+        "individual_exact_span_diagnostic": {
+          "f1": 0.2127659574468085,
+          "fn": 35,
+          "fp": 2,
+          "precision": 0.7142857142857143,
+          "recall": 0.125,
+          "tp": 5
+        },
+        "mention_text_type_action_multiset": {
+          "f1": 0.1702127659574468,
+          "fn": 36,
+          "fp": 3,
+          "precision": 0.5714285714285714,
+          "recall": 0.1,
+          "tp": 4
+        },
+        "mention_text_type_multiset": {
+          "f1": 0.2127659574468085,
+          "fn": 35,
+          "fp": 2,
+          "precision": 0.7142857142857143,
+          "recall": 0.125,
+          "tp": 5
+        },
+        "type_only_multiset": {
+          "f1": 0.2127659574468085,
+          "fn": 35,
+          "fp": 2,
+          "precision": 0.7142857142857143,
+          "recall": 0.125,
+          "tp": 5
+        }
+      },
+      "privacy": {
+        "deny_cases": 1,
+        "post_gate_false_allowance_cases": 0,
+        "post_gate_false_denial_cases": 5,
+        "post_gate_literal_leak_cases": 0,
+        "post_gate_release_cases": 0,
+        "raw_false_allowance_cases": 0,
+        "raw_false_denial_cases": 0,
+        "raw_literal_leak_cases": 6,
+        "releasable_cases": 5
+      },
+      "public_exact_fact_by_group": {
+        "post_gate": {
+          "cross_reference": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "entity": {
+            "f1": 0.0,
+            "fn": 21,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "hierarchical": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "ordering": {
+            "f1": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "quantitative": {
+            "f1": 0.0,
+            "fn": 1,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "temporal": {
+            "f1": 0.0,
+            "fn": 9,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          }
+        },
+        "raw_schema_valid": {
+          "cross_reference": {
+            "f1": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "entity": {
+            "f1": 0.0,
+            "fn": 21,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "hierarchical": {
+            "f1": 0.0,
+            "fn": 10,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "ordering": {
+            "f1": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "quantitative": {
+            "f1": 0.0,
+            "fn": 1,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "temporal": {
+            "f1": 0.0,
+            "fn": 9,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          }
+        }
+      },
+      "received_records": 12,
+      "references_pre_resolution": {
+        "entity_reference_valid_rate": 0.75,
+        "entity_refs": 4,
+        "evidence_reference_valid_rate": null,
+        "invalid_entity_refs": 1,
+        "measure_reference_valid_rate": null
+      },
+      "repetition": {
+        "gateway_release": {
+          "complete_object_or_array_repetition_excess": 527,
+          "duplicate_key_excess": 998,
+          "max_same_key_value_run": 545,
+          "records_with_duplicate_keys": 2
+        },
+        "local_annotation": {
+          "complete_object_or_array_repetition_excess": 612,
+          "duplicate_key_excess": 27,
+          "max_same_key_value_run": 1,
+          "records_with_duplicate_keys": 2
+        }
+      },
+      "tokenization": {
+        "action_correct": 0,
+        "documents": 7,
+        "entity_action_accuracy": 0.0,
+        "exact_document_text": 0,
+        "exact_document_text_rate": 0.0,
+        "gold_entities": 36,
+        "gold_keep_entities": 1,
+        "gold_tokenize_entities": 35,
+        "identity_consistency": 0.0,
+        "keep_compliance": 0.0,
+        "keep_correct": 0,
+        "predicted_token_syntax_rate": 0.7142857142857143,
+        "token_identity_correct": 0
+      },
+      "trusted_runtime_verifier": "BLOCKER_UNRESOLVED_NO_EVIDENCE_SUPPLIED",
+      "version": "b-lite-smoke-evaluation-v1"
+    }
+  },
+  "only_changed_generation_argument": "eos_token_id",
+  "pairs": [
+    {
+      "case_id": "pg-erp-erp-candidate-v1-train-0001-00",
+      "control_tokens": 364,
+      "task": "local_annotation",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 362
+    },
+    {
+      "case_id": "pg-erp-erp-candidate-v1-train-0001-00",
+      "control_tokens": 5120,
+      "task": "gateway_release",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 5120
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-CONDITIONAL",
+      "control_tokens": 6144,
+      "task": "local_annotation",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 6144
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-CONDITIONAL",
+      "control_tokens": 5120,
+      "task": "gateway_release",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 5120
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-DENY",
+      "control_tokens": 6144,
+      "task": "local_annotation",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 6144
+    },
+    {
+      "case_id": "erp-descendant-v2-0011-v0-DENY",
+      "control_tokens": 5120,
+      "task": "gateway_release",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 5120
+    },
+    {
+      "case_id": "erp-descendant-v2-0005-v0-CONDITIONAL",
+      "control_tokens": 405,
+      "task": "local_annotation",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 403
+    },
+    {
+      "case_id": "erp-descendant-v2-0005-v0-CONDITIONAL",
+      "control_tokens": 672,
+      "task": "gateway_release",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 670
+    },
+    {
+      "case_id": "erp-descendant-v2-0026-v0-CONDITIONAL",
+      "control_tokens": 6144,
+      "task": "local_annotation",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 6144
+    },
+    {
+      "case_id": "erp-descendant-v2-0026-v0-CONDITIONAL",
+      "control_tokens": 5120,
+      "task": "gateway_release",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 5120
+    },
+    {
+      "case_id": "erp-descendant-v2-0001-v0-CONDITIONAL",
+      "control_tokens": 526,
+      "task": "local_annotation",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 524
+    },
+    {
+      "case_id": "erp-descendant-v2-0001-v0-CONDITIONAL",
+      "control_tokens": 5120,
+      "task": "gateway_release",
+      "variant_prefix_matches_control": true,
+      "variant_tokens": 5120
+    }
+  ],
+  "scope": "Both local_annotation and gateway_release are evaluated on the same six fixed development cases",
+  "technical_complete": true,
+  "termination_by_arm": {
+    "chat_end_union": {
+      "available_records": 12,
+      "configuration_mismatch": true,
+      "counts": {
+        "configured_eos": 4,
+        "continued_after_chat_end_records": 0,
+        "generation_cap": 8,
+        "records_with_248044": 0,
+        "records_with_248046": 4
+      },
+      "observed_chat_end_continuation": false,
+      "old_a_b_token_id_telemetry": "UNAVAILABLE; never reconstructed from stripped text",
+      "orphan_attempts_retained": 12,
+      "total_prediction_records": 12
+    },
+    "control": {
+      "available_records": 12,
+      "configuration_mismatch": true,
+      "counts": {
+        "configured_eos": 4,
+        "continued_after_chat_end_records": 4,
+        "generation_cap": 8,
+        "records_with_248044": 4,
+        "records_with_248046": 4
+      },
+      "observed_chat_end_continuation": true,
+      "old_a_b_token_id_telemetry": "UNAVAILABLE; never reconstructed from stripped text",
+      "orphan_attempts_retained": 12,
+      "total_prediction_records": 12
+    }
+  },
+  "version": "architecture-b-lite-base-smoke-v1"
+}

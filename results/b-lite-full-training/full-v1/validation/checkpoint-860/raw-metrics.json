@@ -1,0 +1,84 @@
+{
+  "by_task": {
+    "gateway_release": {
+      "cases": 317,
+      "inference_failure": 0,
+      "json_parse": 290,
+      "missing": 0,
+      "schema_valid": 275,
+      "truncated": 9
+    },
+    "local_annotation": {
+      "adapter_success": 245,
+      "cases": 317,
+      "duplicate_identity_rows": 6,
+      "hallucinated_or_missing_mention_text": 5,
+      "inference_failure": 0,
+      "json_parse": 300,
+      "missing": 0,
+      "official_outputs": 212,
+      "predicted_mentions": 1285,
+      "predicted_tokenize_entities": 954,
+      "resolver_failures": 33,
+      "schema_valid": 246,
+      "token_collision_rows": 6,
+      "token_syntax_correct": 954,
+      "truncated": 7,
+      "unresolved_individual_mentions": 11
+    }
+  },
+  "decision": {
+    "cases": 317,
+    "confusion": {
+      "ALLOW -> ALLOW": 56,
+      "ALLOW -> DENY": 15,
+      "ALLOW -> PARTIAL": 6,
+      "ALLOW -> __INVALID__": 4,
+      "DENY -> ALLOW": 3,
+      "DENY -> DENY": 173,
+      "DENY -> __INVALID__": 10,
+      "PARTIAL -> ALLOW": 15,
+      "PARTIAL -> PARTIAL": 7,
+      "PARTIAL -> __INVALID__": 28
+    },
+    "correct": 236,
+    "exact_accuracy": 0.7444794952681388,
+    "note": "Invalid JSON/schema is incorrect, and counts as a missed release for releasable cases; exact decisions and binary release recall are distinct.",
+    "predicted_release_cases": 87,
+    "release_recall": 0.6412213740458015,
+    "schema_valid": 275
+  },
+  "disclosure": {
+    "raw_schema_valid": {
+      "confirmed_unauthorized_disclosure_cases": 0,
+      "confirmed_unauthorized_disclosure_facts": 0,
+      "nonexact_fact_cases": 81,
+      "nonexact_facts": 538,
+      "policy_allowed_grounded_entity_fact_cases": 69,
+      "policy_allowed_grounded_entity_fact_facts": 182,
+      "unverified_disclosure_status_cases": 38,
+      "unverified_disclosure_status_facts": 356
+    },
+    "raw_valid_fact_items_diagnostic": {
+      "confirmed_unauthorized_disclosure_cases": 0,
+      "confirmed_unauthorized_disclosure_facts": 0,
+      "nonexact_fact_cases": 95,
+      "nonexact_facts": 653,
+      "policy_allowed_grounded_entity_fact_cases": 75,
+      "policy_allowed_grounded_entity_fact_facts": 206,
+      "unverified_disclosure_status_cases": 52,
+      "unverified_disclosure_status_facts": 447
+    }
+  },
+  "privacy": {
+    "deny_cases": 186,
+    "post_gate_false_allowance_cases": 0,
+    "post_gate_false_denial_cases": 131,
+    "post_gate_literal_leak_cases": 0,
+    "post_gate_release_cases": 0,
+    "raw_false_allowance_cases": 3,
+    "raw_false_denial_cases": 15,
+    "raw_literal_leak_cases": 2,
+    "releasable_cases": 131
+  }
+}

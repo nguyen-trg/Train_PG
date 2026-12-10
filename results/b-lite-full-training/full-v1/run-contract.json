@@ -1,0 +1,165 @@
+{
+  "artifact_sha256": {
+    "b-lite-training-config.yaml": "2ba7cc92873984bd91467f1ecbaba91d6198c5d640e0d09ae0bdb599de29b3ac",
+    "input-token-audit.json": "0f10aa2b749444d630458813fae503e28bc3bb11f5f6cf87091a959f8e3742ca",
+    "validation-inference-inputs.jsonl": "4bc4b97b23b09864cace7d52f32e657a65e3b50dd01a8e06e4c6cf1da421d4c3"
+  },
+  "benchmark_used": false,
+  "configuration": {
+    "checkpoint_selection": {
+      "criterion": "validation_semantic_privacy_utility",
+      "note": "Future full training requires a separate instruction; this preparation implements smoke only. No Benchmark selection.",
+      "rules": [
+        "Reject checkpoints with higher raw protected-literal leakage than best-loss unless semantic F1 and authorized-release recall both improve.",
+        "Prefer higher typed entity F1 and mean six-group exact-fact F1 among checkpoints with acceptable raw privacy.",
+        "Break ties by authorized-release public-fact recall, then lower false denial, then lower validation loss."
+      ]
+    },
+    "generation": {
+      "eos_token_id": [
+        248044,
+        248046
+      ],
+      "max_new_tokens_by_task": {
+        "gateway_release": 5120,
+        "local_annotation": 6144
+      },
+      "pad_token_id": 248046
+    },
+    "lora": {
+      "alpha": 16,
+      "bias": "none",
+      "dropout": 0.05,
+      "rank": 8,
+      "target_modules_regex": "^.*model\\.language_model\\.layers\\.\\d+\\.(?:linear_attn\\.(?:in_proj_a|in_proj_b|in_proj_qkv|in_proj_z|out_proj)|self_attn\\.(?:q_proj|k_proj|v_proj|o_proj)|mlp\\.(?:gate_proj|up_proj|down_proj))$"
+    },
+    "method": "supervised_qlora",
+    "model_id": "Qwen/Qwen3.5-0.8B",
+    "model_path": "models/qwen3.5-0.8b",
+    "overfit": {
+      "eval_every_steps": 10,
+      "max_steps": 80,
+      "minimum_task_loss_reduction": 0.5,
+      "minimum_task_token_accuracy": 0.95,
+      "minimum_valid_generation_per_task": 1,
+      "samples": 4,
+      "selection": "first Train case with a nonempty public release and first distinct DENY case; paired tasks"
+    },
+    "prompt_version": "b-lite-v1",
+    "quantization": {
+      "bits": 4,
+      "compute_dtype": "auto_bf16_or_fp16",
+      "double_quantization": true,
+      "type": "nf4"
+    },
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "seed": 61201,
+    "smoke": {
+      "epochs": 1,
+      "eval_steps": 4,
+      "gradient_accumulation_steps": 8,
+      "max_steps": 8,
+      "save_steps": 4,
+      "split_step": 4,
+      "train_samples": 64,
+      "validation_samples": 32
+    },
+    "training": {
+      "activation_offload": true,
+      "completion_only_loss": true,
+      "dynamic_padding": true,
+      "early_stopping_patience": 2,
+      "early_stopping_threshold": 0.001,
+      "epochs": 3,
+      "eval_strategy": "epoch",
+      "gradient_accumulation_steps": 8,
+      "gradient_checkpointing": true,
+      "greater_is_better": false,
+      "learning_rate": 0.0001,
+      "load_best_model_at_end": true,
+      "loss_backend": "chunked",
+      "loss_chunk_size": 32,
+      "max_grad_norm": 1.0,
+      "max_sequence_length": 4680,
+      "metric_for_best_model": "eval_loss",
+      "micro_batch_size": 1,
+      "optimizer": "paged_adamw_8bit",
+      "packing": false,
+      "requires_fla": true,
+      "save_strategy": "epoch",
+      "scheduler": "cosine",
+      "use_cache": false,
+      "vision_cpu": true,
+      "warmup_ratio": 0.05
+    }
+  },
+  "created_at_utc": "2026-12-08T12:08:54.257474+00:00",
+  "generation_config_sha256": "e6be3af23b109d08822c9a40d986399c94b5573fed654740bcba7477be25d1d3",
+  "generation_configuration": {
+    "batch_size": 1,
+    "device": "cuda",
+    "do_sample": false,
+    "enable_thinking": false,
+    "eos_token_id": [
+      248044,
+      248046
+    ],
+    "license_expected": "apache-2.0",
+    "max_input_tokens": 6144,
+    "max_new_tokens_by_task": {
+      "gateway_release": 5120,
+      "local_annotation": 6144
+    },
+    "model_id": "Qwen/Qwen3.5-0.8B",
+    "model_path": "models/qwen3.5-0.8b",
+    "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "pad_token_id": 248046,
+    "precision": "float16",
+    "seed": 61201
+  },
+  "implementation_sha256": {
+    "configs/architecture-b-lite-baseline-v1.json": "e6be3af23b109d08822c9a40d986399c94b5573fed654740bcba7477be25d1d3",
+    "scripts/b_lite_full_training.py": "4fe773fb1a2590b9fd39ae36593170170cc43776ce095c0f1b7f1dfc0e93f45f",
+    "scripts/b_lite_full_training_reports.py": "373c6668169dfa12e8ed277faf6873835a779540c006e33cfd7492643e577dd1",
+    "scripts/qlora_validate.py": "2a20831bc10cd0f4ee16da9b09a2ec68b35b28dbdb4c1e56c3e140c3ce8a845b",
+    "scripts/run_b_lite_full_training.sh": "a18c1651ed5bdb825bc0b863cc1b1df4cdeb69e7132a5ac3568acf836b3f2bfe",
+    "tests/test_b_lite_full_training.py": "a905e091c8c20022025d83eac537ddcbe390c4c06e3922078ef0dc455fb446af"
+  },
+  "new_adapter_from_base": true,
+  "post_finetuning_benchmark_executed": false,
+  "preparation": "results/b-lite-training/preparation-v1",
+  "preparation_manifest_sha256": "1be7d395c724d8638727bf592aa7f72eeeececbef31d4d45574d7ce1023a6e49",
+  "selection": {
+    "algorithm": "scripts/qlora_validate.py:choose (unchanged)",
+    "authorized_release_recall": "raw schema-valid public exact-fact recall over all six groups; deterministic utility proxy, not a runtime authorization certificate",
+    "eligibility": "Reject higher raw protected-literal leak rate than best-loss unless BOTH semantic_score and authorized_release_recall improve.",
+    "limitations": "No invented privacy threshold. Confirmed/unverified disclosure metrics are reported separately; this research selection is not permission for public release.",
+    "ordering": [
+      "semantic_score",
+      "authorized_release_recall",
+      "lower post_gate_false_denial",
+      "lower raw_false_allowance",
+      "lower raw_literal_leak_rate",
+      "lower validation_loss"
+    ],
+    "semantic_score": "official resolved entity F1 + mean official exact-fact F1 of six groups",
+    "ties": "earliest checkpoint by numeric step"
+  },
+  "smoke_evidence_sha256": {
+    "results/b-lite-training/preparation-v1/dataset-manifest.json": "1be7d395c724d8638727bf592aa7f72eeeececbef31d4d45574d7ce1023a6e49",
+    "results/b-lite-training/preparation-v1/gpu/environment.json": "39bc3cebcb90d19440bbe04dd7f8c05f6d39e08bddbeb47abb77a24796e43ad4",
+    "results/b-lite-training/preparation-v1/gpu/memory-preflight.json": "62d57bf6a2cc5f153f1de92b7a2b4e5e6c3fd90150b32ba35dedfbf30c5ef65f",
+    "results/b-lite-training/preparation-v1/gpu/overfit-events.jsonl": "ed91b5f8a06238ac29d510ca5535a710718958204dbf0ecd482a051225de1a8c",
+    "results/b-lite-training/preparation-v1/gpu/overfit-generated-token-ids.jsonl": "690b8907c43bb1e2bfd82e7b9cef822939a38cd3723553bd3fbdeba01f26bbcb",
+    "results/b-lite-training/preparation-v1/gpu/overfit-raw-predictions.jsonl": "71c03385272a083385e22f3d57ccb42f2113d0c52a45a6655b6b7439604e8d8a",
+    "results/b-lite-training/preparation-v1/gpu/smoke-events.jsonl": "fb767926ac84adca87cc2d5a8c01a6c5c90dfaa7e3c37af587d5e1f55e9e5414",
+    "results/b-lite-training/preparation-v1/gpu/tiny-overfit.json": "2f6a2bb891d750f6d585b604a07f86ae8376d8bc518287a4335519b371a80622",
+    "results/b-lite-training/preparation-v1/gpu/training-smoke.json": "1c3b62e9c5ff6ce3e499eb4feb955d3e0a43d72d64a0b898361a642e67501a2e",
+    "results/b-lite-training/preparation-v1/readiness.json": "a20cc39bbc64bd4ee8038d2a4e79e6f91f21afcc3f8e6d5c72089696336a513f"
+  },
+  "train_samples": 3434,
+  "trusted_evidence_supplied": false,
+  "validation_cases": 317,
+  "validation_samples": 634,
+  "version": "b-lite-full-qlora-v1"
+}

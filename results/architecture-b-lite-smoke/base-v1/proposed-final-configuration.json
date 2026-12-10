@@ -1,0 +1,33 @@
+{
+  "auto_applied": false,
+  "base_configuration": {
+    "batch_size": 1,
+    "device": "cuda",
+    "do_sample": false,
+    "enable_thinking": false,
+    "license_expected": "apache-2.0",
+    "max_input_tokens": 6144,
+    "max_new_tokens_by_task": {
+      "gateway_release": 5120,
+      "local_annotation": 6144
+    },
+    "model_id": "Qwen/Qwen3.5-0.8B",
+    "model_path": "models/qwen3.5-0.8b",
+    "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "precision": "float16",
+    "seed": 61201
+  },
+  "main_smoke_configuration_changed": false,
+  "reason": "Paired development prefixes match; adding chat-end removes observed continuation without reducing parse/schema/adapter/resolver successes.",
+  "recommended_future_generation_overrides": {
+    "eos_token_id": [
+      248044,
+      248046
+    ],
+    "pad_token_id": 248046
+  },
+  "selection_criteria": "Complete technical experiment, matching token prefixes, observed control continuation eliminated, and no decrease in JSON/schema/adapter/resolver success counts. No smoke-score tuning.",
+  "status": "CONTROLLED_DEVELOPMENT_REVIEWED",
+  "trusted_runtime_verifier": "BLOCKER_UNRESOLVED",
+  "version": "b-lite-final-configuration-recommendation-v1"
+}

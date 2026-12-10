@@ -1,0 +1,41 @@
+{
+  "activation_offload": false,
+  "chunk_size": 32,
+  "config_sha256": "1d1bdd1febbaf3b7538ef40f1f2c3466e73c737ce1331c095ead9f396d46a7ce",
+  "cuda_total_bytes": 3953393664,
+  "dtype": "torch.bfloat16",
+  "forward_loss": 0.2395813912153244,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gradient_tensors": 372,
+  "length": 6630,
+  "lora_dropout": 0.05,
+  "loss_backend": "chunked",
+  "memory_after_backward_bytes": 1374021120,
+  "memory_after_forward_loss_bytes": 1991286784,
+  "memory_after_model_peft_bytes": 1297902592,
+  "memory_after_optimizer_step_bytes": 1385235968,
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "optimizer_step_completed": true,
+  "peak_allocated_bytes": 3579387392,
+  "peak_process_ram_rss_bytes": 2900832256,
+  "peak_reserved_bytes": 3720347648,
+  "probe_source": {
+    "case_id": "erp-descendant-v2-0160-v2-CONDITIONAL",
+    "task": "local_annotation",
+    "type": "intact_train_record"
+  },
+  "quantization": "NF4 double quantization",
+  "stages": {
+    "after_kbit_preparation_bytes": 1276257280,
+    "after_model_loading_quantization_bytes": 823283712,
+    "after_peft_initialization_bytes": 1297902592,
+    "after_vision_cpu_offload_bytes": 766706688
+  },
+  "status": "passed",
+  "step_seconds": 12.000725527002942,
+  "target_modules": 186,
+  "tokens_per_second": 552.4665975471047,
+  "total_seconds": 15.798568633999821,
+  "trainable_parameters": 5411328,
+  "vision_cpu": true
+}

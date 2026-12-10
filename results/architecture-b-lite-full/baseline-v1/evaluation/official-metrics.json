@@ -1,0 +1,162 @@
+{
+  "by_task": {
+    "gateway_release": {
+      "cases": 617,
+      "inference_failure": 0,
+      "json_parse": 419,
+      "missing": 0,
+      "schema_valid": 414,
+      "truncated": 127
+    },
+    "local_annotation": {
+      "adapter_success": 0,
+      "cases": 617,
+      "duplicate_identity_rows": 17,
+      "hallucinated_or_missing_mention_text": 97,
+      "inference_failure": 0,
+      "json_parse": 360,
+      "missing": 0,
+      "predicted_mentions": 1795,
+      "predicted_tokenize_entities": 1795,
+      "schema_valid": 0,
+      "token_collision_rows": 17,
+      "token_syntax_correct": 1785,
+      "truncated": 204,
+      "unresolved_individual_mentions": 110
+    }
+  },
+  "definition": "Strict compact schema -> strict adapter -> unchanged atomic resolver -> official schema; full gold denominators.",
+  "entity_identity": {
+    "entity_exact_type_span": {
+      "f1": 0.0,
+      "fn": 2574,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "identity_exact_span_pairwise": {
+      "f1": 0.0,
+      "fn": 228,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "six_group_local_fact_f1": {
+    "cross_reference": {
+      "f1": 0.0,
+      "fn": 48,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "entity": {
+      "f1": 0.0,
+      "fn": 1471,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "hierarchical": {
+      "f1": 0.0,
+      "fn": 248,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ordering": {
+      "f1": 0.0,
+      "fn": 376,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "quantitative": {
+      "f1": 0.0,
+      "fn": 287,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "temporal": {
+      "f1": 0.0,
+      "fn": 243,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "six_group_strict_raw_public_fact_f1": {
+    "cross_reference": {
+      "f1": 0.0,
+      "fn": 26,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "entity": {
+      "f1": 0.0,
+      "fn": 595,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "hierarchical": {
+      "f1": 0.0,
+      "fn": 120,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ordering": {
+      "f1": 0.0,
+      "fn": 144,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "quantitative": {
+      "f1": 0.0,
+      "fn": 13,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "temporal": {
+      "f1": 0.0,
+      "fn": 117,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "tokenization": {
+    "action_correct": 0,
+    "documents": 644,
+    "entity_action_accuracy": 0.0,
+    "exact_document_text": 0,
+    "exact_document_text_rate": 0.0,
+    "gold_entities": 2379,
+    "gold_keep_entities": 770,
+    "gold_tokenize_entities": 1609,
+    "identity_consistency": 0.0,
+    "keep_compliance": 0.0,
+    "keep_correct": 0,
+    "predicted_token_syntax_rate": 0.9944289693593314,
+    "token_identity_correct": 0
+  }
+}

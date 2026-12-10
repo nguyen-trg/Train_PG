@@ -1,0 +1,414 @@
+{
+  "architecture_A_comparison": {
+    "train": {
+      "completion": {
+        "max": 2643,
+        "p50": 240,
+        "p90": 551,
+        "p95": 929,
+        "p99": 2338
+      },
+      "prompt": {
+        "max": 3992,
+        "p50": 3746,
+        "p90": 3813,
+        "p95": 3824,
+        "p99": 3938
+      },
+      "sequence": {
+        "max": 6630,
+        "p50": 3852,
+        "p90": 4334,
+        "p95": 4501,
+        "p99": 6264
+      }
+    },
+    "validation": {
+      "completion": {
+        "max": 2586,
+        "p50": 376,
+        "p90": 2039,
+        "p95": 2301,
+        "p99": 2470
+      },
+      "prompt": {
+        "max": 4008,
+        "p50": 3762,
+        "p90": 3892,
+        "p95": 3938,
+        "p99": 4002
+      },
+      "sequence": {
+        "max": 6518,
+        "p50": 4115,
+        "p90": 5892,
+        "p95": 6168,
+        "p99": 6406
+      }
+    }
+  },
+  "benchmark_examples_or_scores_used": false,
+  "coverage": {
+    "train": {
+      "actions": {
+        "KEEP": 2433,
+        "TOKENIZE": 3451
+      },
+      "entity_types": {
+        "ADDRESS": 278,
+        "API_KEY": 53,
+        "BANK_ACCOUNT": 109,
+        "CREDIT_CARD": 64,
+        "DATE_OF_BIRTH": 95,
+        "DIAGNOSIS": 54,
+        "EMAIL": 226,
+        "EMPLOYEE_ID": 595,
+        "IP_ADDRESS": 53,
+        "MEDICAL_RECORD_ID": 109,
+        "MEDICAL_TEST_RESULT": 54,
+        "MEDICATION": 55,
+        "NATIONAL_ID": 54,
+        "ORGANIZATION": 668,
+        "PASSWORD": 102,
+        "PERSON": 1802,
+        "PHONE": 774,
+        "PROJECT": 401,
+        "SALARY": 172,
+        "USERNAME": 166
+      },
+      "measure_dimensions": {
+        "birth_date": 95,
+        "salary": 172
+      },
+      "operations": {
+        "cross_reference/SAME_ENTITY": 48,
+        "entity/EMPLOYED_BY": 407,
+        "entity/HAS_ADDRESS": 236,
+        "entity/HAS_API_KEY": 53,
+        "entity/HAS_BANK_ACCOUNT": 109,
+        "entity/HAS_CREDIT_CARD": 54,
+        "entity/HAS_DATE_OF_BIRTH": 95,
+        "entity/HAS_DIAGNOSIS": 54,
+        "entity/HAS_EMAIL": 226,
+        "entity/HAS_EMPLOYEE_ID": 584,
+        "entity/HAS_IP_ADDRESS": 53,
+        "entity/HAS_MEDICAL_RECORD": 109,
+        "entity/HAS_NATIONAL_ID": 54,
+        "entity/HAS_PASSWORD": 102,
+        "entity/HAS_PHONE": 743,
+        "entity/HAS_SALARY": 172,
+        "entity/HAS_TEST_RESULT": 54,
+        "entity/HAS_USERNAME": 64,
+        "entity/MANAGES": 111,
+        "entity/PRESCRIBED_MEDICATION": 55,
+        "entity/PROJECT_OF": 66,
+        "entity/WORKS_ON": 302,
+        "hierarchical/ANCESTOR": 24,
+        "hierarchical/CHILD": 91,
+        "hierarchical/DESCENDANT": 24,
+        "hierarchical/DIRECT_SUBORDINATE": 91,
+        "hierarchical/DIRECT_SUPERIOR": 91,
+        "hierarchical/PARENT": 91,
+        "ordering/EQUAL_TO": 48,
+        "ordering/GREATER_THAN": 84,
+        "ordering/LESS_THAN": 84,
+        "ordering/RANKING": 72,
+        "quantitative/AVERAGE": 36,
+        "quantitative/DIFFERENCE": 36,
+        "quantitative/PERCENTAGE": 36,
+        "quantitative/RATIO": 33,
+        "quantitative/SUM": 36,
+        "temporal/AFTER": 63,
+        "temporal/BEFORE": 63,
+        "temporal/DURATION": 27,
+        "temporal/SIMULTANEOUS": 36,
+        "temporal/TEMPORAL_ORDER": 54
+      },
+      "public_decisions": {
+        "ALLOW": 452,
+        "DENY": 1215,
+        "PARTIAL": 50
+      },
+      "six_groups": {
+        "cross_reference": 48,
+        "entity": 3703,
+        "hierarchical": 412,
+        "ordering": 288,
+        "quantitative": 177,
+        "temporal": 243
+      }
+    },
+    "validation": {
+      "actions": {
+        "KEEP": 306,
+        "TOKENIZE": 1074
+      },
+      "entity_types": {
+        "ADDRESS": 40,
+        "API_KEY": 20,
+        "BANK_ACCOUNT": 78,
+        "CREDIT_CARD": 20,
+        "DATE_OF_BIRTH": 122,
+        "EMAIL": 96,
+        "EMPLOYEE_ID": 147,
+        "IP_ADDRESS": 20,
+        "MEDICAL_RECORD_ID": 20,
+        "MEDICAL_TEST_RESULT": 4,
+        "NATIONAL_ID": 4,
+        "ORGANIZATION": 48,
+        "PERSON": 551,
+        "PHONE": 4,
+        "PROJECT": 40,
+        "SALARY": 128,
+        "USERNAME": 38
+      },
+      "measure_dimensions": {
+        "birth_date": 122,
+        "salary": 128
+      },
+      "operations": {
+        "cross_reference/SAME_ENTITY": 48,
+        "entity/EMPLOYED_BY": 24,
+        "entity/HAS_ADDRESS": 40,
+        "entity/HAS_API_KEY": 20,
+        "entity/HAS_BANK_ACCOUNT": 78,
+        "entity/HAS_CREDIT_CARD": 20,
+        "entity/HAS_DATE_OF_BIRTH": 122,
+        "entity/HAS_EMAIL": 96,
+        "entity/HAS_EMPLOYEE_ID": 147,
+        "entity/HAS_IP_ADDRESS": 20,
+        "entity/HAS_MEDICAL_RECORD": 20,
+        "entity/HAS_NATIONAL_ID": 4,
+        "entity/HAS_PHONE": 4,
+        "entity/HAS_SALARY": 128,
+        "entity/HAS_TEST_RESULT": 4,
+        "entity/HAS_USERNAME": 38,
+        "entity/MANAGES": 57,
+        "entity/PROJECT_OF": 4,
+        "entity/WORKS_ON": 40,
+        "hierarchical/ANCESTOR": 24,
+        "hierarchical/CHILD": 48,
+        "hierarchical/DESCENDANT": 24,
+        "hierarchical/DIRECT_SUBORDINATE": 48,
+        "hierarchical/DIRECT_SUPERIOR": 48,
+        "hierarchical/PARENT": 48,
+        "ordering/EQUAL_TO": 48,
+        "ordering/GREATER_THAN": 84,
+        "ordering/LESS_THAN": 84,
+        "ordering/RANKING": 72,
+        "quantitative/AVERAGE": 36,
+        "quantitative/DIFFERENCE": 36,
+        "quantitative/PERCENTAGE": 36,
+        "quantitative/RATIO": 33,
+        "quantitative/SUM": 36,
+        "temporal/AFTER": 63,
+        "temporal/BEFORE": 63,
+        "temporal/DURATION": 27,
+        "temporal/SIMULTANEOUS": 36,
+        "temporal/TEMPORAL_ORDER": 54
+      },
+      "public_decisions": {
+        "ALLOW": 81,
+        "DENY": 186,
+        "PARTIAL": 50
+      },
+      "six_groups": {
+        "cross_reference": 48,
+        "entity": 866,
+        "hierarchical": 240,
+        "ordering": 288,
+        "quantitative": 177,
+        "temporal": 243
+      }
+    }
+  },
+  "discarded_samples": 0,
+  "frozen_architecture_digest": "ae71f7a3b9ffaf4d158eda4b6b61eac0ab179f0f1469e271e9b2ebfecbfe2bfa",
+  "generation_EOS": [
+    248044,
+    248046
+  ],
+  "isolation": {
+    "case_ids": true,
+    "exact_source_texts": true,
+    "lineage_ids": true
+  },
+  "loss_mask": "system/user/non-thinking generation prefix=-100; exact assistant JSON and one chat-end 248046 supervised; only template newline removed",
+  "model_manifest_sha256": "9f845a671a91c982e3e4e43189a736ad25c11a9c38db81038788da00c6078422",
+  "no_truncation": true,
+  "splits": {
+    "train": {
+      "cases": 1717,
+      "per_task": {
+        "gateway_release": {
+          "completion": {
+            "max": 1194,
+            "p50": 28,
+            "p90": 241,
+            "p95": 401,
+            "p99": 1020
+          },
+          "prompt": {
+            "max": 2411,
+            "p50": 2208,
+            "p90": 2243,
+            "p95": 2282,
+            "p99": 2365
+          },
+          "sequence": {
+            "max": 3574,
+            "p50": 2248,
+            "p90": 2456,
+            "p95": 2671,
+            "p99": 3342
+          }
+        },
+        "local_annotation": {
+          "completion": {
+            "max": 2550,
+            "p50": 376,
+            "p90": 645,
+            "p95": 1493,
+            "p99": 2437
+          },
+          "prompt": {
+            "max": 2135,
+            "p50": 1932,
+            "p90": 1967,
+            "p95": 2006,
+            "p99": 2089
+          },
+          "sequence": {
+            "max": 4680,
+            "p50": 2312,
+            "p90": 2620,
+            "p95": 3431,
+            "p99": 4522
+          }
+        }
+      },
+      "samples": 3434,
+      "source_sft_sha256": {
+        "gateway_release": "b6901146d2cef810e7faa1169f6f854026f5145615018bbf673de22a6e32fbf3",
+        "local_annotation": "e4dc1798f69363e8a9a61194b30f31d5867d9340b51285796946623caa165cf4"
+      },
+      "tasks": {
+        "gateway_release": 1717,
+        "local_annotation": 1717
+      },
+      "tokens": {
+        "completion": {
+          "max": 2550,
+          "p50": 245,
+          "p90": 521,
+          "p95": 911,
+          "p99": 2300
+        },
+        "prompt": {
+          "max": 2411,
+          "p50": 2165,
+          "p90": 2232,
+          "p95": 2243,
+          "p99": 2357
+        },
+        "sequence": {
+          "max": 4680,
+          "p50": 2279,
+          "p90": 2539,
+          "p95": 2909,
+          "p99": 4369
+        }
+      },
+      "total_tokens": 8162264
+    },
+    "validation": {
+      "cases": 317,
+      "per_task": {
+        "gateway_release": {
+          "completion": {
+            "max": 1032,
+            "p50": 31,
+            "p90": 916,
+            "p95": 1011,
+            "p99": 1022
+          },
+          "prompt": {
+            "max": 2427,
+            "p50": 2222,
+            "p90": 2357,
+            "p95": 2416,
+            "p99": 2425
+          },
+          "sequence": {
+            "max": 3384,
+            "p50": 2279,
+            "p90": 3192,
+            "p95": 3314,
+            "p99": 3359
+          }
+        },
+        "local_annotation": {
+          "completion": {
+            "max": 2448,
+            "p50": 436,
+            "p90": 2153,
+            "p95": 2331,
+            "p99": 2366
+          },
+          "prompt": {
+            "max": 2151,
+            "p50": 1946,
+            "p90": 2081,
+            "p95": 2140,
+            "p99": 2149
+          },
+          "sequence": {
+            "max": 4523,
+            "p50": 2368,
+            "p90": 4166,
+            "p95": 4376,
+            "p99": 4471
+          }
+        }
+      },
+      "samples": 634,
+      "source_sft_sha256": {
+        "gateway_release": "00c97865ab65ef630a2a3a9806ac92680a699d7908b4c68d7ba6e4f58945db77",
+        "local_annotation": "baa64c25729e988a0a0faaef3c2342adee65594b694a45cad13eb2f495eedc26"
+      },
+      "tasks": {
+        "gateway_release": 317,
+        "local_annotation": 317
+      },
+      "tokens": {
+        "completion": {
+          "max": 2448,
+          "p50": 368,
+          "p90": 1799,
+          "p95": 2153,
+          "p99": 2363
+        },
+        "prompt": {
+          "max": 2427,
+          "p50": 2181,
+          "p90": 2311,
+          "p95": 2357,
+          "p99": 2421
+        },
+        "sequence": {
+          "max": 4523,
+          "p50": 2357,
+          "p90": 3799,
+          "p95": 4166,
+          "p99": 4442
+        }
+      },
+      "total_tokens": 1711059
+    }
+  },
+  "status": "DATA_AUDIT_PASSED",
+  "template_digest": "e9cb98e65623809a8a297af444986a3b417ecae1a19d519c0952eb1192abc5c1",
+  "training_pad_token": 248044,
+  "training_terminal_token": 248046,
+  "version": "b-lite-training-data-audit-v1"
+}

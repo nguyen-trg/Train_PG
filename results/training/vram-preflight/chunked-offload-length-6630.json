@@ -1,0 +1,28 @@
+{
+  "activation_offload": true,
+  "chunk_size": 32,
+  "config_sha256": "1d1bdd1febbaf3b7538ef40f1f2c3466e73c737ce1331c095ead9f396d46a7ce",
+  "cuda_total_bytes": 3953393664,
+  "dtype": "torch.bfloat16",
+  "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 92.00 MiB. GPU 0 has a total capacity of 3.68 GiB of which 56.81 MiB is free. Including non-PyTorch memory, this process has 3.61 GiB memory in use. Of the allocated memory 3.45 GiB is allocated by PyTorch, and 44.62 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "length": 6630,
+  "lora_dropout": 0.05,
+  "loss_backend": "chunked",
+  "memory_after_forward_loss_bytes": 1391394816,
+  "memory_after_model_peft_bytes": 1360630272,
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "peak_allocated_bytes": 3764346368,
+  "peak_reserved_bytes": 3797942272,
+  "probe_source": {
+    "case_id": "erp-descendant-v2-0160-v2-CONDITIONAL",
+    "task": "local_annotation",
+    "type": "intact_train_record"
+  },
+  "quantization": "NF4 double quantization",
+  "status": "failed",
+  "target_modules": 186,
+  "total_seconds": 160.73949405500025,
+  "traceback": "n func(*args, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py\", line 988, in forward\n    hidden_states = self.mlp(hidden_states)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py\", line 912, in forward\n    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))\n                                                                ~~~~~~~~~~~~^^^\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/peft/tuners/lora/bnb.py\", line 547, in forward\n    result = self.base_layer(x, *args, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/run/media/trinhnguyen/New Volume/CTIN/PG/Train/.venv/lib/python3.14/site-packages/bitsandbytes/nn/modules.py\", line 637, in forward\n    return bnb.matmul_4bit(x, self.weight, bias=bias, quant_state=quant_state).to(inp_dtype)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 92.00 MiB. GPU 0 has a total capacity of 3.68 GiB of which 56.81 MiB is free. Including non-PyTorch memory, this process has 3.61 GiB memory in use. Of the allocated memory 3.45 GiB is allocated by PyTorch, and 44.62 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.\n",
+  "trainable_parameters": 5411328
+}

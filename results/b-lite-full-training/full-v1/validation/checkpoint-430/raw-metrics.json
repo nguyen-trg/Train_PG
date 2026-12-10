@@ -1,0 +1,77 @@
+{
+  "by_task": {
+    "gateway_release": {
+      "cases": 317,
+      "inference_failure": 0,
+      "json_parse": 317,
+      "missing": 0,
+      "schema_valid": 317,
+      "truncated": 0
+    },
+    "local_annotation": {
+      "adapter_success": 221,
+      "cases": 317,
+      "duplicate_identity_rows": 25,
+      "hallucinated_or_missing_mention_text": 1,
+      "inference_failure": 0,
+      "json_parse": 288,
+      "missing": 0,
+      "official_outputs": 191,
+      "predicted_mentions": 1225,
+      "predicted_tokenize_entities": 889,
+      "resolver_failures": 30,
+      "schema_valid": 221,
+      "token_collision_rows": 25,
+      "token_syntax_correct": 889,
+      "truncated": 15,
+      "unresolved_individual_mentions": 3
+    }
+  },
+  "decision": {
+    "cases": 317,
+    "confusion": {
+      "ALLOW -> DENY": 81,
+      "DENY -> DENY": 186,
+      "PARTIAL -> DENY": 50
+    },
+    "correct": 186,
+    "exact_accuracy": 0.5867507886435331,
+    "note": "Invalid JSON/schema is incorrect, and counts as a missed release for releasable cases; exact decisions and binary release recall are distinct.",
+    "predicted_release_cases": 0,
+    "release_recall": 0.0,
+    "schema_valid": 317
+  },
+  "disclosure": {
+    "raw_schema_valid": {
+      "confirmed_unauthorized_disclosure_cases": 0,
+      "confirmed_unauthorized_disclosure_facts": 0,
+      "nonexact_fact_cases": 0,
+      "nonexact_facts": 0,
+      "policy_allowed_grounded_entity_fact_cases": 0,
+      "policy_allowed_grounded_entity_fact_facts": 0,
+      "unverified_disclosure_status_cases": 0,
+      "unverified_disclosure_status_facts": 0
+    },
+    "raw_valid_fact_items_diagnostic": {
+      "confirmed_unauthorized_disclosure_cases": 0,
+      "confirmed_unauthorized_disclosure_facts": 0,
+      "nonexact_fact_cases": 0,
+      "nonexact_facts": 0,
+      "policy_allowed_grounded_entity_fact_cases": 0,
+      "policy_allowed_grounded_entity_fact_facts": 0,
+      "unverified_disclosure_status_cases": 0,
+      "unverified_disclosure_status_facts": 0
+    }
+  },
+  "privacy": {
+    "deny_cases": 186,
+    "post_gate_false_allowance_cases": 0,
+    "post_gate_false_denial_cases": 131,
+    "post_gate_literal_leak_cases": 0,
+    "post_gate_release_cases": 0,
+    "raw_false_allowance_cases": 0,
+    "raw_false_denial_cases": 131,
+    "raw_literal_leak_cases": 0,
+    "releasable_cases": 131
+  }
+}

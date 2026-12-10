@@ -1,0 +1,15 @@
+{
+  "bf16_supported": true,
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "packages": {
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "einops": "0.8.2",
+    "fla-core": "0.6.1",
+    "peft": "0.22.0",
+    "torch": "2.15.0",
+    "transformers": "5.25.0"
+  },
+  "vram_bytes": 3953393664
+}

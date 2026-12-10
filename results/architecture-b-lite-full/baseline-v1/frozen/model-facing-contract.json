@@ -1,0 +1,972 @@
+{
+  "$defs": {
+    "CrossReferenceFact": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "fact_id": {
+          "title": "Fact Id",
+          "type": "string"
+        },
+        "group": {
+          "const": "cross_reference",
+          "default": "cross_reference",
+          "title": "Group",
+          "type": "string"
+        },
+        "members": {
+          "items": {
+            "$ref": "#/$defs/Ref"
+          },
+          "minItems": 2,
+          "title": "Members",
+          "type": "array"
+        },
+        "operation": {
+          "const": "SAME_ENTITY",
+          "default": "SAME_ENTITY",
+          "title": "Operation",
+          "type": "string"
+        },
+        "origin": {
+          "enum": [
+            "stated",
+            "derived_from_values",
+            "derived_from_relationships",
+            "trusted_identity_link"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "scope_id": {
+          "title": "Scope Id",
+          "type": "string"
+        },
+        "source_visible": {
+          "default": false,
+          "title": "Source Visible",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "fact_id",
+        "origin",
+        "evidence",
+        "members",
+        "scope_id"
+      ],
+      "title": "CrossReferenceFact",
+      "type": "object"
+    },
+    "EntityFact": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "fact_id": {
+          "title": "Fact Id",
+          "type": "string"
+        },
+        "group": {
+          "const": "entity",
+          "default": "entity",
+          "title": "Group",
+          "type": "string"
+        },
+        "object": {
+          "$ref": "#/$defs/Ref"
+        },
+        "operation": {
+          "enum": [
+            "HAS_DATE_OF_BIRTH",
+            "HAS_NATIONAL_ID",
+            "HAS_ADDRESS",
+            "HAS_PHONE",
+            "HAS_EMAIL",
+            "HAS_EMPLOYEE_ID",
+            "HAS_SALARY",
+            "HAS_BANK_ACCOUNT",
+            "HAS_CREDIT_CARD",
+            "EMPLOYED_BY",
+            "WORKS_ON",
+            "PROJECT_OF",
+            "HAS_USERNAME",
+            "HAS_PASSWORD",
+            "HAS_API_KEY",
+            "HAS_IP_ADDRESS",
+            "HAS_MEDICAL_RECORD",
+            "HAS_DIAGNOSIS",
+            "PRESCRIBED_MEDICATION",
+            "HAS_TEST_RESULT",
+            "WORKS_FOR",
+            "MANAGES",
+            "MEMBER_OF",
+            "HAS_IDENTIFIER",
+            "HAS_CONTACT",
+            "HAS_ATTRIBUTE",
+            "PARTICIPATES_IN"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "origin": {
+          "enum": [
+            "stated",
+            "derived_from_values",
+            "derived_from_relationships",
+            "trusted_identity_link"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "source_visible": {
+          "default": false,
+          "title": "Source Visible",
+          "type": "boolean"
+        },
+        "subject": {
+          "$ref": "#/$defs/Ref"
+        }
+      },
+      "required": [
+        "fact_id",
+        "origin",
+        "evidence",
+        "operation",
+        "subject",
+        "object"
+      ],
+      "title": "EntityFact",
+      "type": "object"
+    },
+    "Evidence": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "HierarchyFact": {
+      "additionalProperties": false,
+      "properties": {
+        "direct": {
+          "title": "Direct",
+          "type": "boolean"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "fact_id": {
+          "title": "Fact Id",
+          "type": "string"
+        },
+        "group": {
+          "const": "hierarchical",
+          "default": "hierarchical",
+          "title": "Group",
+          "type": "string"
+        },
+        "hierarchy_id": {
+          "title": "Hierarchy Id",
+          "type": "string"
+        },
+        "object": {
+          "$ref": "#/$defs/Ref"
+        },
+        "operation": {
+          "enum": [
+            "DIRECT_SUPERIOR",
+            "DIRECT_SUBORDINATE",
+            "ANCESTOR",
+            "DESCENDANT",
+            "PARENT",
+            "CHILD"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "origin": {
+          "enum": [
+            "stated",
+            "derived_from_values",
+            "derived_from_relationships",
+            "trusted_identity_link"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "path": {
+          "items": {
+            "$ref": "#/$defs/Ref"
+          },
+          "minItems": 2,
+          "title": "Path",
+          "type": "array"
+        },
+        "source_visible": {
+          "default": false,
+          "title": "Source Visible",
+          "type": "boolean"
+        },
+        "subject": {
+          "$ref": "#/$defs/Ref"
+        }
+      },
+      "required": [
+        "fact_id",
+        "origin",
+        "evidence",
+        "operation",
+        "subject",
+        "object",
+        "path",
+        "hierarchy_id",
+        "direct"
+      ],
+      "title": "HierarchyFact",
+      "type": "object"
+    },
+    "Issue": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "ZERO_DENOMINATOR",
+            "MISSING_OPERAND",
+            "UNIT_MISMATCH",
+            "UNSUPPORTED_EVENT_TIME",
+            "HIERARCHY_CYCLE",
+            "INVALID_PATH",
+            "CROSS_TENANT_CONFLICT",
+            "AMBIGUOUS_IDENTITY",
+            "AMBIGUOUS_MANAGEMENT_SCOPE",
+            "POLICY_CONFLICT"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "detail": {
+          "title": "Detail",
+          "type": "string"
+        },
+        "group": {
+          "enum": [
+            "entity",
+            "ordering",
+            "quantitative",
+            "temporal",
+            "hierarchical",
+            "cross_reference"
+          ],
+          "title": "Group",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "group",
+        "detail"
+      ],
+      "title": "Issue",
+      "type": "object"
+    },
+    "LocalDocument": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "title": "Document Id",
+          "type": "string"
+        },
+        "entities": {
+          "items": {
+            "$ref": "#/$defs/LocalEntity"
+          },
+          "title": "Entities",
+          "type": "array"
+        }
+      },
+      "required": [
+        "document_id",
+        "entities"
+      ],
+      "title": "LocalDocument",
+      "type": "object"
+    },
+    "LocalEntity": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "enum": [
+            "KEEP",
+            "TOKENIZE"
+          ],
+          "title": "Action",
+          "type": "string"
+        },
+        "entity_type": {
+          "enum": [
+            "PERSON",
+            "DATE_OF_BIRTH",
+            "NATIONAL_ID",
+            "PHONE",
+            "EMAIL",
+            "ADDRESS",
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "SALARY",
+            "ORGANIZATION",
+            "EMPLOYEE_ID",
+            "PROJECT",
+            "USERNAME",
+            "PASSWORD",
+            "API_KEY",
+            "IP_ADDRESS",
+            "MEDICAL_RECORD_ID",
+            "DIAGNOSIS",
+            "MEDICATION",
+            "MEDICAL_TEST_RESULT"
+          ],
+          "title": "Entity Type",
+          "type": "string"
+        },
+        "identity": {
+          "title": "Entity Id",
+          "type": "string"
+        },
+        "mentions": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Mentions",
+          "type": "array"
+        },
+        "token": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Token"
+        }
+      },
+      "required": [
+        "identity",
+        "entity_type",
+        "mentions",
+        "action",
+        "token"
+      ],
+      "title": "LocalEntity",
+      "type": "object"
+    },
+    "Measure": {
+      "additionalProperties": false,
+      "properties": {
+        "comparison_context": {
+          "default": "snapshot",
+          "title": "Comparison Context",
+          "type": "string"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "dimension": {
+          "enum": [
+            "salary",
+            "birth_date"
+          ],
+          "title": "Dimension",
+          "type": "string"
+        },
+        "measure_id": {
+          "title": "Measure Id",
+          "type": "string"
+        },
+        "owner": {
+          "$ref": "#/$defs/Ref"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Value"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "value_entity": {
+          "$ref": "#/$defs/Ref"
+        }
+      },
+      "required": [
+        "measure_id",
+        "owner",
+        "value_entity",
+        "dimension"
+      ],
+      "title": "Measure",
+      "type": "object"
+    },
+    "OrderingFact": {
+      "additionalProperties": false,
+      "properties": {
+        "direction": {
+          "anyOf": [
+            {
+              "enum": [
+                "ASC",
+                "DESC"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Direction"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "fact_id": {
+          "title": "Fact Id",
+          "type": "string"
+        },
+        "group": {
+          "const": "ordering",
+          "default": "ordering",
+          "title": "Group",
+          "type": "string"
+        },
+        "measures": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "title": "Measures",
+          "type": "array"
+        },
+        "operation": {
+          "enum": [
+            "GREATER_THAN",
+            "LESS_THAN",
+            "EQUAL_TO",
+            "RANKING"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "ordered_groups": {
+          "items": {
+            "items": {
+              "$ref": "#/$defs/Ref"
+            },
+            "type": "array"
+          },
+          "title": "Ordered Groups",
+          "type": "array"
+        },
+        "origin": {
+          "enum": [
+            "stated",
+            "derived_from_values",
+            "derived_from_relationships",
+            "trusted_identity_link"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "source_visible": {
+          "default": false,
+          "title": "Source Visible",
+          "type": "boolean"
+        },
+        "tie_method": {
+          "default": "dense",
+          "enum": [
+            "dense",
+            "competition"
+          ],
+          "title": "Tie Method",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact_id",
+        "origin",
+        "evidence",
+        "operation",
+        "measures"
+      ],
+      "title": "OrderingFact",
+      "type": "object"
+    },
+    "QuantitativeFact": {
+      "additionalProperties": false,
+      "properties": {
+        "definition": {
+          "title": "Definition",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "fact_id": {
+          "title": "Fact Id",
+          "type": "string"
+        },
+        "group": {
+          "const": "quantitative",
+          "default": "quantitative",
+          "title": "Group",
+          "type": "string"
+        },
+        "operands": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "title": "Operands",
+          "type": "array"
+        },
+        "operation": {
+          "enum": [
+            "DIFFERENCE",
+            "RATIO",
+            "SUM",
+            "AVERAGE",
+            "PERCENTAGE"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "origin": {
+          "enum": [
+            "stated",
+            "derived_from_values",
+            "derived_from_relationships",
+            "trusted_identity_link"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "result": {
+          "$ref": "#/$defs/Value"
+        },
+        "source_visible": {
+          "default": false,
+          "title": "Source Visible",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "fact_id",
+        "origin",
+        "evidence",
+        "operation",
+        "operands",
+        "result",
+        "definition"
+      ],
+      "title": "QuantitativeFact",
+      "type": "object"
+    },
+    "Ref": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "title": "Document Id",
+          "type": "string"
+        },
+        "entity_id": {
+          "title": "Entity Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "document_id",
+        "entity_id"
+      ],
+      "title": "Ref",
+      "type": "object"
+    },
+    "TemporalFact": {
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "const": "proleptic_gregorian",
+          "default": "proleptic_gregorian",
+          "title": "Calendar",
+          "type": "string"
+        },
+        "direction": {
+          "anyOf": [
+            {
+              "enum": [
+                "ASC",
+                "DESC"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Direction"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "fact_id": {
+          "title": "Fact Id",
+          "type": "string"
+        },
+        "granularity": {
+          "const": "day",
+          "default": "day",
+          "title": "Granularity",
+          "type": "string"
+        },
+        "group": {
+          "const": "temporal",
+          "default": "temporal",
+          "title": "Group",
+          "type": "string"
+        },
+        "measures": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "title": "Measures",
+          "type": "array"
+        },
+        "operation": {
+          "enum": [
+            "BEFORE",
+            "AFTER",
+            "SIMULTANEOUS",
+            "DURATION",
+            "TEMPORAL_ORDER"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "ordered_groups": {
+          "items": {
+            "items": {
+              "$ref": "#/$defs/Ref"
+            },
+            "type": "array"
+          },
+          "title": "Ordered Groups",
+          "type": "array"
+        },
+        "origin": {
+          "enum": [
+            "stated",
+            "derived_from_values",
+            "derived_from_relationships",
+            "trusted_identity_link"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "result": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Value"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "source_visible": {
+          "default": false,
+          "title": "Source Visible",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "fact_id",
+        "origin",
+        "evidence",
+        "operation",
+        "measures"
+      ],
+      "title": "TemporalFact",
+      "type": "object"
+    },
+    "Value": {
+      "additionalProperties": false,
+      "properties": {
+        "denominator": {
+          "default": 1,
+          "exclusiveMinimum": 0,
+          "title": "Denominator",
+          "type": "integer"
+        },
+        "numerator": {
+          "title": "Numerator",
+          "type": "integer"
+        },
+        "unit": {
+          "enum": [
+            "VND_PER_MONTH",
+            "DIMENSIONLESS",
+            "PERCENT",
+            "DAY",
+            "CALENDAR_DATE"
+          ],
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "numerator",
+        "unit"
+      ],
+      "title": "Value",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "documents": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "entities": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "enum": [
+              "KEEP",
+              "TOKENIZE"
+            ],
+            "title": "Action",
+            "type": "string"
+          },
+          "document_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "entity_type": {
+            "enum": [
+              "PERSON",
+              "DATE_OF_BIRTH",
+              "NATIONAL_ID",
+              "PHONE",
+              "EMAIL",
+              "ADDRESS",
+              "BANK_ACCOUNT",
+              "CREDIT_CARD",
+              "SALARY",
+              "ORGANIZATION",
+              "EMPLOYEE_ID",
+              "PROJECT",
+              "USERNAME",
+              "PASSWORD",
+              "API_KEY",
+              "IP_ADDRESS",
+              "MEDICAL_RECORD_ID",
+              "DIAGNOSIS",
+              "MEDICATION",
+              "MEDICAL_TEST_RESULT"
+            ],
+            "title": "Entity Type",
+            "type": "string"
+          },
+          "identity": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "mentions": {
+            "items": {
+              "items": false,
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "minimum": 1,
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            },
+            "minItems": 1,
+            "type": "array"
+          },
+          "token": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Token"
+          }
+        },
+        "required": [
+          "identity",
+          "entity_type",
+          "mentions",
+          "action",
+          "token",
+          "document_id"
+        ],
+        "title": "LocalEntity",
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "facts": {
+      "items": {
+        "discriminator": {
+          "mapping": {
+            "cross_reference": "#/$defs/CrossReferenceFact",
+            "entity": "#/$defs/EntityFact",
+            "hierarchical": "#/$defs/HierarchyFact",
+            "ordering": "#/$defs/OrderingFact",
+            "quantitative": "#/$defs/QuantitativeFact",
+            "temporal": "#/$defs/TemporalFact"
+          },
+          "propertyName": "group"
+        },
+        "oneOf": [
+          {
+            "$ref": "#/$defs/EntityFact"
+          },
+          {
+            "$ref": "#/$defs/OrderingFact"
+          },
+          {
+            "$ref": "#/$defs/QuantitativeFact"
+          },
+          {
+            "$ref": "#/$defs/TemporalFact"
+          },
+          {
+            "$ref": "#/$defs/HierarchyFact"
+          },
+          {
+            "$ref": "#/$defs/CrossReferenceFact"
+          }
+        ]
+      },
+      "title": "Facts",
+      "type": "array"
+    },
+    "issues": {
+      "items": {
+        "$ref": "#/$defs/Issue"
+      },
+      "title": "Issues",
+      "type": "array"
+    },
+    "measures": {
+      "items": {
+        "$ref": "#/$defs/Measure"
+      },
+      "title": "Measures",
+      "type": "array"
+    },
+    "quotes": {
+      "items": {
+        "items": false,
+        "maxItems": 4,
+        "minItems": 4,
+        "prefixItems": [
+          {
+            "minLength": 1,
+            "type": "string"
+          },
+          {
+            "minLength": 1,
+            "type": "string"
+          },
+          {
+            "minLength": 1,
+            "type": "string"
+          },
+          {
+            "minimum": 1,
+            "type": "integer"
+          }
+        ],
+        "type": "array"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "documents",
+    "entities",
+    "quotes",
+    "measures",
+    "facts",
+    "issues"
+  ],
+  "title": "ArchitectureBLiteV1",
+  "type": "object"
+}

@@ -1,0 +1,13 @@
+{
+  "base_evaluation_sha256": "f8dd9f43f70a45279ad997b6a440f3216f9914892a7a54e867cddc71be732d48",
+  "files_sha256": {
+    "b-lite-post-finetuning-benchmark-report.md": "aa1fbd8db80f079c19bc380a03ad3e17ad850012056f70c6a6f68adfe28821c1",
+    "base-vs-finetuned-comparison.md": "43289aab309f605478cc02e11cd8b913168d00243e26c73cf80211fc5e945a4f",
+    "base-vs-finetuned.svg": "2bb7328e56af8b5ac4f6671f6198fa860a74b4542c2e340647d6b024efd368aa",
+    "comparison-metrics.json": "2f341e1925e3ddb65d3449c9434ef1d4838a96b6dd3737df973f758aa3ade60c",
+    "failure-analysis.json": "98ef8adc8b094fb59bd1f3434634d4f3adde25a5459b519218021d26d221af47",
+    "relationship-comparison.svg": "f8b5994b7dc241dd388d7516c5350057ff099f54e59a37e7d114ffafa9f29cd4"
+  },
+  "post_evaluation_sha256": "d2e0a34cff820eb142f5573ee14ef3c43e52fe599c6d7ad23e8da2053cd556cd",
+  "version": "b-lite-post-finetuning-benchmark-v1"
+}

@@ -1,0 +1,24 @@
+{
+  "version": "architecture-b-smoke-failure-analysis-v1",
+  "status": "REPORTS_COMPLETE_STOPPED",
+  "new_inference_run": false,
+  "runtime_components_changed": false,
+  "gold_repair": false,
+  "benchmark_records_used": false,
+  "cpu_tests_passed": 17,
+  "lossless_fixture_roundtrips": {
+    "smoke": 23,
+    "train": 1717,
+    "validation": 317
+  },
+  "artifact_sha256": {
+    "scripts/architecture_b_smoke_analysis.py": "111d982149219c6e13d90d5c761ae059a85e3b856d96d1099be31e7ade8ddc89",
+    "scripts/architecture_b_smoke_analysis_reports.py": "d712e0692198718a3922bd17ebdaf829b6d7ffbfc0a49080e2051ca2b3fe27f2",
+    "tests/test_architecture_b_smoke_analysis.py": "85782907b4b3b83ecf94a8332fdb4a7519ae819a7ee472fd29e4e29b92bcb3e8",
+    "results/architecture-b-smoke/failure-analysis-v1/analysis-evidence.json": "a402ca53a312f6485188e7197a7b73dd90907efeb4bbb01b6c4818800a0b9138",
+    "results/architecture-b-smoke/failure-analysis-v1/architecture-b-lite-proposal.md": "2398d1aa4ae7bd3ba452edb1813e063f31168bcfbd06161fa5b63a583171ad46",
+    "results/architecture-b-smoke/failure-analysis-v1/architecture-b-smoke-failure-analysis.md": "cec074ab912759c714d51f6a7ddb0f805f911941f21661adc087eac686b06960",
+    "results/architecture-b-smoke/failure-analysis-v1/b-lite-draft-system-prompt.txt": "8070d6ab12a14cca648fdba37f0f2080414685c3d137a27b6492a621cba2853a",
+    "results/architecture-b-smoke/failure-analysis-v1/offline-codec-tests.xml": "f219a9da964626a3354ddcd8ba16aea0aa3a9a4a66a08f50e632b292a6f52104"
+  }
+}

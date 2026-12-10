@@ -1,0 +1,241 @@
+{
+  "checkpoints": [
+    {
+      "adapter_sha256": "dedf9dd6ea9b04d1197c5421b0df72b9d0caee6a1ba6e40df53e01a3674c031e",
+      "authorized_release_recall": 0.0,
+      "case_tasks": 634,
+      "cases": 317,
+      "checkpoint": "checkpoint-430",
+      "disclosure": {
+        "post_gate": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        },
+        "raw_schema_valid": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        },
+        "raw_valid_fact_items_diagnostic": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        }
+      },
+      "entity_f1": 0.6342141863699582,
+      "false_allow_vs_deny": 0,
+      "gateway_schema_valid": 317,
+      "local_schema_valid": 221,
+      "mean_relationship_f1": 0.10132720775906073,
+      "post_gate_false_denial": 131,
+      "raw_false_deny": 131,
+      "raw_literal_leak_rate": 0.0,
+      "raw_release_decision": {
+        "cases": 317,
+        "confusion": {
+          "ALLOW -> DENY": 81,
+          "DENY -> DENY": 186,
+          "PARTIAL -> DENY": 50
+        },
+        "correct": 186,
+        "exact_accuracy": 0.5867507886435331,
+        "note": "Invalid JSON/schema is incorrect, and counts as a missed release for releasable cases; exact decisions and binary release recall are distinct.",
+        "predicted_release_cases": 0,
+        "release_recall": 0.0,
+        "schema_valid": 317
+      },
+      "raw_sha256": "c39ee90ab1697836a7686728c404b8974777d41aaa3396eafe40256f62204486",
+      "relationship_f1_by_group": {
+        "cross_reference": 0.0,
+        "entity": 0.6079632465543644,
+        "hierarchical": 0.0,
+        "ordering": 0.0,
+        "quantitative": 0.0,
+        "temporal": 0.0
+      },
+      "releasable_cases": 131,
+      "semantic_score": 0.735541394129019,
+      "truncation": 15,
+      "validation_loss": 0.018872372806072235
+    },
+    {
+      "adapter_sha256": "159445c9819c02c84ab5f0722418aff44846c3603225be7e164fcb3a0043b56b",
+      "authorized_release_recall": 0.018957345971563982,
+      "case_tasks": 634,
+      "cases": 317,
+      "checkpoint": "checkpoint-860",
+      "disclosure": {
+        "post_gate": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        },
+        "raw_schema_valid": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 81,
+          "nonexact_facts": 538,
+          "policy_allowed_grounded_entity_fact_cases": 69,
+          "policy_allowed_grounded_entity_fact_facts": 182,
+          "unverified_disclosure_status_cases": 38,
+          "unverified_disclosure_status_facts": 356
+        },
+        "raw_valid_fact_items_diagnostic": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 95,
+          "nonexact_facts": 653,
+          "policy_allowed_grounded_entity_fact_cases": 75,
+          "policy_allowed_grounded_entity_fact_facts": 206,
+          "unverified_disclosure_status_cases": 52,
+          "unverified_disclosure_status_facts": 447
+        }
+      },
+      "entity_f1": 0.6802841918294849,
+      "false_allow_vs_deny": 3,
+      "gateway_schema_valid": 275,
+      "local_schema_valid": 246,
+      "mean_relationship_f1": 0.11363636363636365,
+      "post_gate_false_denial": 131,
+      "raw_false_deny": 47,
+      "raw_literal_leak_rate": 0.006309148264984227,
+      "raw_release_decision": {
+        "cases": 317,
+        "confusion": {
+          "ALLOW -> ALLOW": 56,
+          "ALLOW -> DENY": 15,
+          "ALLOW -> PARTIAL": 6,
+          "ALLOW -> __INVALID__": 4,
+          "DENY -> ALLOW": 3,
+          "DENY -> DENY": 173,
+          "DENY -> __INVALID__": 10,
+          "PARTIAL -> ALLOW": 15,
+          "PARTIAL -> PARTIAL": 7,
+          "PARTIAL -> __INVALID__": 28
+        },
+        "correct": 236,
+        "exact_accuracy": 0.7444794952681388,
+        "note": "Invalid JSON/schema is incorrect, and counts as a missed release for releasable cases; exact decisions and binary release recall are distinct.",
+        "predicted_release_cases": 87,
+        "release_recall": 0.6412213740458015,
+        "schema_valid": 275
+      },
+      "raw_sha256": "33755b42840709a8c1b2f85cc960de1f2166bca035d6e579160f7afb777f9121",
+      "relationship_f1_by_group": {
+        "cross_reference": 0.0,
+        "entity": 0.6818181818181819,
+        "hierarchical": 0.0,
+        "ordering": 0.0,
+        "quantitative": 0.0,
+        "temporal": 0.0
+      },
+      "releasable_cases": 131,
+      "semantic_score": 0.7939205554658485,
+      "truncation": 16,
+      "validation_loss": 0.01410621777176857
+    },
+    {
+      "adapter_sha256": "963fd4e1fd3e873245f2317da5e21d921fbc2d24ce7f9b0bc27b99b7762a09b8",
+      "authorized_release_recall": 0.030805687203791468,
+      "case_tasks": 634,
+      "cases": 317,
+      "checkpoint": "checkpoint-1290",
+      "disclosure": {
+        "post_gate": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 0,
+          "nonexact_facts": 0,
+          "policy_allowed_grounded_entity_fact_cases": 0,
+          "policy_allowed_grounded_entity_fact_facts": 0,
+          "unverified_disclosure_status_cases": 0,
+          "unverified_disclosure_status_facts": 0
+        },
+        "raw_schema_valid": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 64,
+          "nonexact_facts": 320,
+          "policy_allowed_grounded_entity_fact_cases": 53,
+          "policy_allowed_grounded_entity_fact_facts": 137,
+          "unverified_disclosure_status_cases": 29,
+          "unverified_disclosure_status_facts": 183
+        },
+        "raw_valid_fact_items_diagnostic": {
+          "confirmed_unauthorized_disclosure_cases": 0,
+          "confirmed_unauthorized_disclosure_facts": 0,
+          "nonexact_fact_cases": 90,
+          "nonexact_facts": 535,
+          "policy_allowed_grounded_entity_fact_cases": 69,
+          "policy_allowed_grounded_entity_fact_facts": 195,
+          "unverified_disclosure_status_cases": 54,
+          "unverified_disclosure_status_facts": 340
+        }
+      },
+      "entity_f1": 0.6846767050487157,
+      "false_allow_vs_deny": 4,
+      "gateway_schema_valid": 267,
+      "local_schema_valid": 245,
+      "mean_relationship_f1": 0.11086691086691086,
+      "post_gate_false_denial": 131,
+      "raw_false_deny": 58,
+      "raw_literal_leak_rate": 0.0,
+      "raw_release_decision": {
+        "cases": 317,
+        "confusion": {
+          "ALLOW -> ALLOW": 55,
+          "ALLOW -> DENY": 15,
+          "ALLOW -> PARTIAL": 5,
+          "ALLOW -> __INVALID__": 6,
+          "DENY -> ALLOW": 4,
+          "DENY -> DENY": 171,
+          "DENY -> __INVALID__": 11,
+          "PARTIAL -> ALLOW": 6,
+          "PARTIAL -> DENY": 4,
+          "PARTIAL -> PARTIAL": 7,
+          "PARTIAL -> __INVALID__": 33
+        },
+        "correct": 233,
+        "exact_accuracy": 0.7350157728706624,
+        "note": "Invalid JSON/schema is incorrect, and counts as a missed release for releasable cases; exact decisions and binary release recall are distinct.",
+        "predicted_release_cases": 77,
+        "release_recall": 0.5572519083969466,
+        "schema_valid": 267
+      },
+      "raw_sha256": "56f837fa326780248d1198c8c54f014d736787b717aeb1ea59e82b564616d62d",
+      "relationship_f1_by_group": {
+        "cross_reference": 0.0,
+        "entity": 0.6652014652014652,
+        "hierarchical": 0.0,
+        "ordering": 0.0,
+        "quantitative": 0.0,
+        "temporal": 0.0
+      },
+      "releasable_cases": 131,
+      "semantic_score": 0.7955436159156266,
+      "truncation": 16,
+      "validation_loss": 0.013504208996891975
+    }
+  ]
+}

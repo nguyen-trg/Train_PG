@@ -1,0 +1,22 @@
+{
+  "completed_validation_checkpoints": [
+    "checkpoint-430",
+    "checkpoint-860"
+  ],
+  "preserved_directory": "recovery/checkpoint-1290-unbound-20261209T062205Z",
+  "preserved_files_sha256": {
+    "generated-token-ids.jsonl": "fa7524fdc690c100d5daeea05b7b71cf71588f145b856f4459844f81b14e8909",
+    "generation-configuration.json": "cb4b5d74e41c3205e6859e15f26fe1f1cacbe1f6b45b077c61c21927e1395c56",
+    "raw-predictions.jsonl": "1af5fee298d1867558f1ba5464d50a7dc4f610e9865be440775ebbc53d1216fe",
+    "run-manifest.json.tmp": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "raw_files_modified": false,
+  "raw_predictions": 427,
+  "reason": "Missing run-manifest.json; zero-byte temporary manifest; raw/journal self-hashes and input/termination binding pass, but adapter provenance binding is unavailable. Never fabricate binding or adopt these rows into official evaluation.",
+  "restart_validation_checkpoint": "checkpoint-1290",
+  "restart_validation_predictions": 634,
+  "time_utc": "2026-12-09T06:22:05.136457+00:00",
+  "token_records": 427,
+  "training_restart_required": false,
+  "training_status": "completed"
+}

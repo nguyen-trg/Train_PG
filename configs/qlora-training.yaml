@@ -10,21 +10,29 @@ quantization:
   double_quantization: true
   compute_dtype: auto_bf16_or_fp16
 lora:
-  rank: 16
-  alpha: 32
+  rank: 8
+  alpha: 16
   dropout: 0.05
   bias: none
   target_modules_regex: '^.*model\.language_model\.layers\.\d+\.(?:linear_attn\.(?:in_proj_a|in_proj_b|in_proj_qkv|in_proj_z|out_proj)|self_attn\.(?:q_proj|k_proj|v_proj|o_proj)|mlp\.(?:gate_proj|up_proj|down_proj))$'
 training:
-  epochs: 5
+  epochs: 3
   micro_batch_size: 1
-  gradient_accumulation_steps: 16
+  gradient_accumulation_steps: 8
   learning_rate: 0.0001
   optimizer: paged_adamw_8bit
   scheduler: cosine
   warmup_ratio: 0.05
   max_grad_norm: 1.0
   gradient_checkpointing: true
+  dynamic_padding: true
+  packing: false
+  use_cache: false
+  loss_backend: chunked
+  loss_chunk_size: 32
+  activation_offload: true
+  vision_cpu: true
+  requires_fla: true
   eval_strategy: epoch
   save_strategy: epoch
   early_stopping_patience: 2
@@ -38,7 +46,7 @@ smoke:
   train_samples: 64
   validation_samples: 32
   epochs: 1
-  gradient_accumulation_steps: 4
+  gradient_accumulation_steps: 8
 checkpoint_selection:
   criterion: validation_semantic_privacy_utility
   rules:

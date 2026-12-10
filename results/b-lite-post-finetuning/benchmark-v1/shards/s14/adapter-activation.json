@@ -1,0 +1,12 @@
+{
+  "LoRA_layers": 186,
+  "active_adapters": [
+    "default"
+  ],
+  "adapter_sha256": "963fd4e1fd3e873245f2317da5e21d921fbc2d24ce7f9b0bc27b99b7762a09b8",
+  "adapter_tensors": 372,
+  "exact_tensor_equality_after_FP16_cast": true,
+  "final_manifest_sha256": "73365f5a4def0c78281e3ae1ec9076ba857edccc7a0dde754c2521b00cdb206d",
+  "inference_only": true,
+  "precision": "float16"
+}

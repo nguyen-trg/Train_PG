@@ -1,0 +1,26 @@
+{
+  "by_task": {
+    "gateway_release": {
+      "accepted_telemetry_records": 617,
+      "counts": {
+        "configured_eos": 490,
+        "contains_248044": 0,
+        "contains_248046": 490,
+        "continued_after_chat_end": 0,
+        "generation_cap": 127
+      }
+    },
+    "local_annotation": {
+      "accepted_telemetry_records": 617,
+      "counts": {
+        "configured_eos": 413,
+        "contains_248044": 0,
+        "contains_248046": 413,
+        "continued_after_chat_end": 0,
+        "generation_cap": 204
+      }
+    }
+  },
+  "global_orphan_attempts_retained": 0,
+  "raw_predictions_without_token_ids": 0
+}

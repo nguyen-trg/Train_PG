@@ -1,0 +1,22 @@
+# Architecture B-Lite v1 — CPU implementation report
+
+Status: implementation and CPU testing complete; GPU inference left to the user as requested. No completed B-Lite smoke results are claimed.
+
+Implemented `src/privacy_gateway/architecture_b_lite/`: reviewed compact contract/prompt, strict JSON parser and repetition diagnostics, compact→B-v1 adapter, pre-decode durable token journal and generation telemetry, and versioned A/B/B-Lite evaluation wrapper. Runner: `scripts/architecture_b_lite_smoke.py`; CPU fixture auditor: `scripts/architecture_b_lite_cpu.py`.
+
+Contract review retains the 20 taxonomy types, entity actions/identity/token grammar, measures/values/units/dates, all operation enums and required/optional fields for all six groups, issue codes, directed participants, ties, paths, calendar/granularity, and quote/source references. A fixed fictional structural example is independent of case labels. Full authoritative schemas remain in CPU validators; no official schema is changed. Flat named entities and two/four-member mention/quote tuples follow approved proposal v0. Duplicate/nonfinite JSON is rejected, never repaired. Unknown/unused/duplicate quotes, invalid tuple types/arity and document membership reject atomically; the unchanged B resolver enforces exact source text/occurrence, Unicode spans, overlaps, tokens and entity/measure references.
+
+Evidence:
+
+- New tests: **40 passed**. Complete CPU suite: **203 passed**, zero failures/errors/skips.
+- Exact round-trip fixtures: **{'historical_smoke': 23, 'train': 1717, 'validation': 317}**; all six groups preserved: `{"cross_reference": 96, "entity": 4569, "hierarchical": 652, "ordering": 576, "quantitative": 354, "temporal": 486}`. Gold is used only to manufacture expected fixture inputs/outputs, never to repair model predictions or grant authorization.
+- Main prompt maximums: local **2089**, gateway **2365** tokens. Development maximums: local **2092**, gateway **2368**. Both under unchanged input cap 6144. This reviewed prompt is longer than the earlier proposal draft because taxonomy/business definitions, all field signatures and a nonempty structural example were restored.
+- Integrity: **96 existing source/runtime/historical artifacts** match the prior analysis hashes. Span Resolver, official schemas, Policy Engine, Evaluator V2, fail-closed gate, source dataset, old raw predictions/results and adapters remain unchanged.
+
+CPU tests include strict nested duplicate keys, nonfinite constants, tuple arity/types, quote ID/value/membership errors, hallucinated text/unknown refs, prompt isolation, unchanged resolver failures, token IDs before decode, decode failure/orphan persistence, cap versus EOS at limit, main/control/variant kwargs, prefix/hash tampering, original raw literal scans on rejected public JSON, main runner/report/evaluation-only integration and both-task controlled-experiment reporting using test-only CPU model stubs in pytest temporary directories. No trusted capability is synthesized in B-Lite code or real inference.
+
+Technical readiness is separated from model quality. No 100% schema or resolver threshold gates readiness. Missing/inconsistent token telemetry, provenance changes, runtime exceptions or missing inference records are technical failures. Model-quality failures stay in metrics with full gold denominators. Trusted Runtime Verifier remains a public-release blocker. This is still a gate-only public smoke; full-public-pipeline source bindings/verification are not claimed.
+
+Token journal is committed before decode; actual 248044/248046 positions and continuation are captured. The main 46 predictions preserve original EOS configuration. The separate 24-record development experiment changes only EOS IDs, retains all other settings and both tasks, checks paired token prefixes and writes a non-auto-applied final configuration recommendation. Development fixtures are selected from Train runtime policy groups in source order, excluding smoke IDs; no smoke outcomes or Benchmark data tune the recommendation criterion. No GPU run has occurred in this coding session.
+
+See [RUNBOOK.md](RUNBOOK.md) for the all/resume/new-run/evaluate commands and resulting artifacts. Expected GPU report is `base-v1/architecture-b-lite-smoke-report.md`; it will be created only from actual generated records. Stop after that report and the separate EOS report. No new training or Full Benchmark is started.

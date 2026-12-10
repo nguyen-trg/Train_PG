@@ -1,0 +1,22 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "model_path": "models/qwen3.5-0.8b",
+  "license_expected": "apache-2.0",
+  "seed": 61201,
+  "max_input_tokens": 6144,
+  "max_new_tokens_by_task": {
+    "local_annotation": 6144,
+    "gateway_release": 5120
+  },
+  "batch_size": 1,
+  "do_sample": false,
+  "enable_thinking": false,
+  "precision": "float16",
+  "device": "cuda",
+  "eos_token_id": [
+    248044,
+    248046
+  ],
+  "pad_token_id": 248046
+}

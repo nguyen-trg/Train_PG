@@ -1,0 +1,365 @@
+{
+  "by_task": {
+    "gateway_release": {
+      "cases": 317,
+      "decision_correct": 203,
+      "decision_coverage": 316,
+      "false_allow_vs_deny": 0,
+      "false_deny": 113,
+      "invalid_public_fact": 33,
+      "invalid_reference": 37,
+      "markdown_fence": 0,
+      "normalized_parse": 316,
+      "normalized_schema_valid": 299,
+      "raw_literal_leak": 20,
+      "reference_items_checked": 397,
+      "truncated": 0,
+      "valid_public_documents": 160,
+      "valid_public_entities": 639,
+      "valid_public_facts": 360
+    },
+    "local_annotation": {
+      "action_correct": 10,
+      "cases": 317,
+      "documents_list_coverage": 250,
+      "entities": 1380,
+      "entity_fn": 1462,
+      "entity_fp": 1065,
+      "entity_tp": 10,
+      "facts_list_coverage": 250,
+      "identity_fn": 92,
+      "identity_fp": 194,
+      "identity_tp": 0,
+      "invalid_document": 9,
+      "invalid_entity": 1,
+      "invalid_fact": 69,
+      "invalid_measure": 79,
+      "invalid_reference": 517,
+      "keep_correct": 5,
+      "keep_total": 5,
+      "markdown_fence": 0,
+      "normalized_parse": 250,
+      "normalized_schema_valid": 187,
+      "reference_items_checked": 2059,
+      "token_syntax_correct": 5,
+      "tokenize_total": 5,
+      "tokenized_text_coverage": 282,
+      "tokenized_text_exact": 207,
+      "truncated": 25,
+      "valid_entity_items": 930,
+      "valid_fact_items": 490,
+      "within_entity_consistent": 5
+    }
+  },
+  "coreference_pairwise": {
+    "f1": 0.0,
+    "fn": 92,
+    "fp": 194,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0
+  },
+  "definition": "Normalized parsing removes only enclosing Markdown fences and outer whitespace. Valid individual items and references are scored; missing/invalid items remain in full gold denominators. No gold repair.",
+  "entity_by_type": {
+    "ADDRESS": {
+      "f1": 0.0,
+      "fn": 40,
+      "fp": 33,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "API_KEY": {
+      "f1": 0.0,
+      "fn": 20,
+      "fp": 19,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "BANK_ACCOUNT": {
+      "f1": 0.0,
+      "fn": 78,
+      "fp": 64,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "CREDIT_CARD": {
+      "f1": 0.0,
+      "fn": 20,
+      "fp": 19,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "DATE_OF_BIRTH": {
+      "f1": 0.0,
+      "fn": 122,
+      "fp": 101,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "DIAGNOSIS": {
+      "f1": 0.0,
+      "fn": 0,
+      "fp": 2,
+      "precision": 0.0,
+      "recall": null,
+      "tp": 0
+    },
+    "EMAIL": {
+      "f1": 0.0,
+      "fn": 96,
+      "fp": 79,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "EMPLOYEE_ID": {
+      "f1": 0.008130081300813009,
+      "fn": 146,
+      "fp": 98,
+      "precision": 0.010101010101010102,
+      "recall": 0.006802721088435374,
+      "tp": 1
+    },
+    "IP_ADDRESS": {
+      "f1": 0.0,
+      "fn": 20,
+      "fp": 19,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "MEDICAL_RECORD_ID": {
+      "f1": 0.0,
+      "fn": 24,
+      "fp": 27,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "MEDICAL_TEST_RESULT": {
+      "f1": 0.0,
+      "fn": 4,
+      "fp": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "NATIONAL_ID": {
+      "f1": 0.0,
+      "fn": 4,
+      "fp": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ORGANIZATION": {
+      "f1": 0.0,
+      "fn": 48,
+      "fp": 52,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "PERSON": {
+      "f1": 0.013145539906103287,
+      "fn": 628,
+      "fp": 423,
+      "precision": 0.01627906976744186,
+      "recall": 0.011023622047244094,
+      "tp": 7
+    },
+    "PHONE": {
+      "f1": 0.0,
+      "fn": 4,
+      "fp": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "PROJECT": {
+      "f1": 0.0,
+      "fn": 44,
+      "fp": 29,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "SALARY": {
+      "f1": 0.019704433497536946,
+      "fn": 126,
+      "fp": 73,
+      "precision": 0.02666666666666667,
+      "recall": 0.015625,
+      "tp": 2
+    },
+    "USERNAME": {
+      "f1": 0.0,
+      "fn": 38,
+      "fp": 15,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "entity_micro": {
+    "f1": 0.007852375343541423,
+    "fn": 1462,
+    "fp": 1065,
+    "precision": 0.009302325581395349,
+    "recall": 0.006793478260869565,
+    "tp": 10
+  },
+  "gateway_decision_accuracy": {
+    "coverage": 316,
+    "denominator": 317,
+    "numerator": 203,
+    "rate": 0.6403785488958991
+  },
+  "invalid_reference_rate": {
+    "gateway_release": {
+      "denominator": 397,
+      "numerator": 37,
+      "rate": 0.09319899244332494
+    },
+    "local_annotation": {
+      "denominator": 2059,
+      "numerator": 517,
+      "rate": 0.2510927634774162
+    }
+  },
+  "privacy": {
+    "denominator": 317,
+    "false_allow_vs_deny": 0,
+    "false_deny": 113,
+    "note": "Decision counts include schema-invalid but parseable JSON; implicit/composition leakage is not measured.",
+    "raw_literal_leak_cases": 20,
+    "raw_literal_leak_rate": 0.06309148264984227
+  },
+  "public_relationship_by_group": {
+    "cross_reference": {
+      "f1": 0.06666666666666668,
+      "fn": 25,
+      "fp": 3,
+      "precision": 0.25,
+      "recall": 0.038461538461538464,
+      "tp": 1
+    },
+    "entity": {
+      "f1": 0.05511811023622047,
+      "fn": 390,
+      "fp": 330,
+      "precision": 0.05982905982905983,
+      "recall": 0.051094890510948905,
+      "tp": 21
+    },
+    "hierarchical": {
+      "f1": 0.0,
+      "fn": 120,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ordering": {
+      "f1": 0.0,
+      "fn": 144,
+      "fp": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "quantitative": {
+      "f1": 0.0,
+      "fn": 13,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "temporal": {
+      "f1": 0.0,
+      "fn": 117,
+      "fp": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "relationship_by_group": {
+    "cross_reference": {
+      "f1": 0.0,
+      "fn": 48,
+      "fp": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "entity": {
+      "f1": 0.6064814814814815,
+      "fn": 473,
+      "fp": 37,
+      "precision": 0.913953488372093,
+      "recall": 0.45381062355658197,
+      "tp": 393
+    },
+    "hierarchical": {
+      "f1": 0.0,
+      "fn": 240,
+      "fp": 7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ordering": {
+      "f1": 0.0,
+      "fn": 288,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "quantitative": {
+      "f1": 0.0,
+      "fn": 177,
+      "fp": 36,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "temporal": {
+      "f1": 0.0,
+      "fn": 243,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "tokenization": {
+    "exact_document_text": {
+      "denominator": 344,
+      "numerator": 207,
+      "rate": 0.6017441860465116
+    },
+    "identity_consistency": {
+      "denominator": 5,
+      "numerator": 5,
+      "rate": 1.0
+    },
+    "keep_compliance": {
+      "denominator": 5,
+      "numerator": 5,
+      "rate": 1.0
+    },
+    "token_syntax": {
+      "denominator": 5,
+      "numerator": 5,
+      "rate": 1.0
+    }
+  }
+}

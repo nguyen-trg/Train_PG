@@ -1,0 +1,35 @@
+{
+  "errors": [],
+  "fixture_counts": {
+    "train": {
+      "cases": 1717,
+      "mentions": 6238,
+      "roundtrip_exact": 1717
+    },
+    "validation": {
+      "cases": 317,
+      "mentions": 1472,
+      "roundtrip_exact": 317
+    }
+  },
+  "interpretation": "Derived label fixtures test deterministic conversion, not model extraction quality.",
+  "provenance": {
+    "benchmark_used": false,
+    "device": "CPU",
+    "evaluation_time_utc": "2026-12-07T12:00:00+00:00",
+    "gold_runtime_dependency": false,
+    "inference_run": false,
+    "raw_predictions_sha256": "c3eb0a6838ee0fdbf863572c4127185cab14a9de0c37123ee8a082c9c57e4b11",
+    "train_sha256": "78718b146d90fab293c66f80434e85dacb52c674c43b41c565e7a2f083c99f6a",
+    "validation_sha256": "a41099bb4e81fe874d7e441f90bbe5a8e6150ea21298cd29339acaeaed2f18de"
+  },
+  "six_group_fact_roundtrips": {
+    "cross_reference": 96,
+    "entity": 4569,
+    "hierarchical": 652,
+    "ordering": 576,
+    "quantitative": 354,
+    "temporal": 486
+  },
+  "version": "span-resolver-v1"
+}
